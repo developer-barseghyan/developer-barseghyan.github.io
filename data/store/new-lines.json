@@ -1,0 +1,58 @@
+{
+  "source": "appstore",
+  "trackName": "New Lines: Color Match",
+  "description": "New Lines — now with an all-new visual redesign!\n\nNew Lines is a relaxing, addictive puzzle game played on boards of different sizes with colorful balls. A modern remake of the classic \"Lines\" logic game, it's easy to pick up and surprisingly hard to master.\n\nThe goal: clear balls off the board by lining up 4 or more of the same color — horizontally, vertically, or diagonally. Every move you don't clear a line adds new balls to the board, so plan ahead before it fills up!\n\nFEATURES\n• 2 packages, 57 levels total, each with its own twist on the board\n• Watch a short video after finishing a level to double the coins you earned\n• The next balls to appear are clearly marked on the board, so you can always plan your move\n• Undo your last move if you change your mind\n• 4 different bombs to blast your way out of a tough spot\n• A quick, friendly tutorial to get you playing in minutes\n• Clean, colorful interface designed for phones of every size\n\nNew Lines is free to play. Coins can be earned by playing or purchased in the store if you'd rather skip the grind.\n\nEasy to play, hard to master — see how many lines you can clear before the board fills up!",
+  "version": "3.0.1",
+  "released": "2022-04-15",
+  "updated": "2026-10-17",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "16.0",
+  "sizeMB": 22,
+  "languages": [
+    "EN"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Games",
+    "Board",
+    "Entertainment",
+    "Puzzle"
+  ],
+  "bundleId": "com.TB.NewLines",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/new-lines/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/new-lines/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/new-lines/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/new-lines/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/new-lines/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/new-lines/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "local",
+  "description": "BinoZoom GPS is a long-range zoom camera with a live GPS and compass display. See far, and know exactly where you were standing and which way you were looking when you took the shot.\n\nSEE FAR\n• Up to 100x digital zoom on top of your iPhone's own optical lenses\n• The display labels each range as OPTICAL, DIGITAL or SUPER ZOOM, so you always know what you are looking at\n• Zoom lock and a stabilizer for steady framing at high zoom\n\nKNOW WHERE\n• Live coordinates, MGRS grid reference, altitude, accuracy and a heading tape on screen\n• Stamp coordinates, altitude, heading and time into every photo\n• Coordinates are also written into the photo's metadata (EXIF); turn on \"Strip GPS metadata when sharing\" to share a copy without it\n\nEVERY SHOT ON A MAP\n• Photos are kept in the app's own offline archive on your iPhone, pinned on a map where you stood\n• Save any photo to the Photos app, share it or delete it\n\nTAG WHAT YOU SPOT\n• Three reticles, a grid and a target tag saved with each shot\n• Four filters: amber, night (phosphor green), thermal-style and black and white\n• The thermal and night looks are colour filters for contrast. They are not heat sensors or night-vision hardware, and the app cannot detect heat or see in the dark.\n\nPRIVACY\nNo account and no sign-up. Location is processed on your iPhone only and is never uploaded.\n\nFREE WITH ADS\nBinoZoom GPS is free with ads, which never appear while you are aiming or capturing. A one-time Remove Ads purchase turns them off; it is not a subscription.\n",
+  "screenshots": [
+    {
+      "src": "assets/apps/binozoom-gps/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/binozoom-gps/shot-08.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ]
+}

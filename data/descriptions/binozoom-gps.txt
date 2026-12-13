@@ -1,0 +1,26 @@
+BinoZoom GPS is a long-range zoom camera with a live GPS and compass display. See far, and know exactly where you were standing and which way you were looking when you took the shot.
+
+SEE FAR
+• Up to 100x digital zoom on top of your iPhone's own optical lenses
+• The display labels each range as OPTICAL, DIGITAL or SUPER ZOOM, so you always know what you are looking at
+• Zoom lock and a stabilizer for steady framing at high zoom
+
+KNOW WHERE
+• Live coordinates, MGRS grid reference, altitude, accuracy and a heading tape on screen
+• Stamp coordinates, altitude, heading and time into every photo
+• Coordinates are also written into the photo's metadata (EXIF); turn on "Strip GPS metadata when sharing" to share a copy without it
+
+EVERY SHOT ON A MAP
+• Photos are kept in the app's own offline archive on your iPhone, pinned on a map where you stood
+• Save any photo to the Photos app, share it or delete it
+
+TAG WHAT YOU SPOT
+• Three reticles, a grid and a target tag saved with each shot
+• Four filters: amber, night (phosphor green), thermal-style and black and white
+• The thermal and night looks are colour filters for contrast. They are not heat sensors or night-vision hardware, and the app cannot detect heat or see in the dark.
+
+PRIVACY
+No account and no sign-up. Location is processed on your iPhone only and is never uploaded.
+
+FREE WITH ADS
+BinoZoom GPS is free with ads, which never appear while you are aiming or capturing. A one-time Remove Ads purchase turns them off; it is not a subscription.

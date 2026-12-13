@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map Area &amp; Distance Calc for iPhone and iPad · Tigran Barseghyan</title>
+<meta name="description" content="Measure area, perimeter and distance by placing points on a map.">
+<link rel="canonical" href="https://developer-barseghyan.github.io/apps/map-area-calculator/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Tigran Barseghyan">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" title="Apps by Tigran Barseghyan, for language models" href="/llms.txt">
+<link rel="stylesheet" href="/assets/site.css?v=20261214">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tigran Barseghyan">
+<meta property="og:title" content="Map Area &amp; Distance Calc for iPhone and iPad · Tigran Barseghyan">
+<meta property="og:description" content="Measure area, perimeter and distance by placing points on a map.">
+<meta property="og:url" content="https://developer-barseghyan.github.io/apps/map-area-calculator/">
+<meta property="og:image" content="https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-01.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://developer-barseghyan.github.io/apps/map-area-calculator/#app",
+      "name": "Map Area & Distance Calc",
+      "description": "Map Area & Distance Calc measures fields, lots, roofs and routes: drop points on a satellite, street or terrain map and read the area, perimeter or path length, calculated geodesically. Units include acres, hectares, square feet, miles and nautical miles, and shapes import and export as KML, GPX and KMZ.",
+      "url": "https://developer-barseghyan.github.io/apps/map-area-calculator/",
+      "image": "https://developer-barseghyan.github.io/assets/icons/map-area.png",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 17.0 or later",
+      "author": {
+        "@id": "https://developer-barseghyan.github.io/#me"
+      },
+      "publisher": {
+        "@id": "https://developer-barseghyan.github.io/#me"
+      },
+      "screenshot": [
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-01.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-02.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-03.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-04.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-05.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-06.webp",
+        "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/shot-07.webp"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6811883479"
+      ],
+      "installUrl": "https://apps.apple.com/app/id6811883479",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/id6811883479"
+      },
+      "softwareVersion": "1.0.0",
+      "datePublished": "2026-09-20",
+      "dateModified": "2026-09-20",
+      "fileSize": "1 MB",
+      "inLanguage": [
+        "en"
+      ],
+      "video": {
+        "@type": "VideoObject",
+        "name": "How Many Acres Is That Field? Measure Land on a Map",
+        "description": "Measure area, perimeter and distance by placing points on a map.",
+        "thumbnailUrl": "https://developer-barseghyan.github.io/assets/apps/map-area-calculator/video.webp",
+        "uploadDate": "2026-11-22T04:26:32-08:00",
+        "embedUrl": "https://www.youtube.com/embed/_KI6Qb7woFY",
+        "url": "https://youtu.be/_KI6Qb7woFY",
+        "duration": "PT60S"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developer-barseghyan.github.io/#me",
+      "name": "Tigran Barseghyan",
+      "url": "https://developer-barseghyan.github.io/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developer-barseghyan.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Apps",
+          "item": "https://developer-barseghyan.github.io/apps/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Map Area & Distance Calc",
+          "item": "https://developer-barseghyan.github.io/apps/map-area-calculator/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Tigran Barseghyan, home"><span class="mono" aria-hidden="true">TB</span>Tigran Barseghyan</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Apps</a>
+      <a class="opt" href="/#about">About</a>
+      <a href="/#support">Support</a>
+      <a class="opt" href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <section class="app-hero" style="--glow:#7fcf95" aria-labelledby="app-title">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/#land">Land and property</a></li><li aria-current="page">Map Area &amp; Distance Calc</li></ol>
+    <div class="app-head">
+      <img class="icon" src="/assets/icons/map-area.png" width="128" height="128" alt="Map Area &amp; Distance Calc app icon">
+      <div>
+        <p class="eyebrow">Utilities · iPhone &amp; iPad</p>
+        <h1 id="app-title">Map Area &amp; Distance Calc</h1>
+        <p class="lede">Measure area, perimeter and distance by placing points on a map.</p>
+      </div>
+    </div>
+    <div class="app-actions"><div class="badges"><a class="badge lg" href="https://apps.apple.com/app/id6811883479" aria-label="Download Map Area &amp; Distance Calc on the App Store"><img class="badge-light" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"><img class="badge-dark" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></div><a class="yt" href="https://youtu.be/_KI6Qb7woFY" aria-label="Watch the Map Area &amp; Distance Calc demo on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Demo</a><a class="yt" href="https://youtu.be/3tc9UG7tiRM" aria-label="Watch the Map Area &amp; Distance Calc Short on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Short</a></div>
+  </section>
+
+  <section class="shots-wrap" aria-label="Screenshots"><div class="shots-nav" aria-hidden="true"><button type="button" data-dir="-1">‹</button><button type="button" data-dir="1">›</button></div><div class="shots" tabindex="0"><img src="/assets/apps/map-area-calculator/shot-01.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 1">
+<img src="/assets/apps/map-area-calculator/shot-02.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 2">
+<img src="/assets/apps/map-area-calculator/shot-03.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 3" loading="lazy" decoding="async">
+<img src="/assets/apps/map-area-calculator/shot-04.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 4" loading="lazy" decoding="async">
+<img src="/assets/apps/map-area-calculator/shot-05.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 5" loading="lazy" decoding="async">
+<img src="/assets/apps/map-area-calculator/shot-06.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 6" loading="lazy" decoding="async">
+<img src="/assets/apps/map-area-calculator/shot-07.webp" width="600" height="1304" alt="Map Area &amp; Distance Calc screenshot 7" loading="lazy" decoding="async"></div></section>
+
+  <div class="app-body">
+    <div>
+      <section class="block" aria-labelledby="short-title">
+        <h2 id="short-title">In short</h2>
+        <p class="summary">Map Area &amp; Distance Calc measures fields, lots, roofs and routes: drop points on a satellite, street or terrain map and read the area, perimeter or path length, calculated geodesically. Units include acres, hectares, square feet, miles and nautical miles, and shapes import and export as KML, GPX and KMZ.</p>
+      </section>
+      <section class="block" aria-labelledby="good-title">
+        <h2 id="good-title">Good for</h2>
+        <ul class="ticks"><li>Sizing a field or lot in acres or hectares</li><li>Measuring a fence line, trail or route</li><li>Estimating roof and solar surfaces</li><li>Moving shapes to and from Google Earth, QGIS or a GPS unit</li></ul>
+      </section>
+      <section class="block" aria-labelledby="watch-title">
+      <h2 id="watch-title">Watch the demo</h2>
+      <div class="watch"><a class="video" href="https://youtu.be/_KI6Qb7woFY">
+        <span class="thumb"><img src="/assets/apps/map-area-calculator/video.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
+        <span class="cap"><img src="/assets/icons/map-area.png" width="36" height="36" alt="Map Area &amp; Distance Calc app icon" loading="lazy"><span><strong>How Many Acres Is That Field? Measure Land on a Map</strong><span>YouTube · 60 s</span></span></span>
+      </a></div>
+    </section>
+      <section class="block desc" aria-labelledby="desc-title">
+        <h2 id="desc-title">From the App Store</h2>
+<p>Map Area Calculator turns your iPhone or iPad into a fast, precise land-measuring tool. Drop a few points on the map and instantly see the area, perimeter or path length — no GPS walk-around, no paperwork.</p>
+<h3>MEASURE ANYTHING ON THE MAP</h3>
+<ul><li>Area mode – outline a field, lot, roof, lake or building and get its area and perimeter</li><li>Distance mode – trace a route, fence line or trail and get the total length</li><li>Marker mode – pin a single point of interest and read its coordinates</li><li>Live preview shows the distance from your last point as you move the crosshair</li><li>Drag any vertex to fine-tune the shape; undo, redo and clear in one tap</li><li>Geodesic calculations account for the curvature of the Earth, so results stay accurate over large distances</li></ul>
+<h3>THREE BASEMAPS</h3>
+<ul><li>Satellite – high-resolution aerial imagery to trace real edges of fields and plots</li><li>Street map – roads, blocks and place names from OpenStreetMap</li><li>Terrain – topographic contours for hikes, trails and rural land</li></ul>
+<h3>UNITS FOR EVERY JOB</h3>
+<ul><li>Area: square meters, hectares, acres, square kilometers, square feet, square miles</li><li>Distance: meters, kilometers, feet, yards, miles, nautical miles</li><li>Switch units at any time — your measurement converts instantly</li></ul>
+<h3>IMPORT &amp; EXPORT</h3>
+<ul><li>Export any shape as KML, GPX or KMZ and share it with Google Earth, QGIS, GPS units or a colleague</li><li>Import KML, GPX and KMZ files from Files, Mail or any other app, or paste XML directly</li><li>Everything you save stays on your device</li></ul>
+<h3>SAVE &amp; ORGANIZE</h3>
+<ul><li>Save measurements with a title, notes, a category (Field, Land, Construction) and a color tag</li><li>Search your saved list and reload any measurement with one tap</li><li>Jump to a location by searching for it or use your current GPS position</li></ul>
+<h3>BUILT FOR</h3>
+<p>Farmers and agronomists sizing fields • Landscapers and contractors quoting jobs • Surveyors and real-estate agents checking lot sizes • Roofers and solar installers estimating surfaces • Hikers, runners and cyclists planning routes • Anyone who has ever wondered &quot;how big is that?&quot;</p>
+<h3>FREE AND PRO</h3>
+<ul><li>Free: two area and two distance measurements, unlimited markers, every basemap and unit</li><li>Map Area Pro: unlimited area and distance measurements — monthly, yearly or a one-time lifetime purchase</li></ul>
+<p>No account. No ads. Just accurate measurements on a beautiful map.</p>
+<p>Subscriptions are billed to your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in Settings › Apple ID › Subscriptions.</p>
+<p>Privacy Policy: <a href="https://developer-barseghyan.github.io/map-area-calculator-support/privacy">https://developer-barseghyan.github.io/map-area-calculator-support/privacy</a></p>
+<p>Terms of Use: <a href="https://developer-barseghyan.github.io/map-area-calculator-support/terms">https://developer-barseghyan.github.io/map-area-calculator-support/terms</a></p>
+<p>Map data © OpenStreetMap contributors, © OpenTopoMap (CC-BY-SA), satellite imagery © Esri.</p>
+      </section>
+      
+    </div>
+    <aside>
+      <div class="panel">
+        <h2>At a glance</h2>
+        <dl class="facts"><dt>Developer</dt><dd>Tigran Barseghyan</dd><dt>Status</dt><dd>Available</dd><dt>Price</dt><dd>Free, in-app purchases</dd><dt>Platforms</dt><dd>iPhone &amp; iPad</dd><dt>Category</dt><dd>Utilities</dd><dt>Requires</dt><dd>iOS 17.0 or later</dd><dt>Languages</dt><dd>English</dd><dt>Size</dt><dd>1 MB</dd><dt>Version</dt><dd>1.0.0, Sep 20, 2026</dd><dt>Released</dt><dd>Sep 20, 2026</dd><dt>Age rating</dt><dd>4+</dd></dl>
+      </div>
+      <div class="panel">
+        <h2>Pricing</h2>
+        <p class="price-line">Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account.</p>
+      </div>
+      <div class="panel">
+        <h2>Help</h2>
+        <ul class="help-links">
+          <li><a href="/map-area-calculator-support/">Support and FAQ</a></li>
+          <li><a href="/map-area-calculator-support/privacy">Privacy policy</a></li>
+          <li><a href="/map-area-calculator-support/terms">Terms of use</a></li>
+          <li><a href="mailto:developer.barseghyan@gmail.com?subject=Map%20Area%20%26%20Distance%20Calc">Email the developer</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title" style="font-size:26px;margin:24px 0 20px">More from Tigran Barseghyan</h2>
+    <div class="grid">
+<a class="card" href="/apps/deed-to-map/" style="--glow:#4f9ad0">
+  <div class="card-top"><img src="/assets/icons/deed-to-map.png" width="64" height="64" alt="Deed to Map app icon" loading="lazy"><div><h4>Deed to Map</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>Read the metes and bounds on a US deed and see the parcel on a satellite map.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+<a class="card" href="/apps/seen-from-space/" style="--glow:#3576de">
+  <div class="card-top"><img src="/assets/icons/seen-from-space.png" width="64" height="64" alt="Seen from Space app icon" loading="lazy"><div><h4>Seen from Space</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>Every clear satellite image of your place since 2018, as a timelapse, with change alerts.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+<a class="card" href="/apps/land-terrain/" style="--glow:#6fb85c">
+  <div class="card-top"><img src="/assets/icons/land-terrain.png" width="64" height="64" alt="Land Terrain: Topo &amp; Drainage app icon" loading="lazy"><div><h4>Land Terrain: Topo &amp; Drainage</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+    </div>
+  </section>
+  <p class="page-meta">App Store details as of Sep 20, 2026. Page updated Dec 14, 2026.</p>
+</div>
+</main>
+<script>
+(function(){var s=document.querySelector('.shots');if(!s)return;var b=document.querySelectorAll('.shots-nav button');
+function u(){b[0].disabled=s.scrollLeft<8;b[1].disabled=s.scrollLeft+s.clientWidth>s.scrollWidth-8;}
+b.forEach(function(x){x.addEventListener('click',function(){s.scrollBy({left:x.dataset.dir*s.clientWidth*.8,behavior:'smooth'});});});
+s.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <span>&copy; 2026 Tigran Barseghyan · Independent iOS developer, Armenia</span>
+      <nav aria-label="Footer">
+        <a href="/#apps">All apps</a>
+        <a href="/#support">Support</a>
+        <a href="mailto:developer.barseghyan@gmail.com">Email</a>
+        <a href="https://www.youtube.com/@TigranBarseghyanApps">YouTube</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+    <p>Apple, the Apple logo, iPhone, iPad and App Store are trademarks of Apple Inc. Google Play, the Google Play logo and YouTube are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

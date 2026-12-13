@@ -1,0 +1,433 @@
+{
+  "developer": {
+    "name": "Tigran Barseghyan",
+    "role": "Independent iOS developer",
+    "country": "Armenia",
+    "email": "developer.barseghyan@gmail.com",
+    "url": "https://developer-barseghyan.github.io/",
+    "appStoreDeveloperId": "1367662357",
+    "youtube": "https://www.youtube.com/@TigranBarseghyanApps",
+    "since": 2022,
+    "playDeveloperId": "TigranBarseghyan"
+  },
+  "families": [
+    {
+      "id": "land",
+      "title": "Land and property",
+      "blurb": "Read a deed, measure a field, watch a place from space and see where the water runs. The four apps share parcels with each other."
+    },
+    {
+      "id": "outdoors",
+      "title": "Sky, mountains and flight",
+      "blurb": "Satellites overhead, the weather on a summit, a drone's way home and a long-range camera that knows where it is pointing."
+    },
+    {
+      "id": "measure",
+      "title": "Measure with the camera",
+      "blurb": "The iPhone camera as a light meter and a window tint meter, with the expected error shown next to every reading."
+    },
+    {
+      "id": "travel",
+      "title": "Travel",
+      "blurb": "Armenia told by people who live here, in your ears and offline."
+    },
+    {
+      "id": "games",
+      "title": "Games and puzzles",
+      "blurb": "Calm games to play offline: color lines, the Hand and Foot card game and logic puzzles with exactly one solution."
+    }
+  ],
+  "apps": [
+    {
+      "slug": "gps-test",
+      "name": "GPS Test Satellite Tracker",
+      "family": "outdoors",
+      "status": "live",
+      "appStoreId": "6791295491",
+      "category": "Navigation",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#3f7fd8",
+      "icon": "gps-test.png",
+      "support": "satellite-tracker-support",
+      "videos": {
+        "demo": "XK2Jotmy--M",
+        "short": "mqEj7X1hK-4"
+      },
+      "tagline": "Live satellite radar, your iPhone's real GPS status and a GPS accuracy test.",
+      "summary": "GPS Test Satellite Tracker shows Starlink, the ISS and other satellites on a compass radar around your location, next to your iPhone's real GPS fix and the navigation satellites (GPS, Galileo, GLONASS, BeiDou, QZSS, SBAS, NavIC) calculated to be above your horizon. A stationary accuracy test plots every fix with CEP50 and CEP95 circles, and coordinates can be shown in military grids and older map datums.",
+      "goodFor": [
+        "Spotting Starlink trains and the ISS as they pass overhead",
+        "Checking how accurate your iPhone's GPS really is at one spot",
+        "Reading your position in UTM, MGRS, USNG, GEOREF or Gauss-Krüger (Pro)",
+        "Sending your position as a report or a one-line text message"
+      ],
+      "limits": [
+        "iOS does not give apps the receiver's raw satellite list, so the satellite view is computed from orbit data. Your position and accuracy are the device's real values.",
+        "Datum conversions are approximate and are not for navigation."
+      ],
+      "pricing": "Free download. Pro features (grids and datums) by in-app purchase."
+    },
+    {
+      "slug": "deed-to-map",
+      "name": "Deed to Map",
+      "family": "land",
+      "status": "live",
+      "appStoreId": "6816499245",
+      "category": "Navigation",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#4f9ad0",
+      "icon": "deed-to-map.png",
+      "support": "deed-to-map-support",
+      "videos": {
+        "demo": "IgeanZB4Ckc",
+        "short": "pdV_jShEgV0"
+      },
+      "tagline": "Read the metes and bounds on a US deed and see the parcel on a satellite map.",
+      "summary": "Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.",
+      "goodFor": [
+        "Landowners and buyers who want to see what their deed describes",
+        "Checking whether a metes and bounds description closes, and finding the call most likely at fault",
+        "Finding property pins and walking boundary lines with GPS (Pro)",
+        "Exporting a parcel to KML, GPX, CSV or a PDF report (Pro)"
+      ],
+      "limits": [
+        "Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.",
+        "Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so."
+      ],
+      "pricing": "Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription."
+    },
+    {
+      "slug": "map-area-calculator",
+      "name": "Map Area & Distance Calc",
+      "family": "land",
+      "status": "live",
+      "appStoreId": "6811883479",
+      "category": "Utilities",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#7fcf95",
+      "icon": "map-area.png",
+      "support": "map-area-calculator-support",
+      "videos": {
+        "demo": "_KI6Qb7woFY",
+        "short": "3tc9UG7tiRM"
+      },
+      "tagline": "Measure area, perimeter and distance by placing points on a map.",
+      "summary": "Map Area & Distance Calc measures fields, lots, roofs and routes: drop points on a satellite, street or terrain map and read the area, perimeter or path length, calculated geodesically. Units include acres, hectares, square feet, miles and nautical miles, and shapes import and export as KML, GPX and KMZ.",
+      "goodFor": [
+        "Sizing a field or lot in acres or hectares",
+        "Measuring a fence line, trail or route",
+        "Estimating roof and solar surfaces",
+        "Moving shapes to and from Google Earth, QGIS or a GPS unit"
+      ],
+      "limits": [],
+      "pricing": "Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account."
+    },
+    {
+      "slug": "seen-from-space",
+      "name": "Seen from Space",
+      "family": "land",
+      "status": "live",
+      "appStoreId": "6818997472",
+      "category": "Utilities",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#3576de",
+      "icon": "seen-from-space.png",
+      "support": "seen-from-space-support",
+      "videos": {
+        "demo": "uoFaE_p80vE",
+        "short": "GUdP8TgYonA"
+      },
+      "tagline": "Every clear satellite image of your place since 2018, as a timelapse, with change alerts.",
+      "summary": "Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.",
+      "goodFor": [
+        "Owners watching rural land or a property from far away",
+        "Seeing when a road, building or clearing appeared near a place",
+        "Comparing US aerial photos year by year",
+        "Knowing in advance when the next satellite passes over"
+      ],
+      "limits": [
+        "Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not."
+      ],
+      "pricing": "Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase."
+    },
+    {
+      "slug": "dronemap",
+      "name": "DroneMap: Terrain & RTH Check",
+      "family": "outdoors",
+      "status": "live",
+      "appStoreId": "6826517871",
+      "category": "Navigation",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#6b9bd1",
+      "icon": "dronemap.png",
+      "support": "dronemap-support",
+      "videos": {
+        "demo": "jCz-CAKK0UA",
+        "short": "z2KltNgZyJM"
+      },
+      "tagline": "Check a drone flight plan and its return-to-home height against the terrain.",
+      "summary": "DroneMap compares a planned drone flight with the ground before takeoff: where the planned altitude meets the terrain, the lowest return-to-home height that clears every ridge on the way back, where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and which parts of the area are hidden from where you stand.",
+      "goodFor": [
+        "Drone pilots flying in hills, valleys and canyons",
+        "Choosing a return-to-home altitude that clears the ground",
+        "Checking legal height above ground over falling terrain",
+        "Planning sun angles for photogrammetry and facade glare (Pro)"
+      ],
+      "limits": [
+        "The ground model has 30 m cells, so buildings, trees, towers and wires are not in it.",
+        "It shows no weather, airspace or no-fly zones and does not connect to the drone."
+      ],
+      "pricing": "The four checks are free. Pro is monthly, yearly (first week free) or a one-time lifetime purchase. No ads, no account."
+    },
+    {
+      "slug": "mountain-weather-summit",
+      "name": "Mountain Weather: Summit",
+      "family": "outdoors",
+      "status": "live",
+      "appStoreId": "6828432475",
+      "category": "Weather",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#8aa6c8",
+      "icon": "summitweather.png",
+      "support": "summitweather-support",
+      "videos": {
+        "demo": "0HmPHck9v5Y",
+        "short": "jlyzc_0GmkU"
+      },
+      "tagline": "Mountain weather for your route, at the hour you reach each point.",
+      "summary": "Mountain Weather: Summit forecasts a hiking or climbing route instead of the town in the valley: cloud base, freezing level, wind, wind chill and precipitation at each point's altitude and at the hour you get there, drawn on a 3D model of the mountain. One verdict names what matters most at the summit, with a turnaround time and the clearest day of the week.",
+      "goodFor": [
+        "Hikers and climbers asking whether the summit will be in cloud",
+        "Seeing where rain turns to snow along a route",
+        "Setting a turnaround time from sunset, pace and storms",
+        "Comparing the days of a week for one summit"
+      ],
+      "limits": [
+        "A planning aid, not a substitute for official mountain warnings. Mountain weather can change faster than any model."
+      ],
+      "pricing": "Free: one plan and the next 48 hours. Pro is a one-time purchase or yearly. No ads, no analytics, no sign-up."
+    },
+    {
+      "slug": "ruby-audio-guide",
+      "name": "Ruby Audio Guide",
+      "family": "travel",
+      "status": "live",
+      "appStoreId": "1628887991",
+      "playId": "com.tbnt.ruby.android",
+      "category": "Travel",
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "glow": "#3b8fd9",
+      "icon": "ruby.png",
+      "support": "ruby-support",
+      "videos": {
+        "demo": "fbAo5dsbeQ4",
+        "short": "ASbImoIjeW0"
+      },
+      "tagline": "Offline narrated audio guides to Armenia, from Yerevan to Tatev.",
+      "summary": "Ruby Audio Guide has narrated guides to Yerevan, Garni, Geghard, Khor Virap, Etchmiadzin, Zvartnots, Tatev, Sevanavank, Haghartsin, Goshavank and more, in English or Russian. Guides download once and play offline, chapter by chapter, with practical tips from people who live in Armenia.",
+      "goodFor": [
+        "Independent travellers and road trips in Armenia",
+        "Cruise and layover visitors with a few hours",
+        "Diaspora coming home",
+        "Listening without mobile data or roaming"
+      ],
+      "limits": [],
+      "pricing": "The Yerevan guide is free and every other guide has a free excerpt. Buy one guide or the whole library once. No subscription, no ads."
+    },
+    {
+      "slug": "new-lines",
+      "name": "New Lines: Color Match",
+      "family": "games",
+      "status": "live",
+      "appStoreId": "1616641155",
+      "playId": "com.tb.norlines",
+      "category": "Puzzle game",
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "glow": "#ef5d7a",
+      "icon": "new-lines.png",
+      "support": "newlines-support",
+      "tagline": "A modern remake of the classic Lines color-ball puzzle.",
+      "summary": "New Lines is a relaxing puzzle game: line up four or more balls of one color, horizontally, vertically or diagonally, to clear them before the board fills up. It has 57 levels in two packages, four kinds of bombs, undo and a preview of the next balls.",
+      "goodFor": [
+        "Fans of the classic Lines game",
+        "Short, relaxing puzzle sessions"
+      ],
+      "limits": [],
+      "pricing": "Free to play. Coins are earned by playing or bought in the store."
+    },
+    {
+      "slug": "hand-and-foot",
+      "name": "Hand and Foot: Canasta Offline",
+      "family": "games",
+      "status": "live",
+      "playId": "com.tigranbarseghyan.handandfoot",
+      "category": "Card game",
+      "platforms": [
+        "Android"
+      ],
+      "glow": "#2f8f5b",
+      "icon": "hand-and-foot.png",
+      "support": "handandfoot-support",
+      "tagline": "The Hand and Foot canasta card game, offline, with your own house rules.",
+      "summary": "Hand and Foot: Canasta Offline is the family canasta game for 2, 3, 4 or 6 players against computer opponents and partners at three levels. Every house rule can be set and saved, cards come in large sizes with light, dark and high-contrast themes, and the game saves after every move.",
+      "goodFor": [
+        "Families who play Hand and Foot at the kitchen table",
+        "Playing canasta offline against the computer",
+        "Players who want large cards, high contrast or a left-handed layout",
+        "Learning the game with a tutorial and \"Why?\" hints"
+      ],
+      "limits": [],
+      "pricing": "Free, with ads only between rounds. A one-time Remove Ads purchase turns them off."
+    },
+    {
+      "slug": "land-terrain",
+      "name": "Land Terrain: Topo & Drainage",
+      "family": "land",
+      "status": "soon",
+      "category": "Navigation",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#6fb85c",
+      "icon": "land-terrain.png",
+      "support": "land-terrain-support",
+      "tagline": "Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.",
+      "summary": "Land Terrain shows where water flows on a parcel, where a pond could sit and how much it would hold, how steep a driveway is and how much water drains through a creek crossing. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and works offline once a parcel is downloaded.",
+      "goodFor": [
+        "Owners and buyers of rural land in the United States",
+        "Planning a pond or a driveway before hiring help",
+        "Finding the flat, buildable ground on a parcel",
+        "Bringing a boundary from Deed to Map, KML, KMZ, GPX or GeoJSON"
+      ],
+      "limits": [
+        "A planning tool, not a survey and not an engineering design.",
+        "The land has to be in the United States, because the elevation data comes from the USGS."
+      ],
+      "pricing": "Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription."
+    },
+    {
+      "slug": "window-tint-meter",
+      "name": "Window Tint Meter: Legal Check",
+      "family": "measure",
+      "status": "soon",
+      "category": "Utilities",
+      "platforms": [
+        "iPhone"
+      ],
+      "glow": "#9fb3d6",
+      "icon": "tint-meter.png",
+      "support": "tint-meter-support",
+      "tagline": "Measure a window's tint (VLT) with the iPhone camera and check it against the law.",
+      "summary": "Window Tint Meter reads the visible light transmission (VLT) of car, home or office glass with the iPhone camera: window down, window up, and the result comes with an uncertainty band, a confidence grade, the film shade it most likely matches and the legal limit for that window in 83 regions.",
+      "goodFor": [
+        "Drivers checking whether their tint is legal before an inspection or a move",
+        "Buyers checking a used car's film",
+        "Measuring home or office window film"
+      ],
+      "limits": [
+        "Not a calibrated or certified instrument, and not for enforcement or inspection.",
+        "Legal limits are informational and are not legal advice."
+      ],
+      "pricing": "Three full measurements a month are free. Pro is a one-time purchase. No subscription, no ads."
+    },
+    {
+      "slug": "lemma",
+      "name": "Lemma: Nonogram Logic Puzzles",
+      "family": "games",
+      "status": "soon",
+      "category": "Puzzle game",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "glow": "#f7a63c",
+      "icon": "lemma.png",
+      "support": "lemma-support",
+      "tagline": "Nonogram, Star Battle, Hashi and Shikaku, each with exactly one solution.",
+      "summary": "Lemma is a collection of four classic logic puzzles, Nonogram, Star Battle, Hashi and Shikaku, where every puzzle has exactly one solution and can be solved by reasoning alone. It has a new daily for each type, hints that explain the next step, four difficulty levels and iCloud sync, in 18 languages.",
+      "goodFor": [
+        "People who like logic puzzles without guessing",
+        "A daily puzzle habit with streaks",
+        "Learning solving techniques from hints"
+      ],
+      "limits": [],
+      "pricing": "Free to play, with ads between puzzles (never during play). Coin packs and a one-time ad removal are in-app purchases."
+    },
+    {
+      "slug": "binozoom-gps",
+      "name": "BinoZoom GPS: Zoom Camera",
+      "family": "outdoors",
+      "status": "soon",
+      "category": "Photo & Video",
+      "platforms": [
+        "iPhone"
+      ],
+      "glow": "#c9a227",
+      "icon": "binozoom.png",
+      "support": "binozoom-support",
+      "tagline": "A long-range zoom camera with a GPS and compass display that stamps every photo.",
+      "summary": "BinoZoom GPS is a zoom camera with a live heads-up display of coordinates, altitude, heading and accuracy. Each photo can be stamped with where and when it was taken and kept in an offline archive with a map. Reticles, a grid, a target tag and amber, night, thermal-style and black-and-white filters help with spotting.",
+      "goodFor": [
+        "Scouting from a distance and logging every spot",
+        "Photos that prove where and when they were taken",
+        "Hikers, birders and anyone who wants to see far"
+      ],
+      "limits": [
+        "Zoom beyond the iPhone's own lenses is digital, and the display labels each range as optical, digital or super zoom.",
+        "The thermal and night looks are color filters for contrast. The app cannot detect heat or see in the dark."
+      ],
+      "pricing": "Free, with ads. A one-time Remove Ads purchase turns them off."
+    },
+    {
+      "slug": "light-meter",
+      "name": "Light Meter: Lux & Exposure",
+      "family": "measure",
+      "status": "soon",
+      "category": "Photo & Video",
+      "platforms": [
+        "iPhone"
+      ],
+      "glow": "#f2b544",
+      "icon": "light-meter.png",
+      "support": "light-meter-support",
+      "tagline": "An exposure meter for film cameras and a lux meter, using the iPhone camera.",
+      "summary": "Light Meter is two meters in one: an exposure meter for film cameras with spot or average metering, aperture or shutter priority and real dial values, and a lux meter for plants, desks, studios and aquariums with a plain guide to what the light is good for. Every reading shows its expected error.",
+      "goodFor": [
+        "Film photographers metering with an older camera",
+        "Checking light levels for houseplants, seedlings, desks or video",
+        "Logging exposures with frame numbers and notes"
+      ],
+      "limits": [
+        "A phone camera is a good meter, not a lab instrument: about ±1/3 stop or ±10% once calibrated, ±1/2 stop or ±25% otherwise."
+      ],
+      "pricing": "Free. Pro is a one-time purchase. No subscription, no ads, no data collected."
+    }
+  ]
+}

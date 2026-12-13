@@ -1,0 +1,39 @@
+Topo contours and drainage for land in the United States, from free USGS lidar: every contour line, every flow path, and the watershed above any point on your parcel.
+
+The app works anywhere in the world; the land has to be in the US.
+
+Where does the water go on my land? Where could a pond go, and how much would it hold? Is this driveway too steep? Land Terrain answers all three from USGS 1-meter lidar, the free bare-earth elevation the U.S. Geological Survey publishes for most of the country. Draw your parcel, and the app downloads its elevation once and keeps it on your phone. Every tool then works offline, out on the land.
+
+WHERE THE WATER GOES
+• Flow paths draining half an acre, five acres and fifty acres
+• Wet spots where water stands after rain
+• Tap anywhere to see the whole watershed above that point: its area, its main flow path and its average slope
+• An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.
+
+PLAN A POND (Pro)
+• Pick a dam site and slide the height
+• See the water surface, the volume in acre-feet and gallons, the deepest water and the dam length
+• The height–volume curve shows where it would spill over a ridge
+
+CHECK A GRADE (Pro)
+• Draw a driveway, road or trail
+• See its profile, its steepest 33 ft stretch and every stretch steeper than your limit
+
+AND MORE
+• Slope map with buildable acres inside your boundary
+• Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief
+• Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate
+• Place a culvert (Pro): route water through a road fill the elevation data cannot see
+• PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV
+• Import your boundary from KML, KMZ, GPX or GeoJSON, or from Deed to Map
+• Explore any spot without saving it
+
+HONEST BY DESIGN
+Every result shows the data it came from: the lidar resolution, the survey year and the date you downloaded it. Land Terrain is a planning tool, not a survey or an engineering design. Verify on site and with a professional before you build.
+
+PRIVATE
+No account, no analytics, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between.
+
+Free: one parcel with the Terrain, Water and Slope layers, plus Explore. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels and every tool.
+
+Coverage: land in the United States only. Most of the lower 48 states and Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar today. Elsewhere in the US, including Alaska, Guam, the Northern Mariana Islands and American Samoa, the app offers 10 m elevation for slope and rough flow paths and tells you which tools need lidar.

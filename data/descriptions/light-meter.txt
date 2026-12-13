@@ -1,0 +1,37 @@
+Two meters in one app: an exposure meter for your film camera, and a lux meter for plants, desks, studios and everything else.
+
+FOR FILM PHOTOGRAPHERS
+• Spot metering with a movable spot, or center-weighted average
+• Aperture or shutter priority: lock one, read the other
+• Full, half and third stops, rounded to the real values on your dial: f/5.6, 1/125, 1/320
+• The Same exposure row shows every equivalent in one line: f/8 at 1/500, f/11 at 1/250, f/16 at 1/125. Tap one to set it
+• Hold a reading, then save it with a frame number and a note
+• Save your cameras and films, with each camera's aperture and shutter range
+• More than 40 films built in, or any ISO from 6 to 12800
+• Reciprocity correction for long exposures (Pro)
+
+FOR MEASURING LIGHT
+• Illuminance in lux or foot-candles
+• A plain-language guide to what the light is good for: office work, reading, kitchens, houseplants from pothos to cacti, seedlings, video lighting, aquariums and reptile basking spots
+• The maximum over the last 30 seconds
+• Color temperature in Kelvin (Pro)
+• Front camera for light falling on the phone, or rear camera for a surface
+• Save readings with the place and time
+
+HONEST ACCURACY
+The app uses the iPhone camera as its light sensor with the exposure locked, so readings come from the light and not from the camera's automatic adjustments. Every iPhone gets an automatic profile on first launch. For the best accuracy, calibrate it once against your own meter or a reference, then run three check points: Sunny 16 outdoors, a 500 lux desk, and low light.
+Every reading shows its expected error next to it: ±1/3 stop or ±10% once calibrated with a clean signal, ±1/2 stop or ±25% otherwise, and "low light" when the light is too dim for more. A phone camera is a good meter, not a lab instrument, and the app says so.
+
+PRO: ONE-TIME PURCHASE
+• Unlimited cameras, films and saved readings (the free version keeps 3 cameras and 10 readings)
+• Reciprocity correction for long exposures
+• Color temperature in Lux mode
+• Export readings as CSV
+• Future Pro features included
+No subscription, no ads, no trial.
+
+PRIVACY: NO DATA COLLECTED
+No account, no analytics, no ads. Nothing is recorded or uploaded: the camera is used only as a light sensor, and your cameras, films and readings stay on your iPhone.
+
+Terms of Use: https://developer-barseghyan.github.io/light-meter-support/terms
+Privacy Policy: https://developer-barseghyan.github.io/light-meter-support/privacy

@@ -1,0 +1,90 @@
+{
+  "source": "appstore",
+  "trackName": "Seen from Space: Satellite Map",
+  "description": "Watch your land or property from space. Every clear satellite image of your place since 2018 plays as a timelapse, the app lists what changed with the date, the size and a before and after, and it tells you when a new image arrives. Free for one place, no account.\n\nSINCE 2018, AS A FILM\n• One clear Sentinel-2 image per season since 2018, built on your phone in seconds, played as a timelapse with a scrubber\n• 2.5 km around your pin at 10 m: fields, clearings, roads and buildings show; cars and people do not\n• Share it as a video\n\nWHAT CHANGED, WITH DATES\n• A list of lasting changes near your pin: construction, ground cleared, regrowth, water, each with its size, distance and direction from your pin and the date it first showed\n• Before and after for every change, and a plain note on how it was found\n• Seasonal and farming changes kept apart, so a harvest is not news\n• No change is an answer too: \"No lasting change within 2.5 km since 2018\"\n\nALERTS THAT SAY WHAT HAPPENED\n• When a new image arrives: \"New image of Cabin: no change\", or what changed and where\n• Know in advance when the next satellite passes over\n\nHISTORICAL AERIAL PHOTOS (United States)\n• Aerial photos down to 0.3 m for any US address, year by year since 2010 (1 m in the oldest flights, 0.6 m or 0.3 m in newer ones)\n• Play the aerial years on the same timeline, or compare two years side by side\n\nYOUR PARCEL, NOT JUST A POINT\n• Draw your boundary, import a KML, KMZ or GPX file, or bring it from Deed to Map\n• Changes inside, touching or near your parcel, listed in that order\n\nFOR\nLand owners watching rural land from far away · farmers and ranchers · home buyers and sellers · builders and site managers · anyone keeping an eye on a place they care about.\n\nFree: one place with its whole film since 2018, the newest change in full, one boundary, and alerts when something changes. Seen from Space Pro adds: films and changes for every place, every change with its details, alerts with size, kind and direction, the sharper US aerial years, a 5 km view, clean exports, all commercial and radar satellites, and alerts before a pass. Try Annual free for 7 days, or buy Lifetime once.\n\nImagery: Copernicus Sentinel-2 (ESA) via Microsoft Planetary Computer and Element 84 Earth Search; USDA NAIP aerial photography via Microsoft Planetary Computer and USGS. Changes are computed on your phone from the images' colours; no AI model and no server. Your points and boundaries never leave your phone except as the area of the image you request.\n\nContains modified Copernicus Sentinel data 2026. Seen from Space is independent and not affiliated with ESA, NASA, USGS or any satellite operator.\n\nPrivacy policy: https://developer-barseghyan.github.io/seen-from-space-support/privacy\nTerms of use: https://developer-barseghyan.github.io/seen-from-space-support/terms",
+  "version": "1.2",
+  "released": "2026-10-14",
+  "updated": "2026-12-02",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "18.0",
+  "sizeMB": 18,
+  "languages": [
+    "EN"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Utilities",
+    "Education"
+  ],
+  "bundleId": "com.tigranbarseghyan.SeenFromSpace",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/seen-from-space/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-08.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/seen-from-space/shot-09.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/seen-from-space/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "uoFaE_p80vE",
+      "title": "How Old Is Google Earth Imagery? See a Satellite Image From Last Week",
+      "uploadDate": "2026-11-08T23:40:46-08:00",
+      "seconds": 60
+    },
+    "short": {
+      "id": "GUdP8TgYonA",
+      "title": "See Your Land From Space, by Date #shorts",
+      "uploadDate": "2026-11-08T23:47:31-08:00",
+      "seconds": 59
+    }
+  }
+}

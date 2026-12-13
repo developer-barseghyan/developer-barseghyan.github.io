@@ -1,0 +1,85 @@
+{
+  "source": "appstore",
+  "trackName": "DroneMap: Terrain & RTH Check",
+  "description": "Return-to-home flies a drone back at one fixed height above the spot where it took off. When a ridge between you and the drone rises higher than that, the drone flies straight into it. In hills, valleys and canyons this is how many drones are lost.\n\nDroneMap compares your plan with the ground before you launch. Set the takeoff point, draw the area, enter your flight and RTH heights, and four checks run on your iPhone.\n\nTerrain marks on a red, amber and green map where the planned altitude meets the ground or comes closer than your margin, and gives the altitude that clears the whole area.\n\nSafe RTH gives the lowest return-to-home setting that clears the ground on the way back from anywhere in the area, and draws the line from the point that sets it.\n\nLegal AGL finds where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and the band of altitudes that is both legal and clear, or tells you that no such band exists.\n\nLine of sight shows which parts of the area are hidden behind terrain from where you stand, with Earth curvature and the 2.4 or 5.8 GHz Fresnel zone, and the nearby spot that sees the most (\"+48% of area visible from here\").\n\nA side view from takeoff to any point shows the ground, your flight and RTH lines, the margin and the legal limit; slide a finger along it to read your height above the ground. Tap corners or place a circle, drag and add corners, undo any step, and work in meters or feet. Two sample sites in Utah, one unsafe and one clear, open without a connection.\n\nFree for everyone: the four checks, the side view, three saved sites and PNG images to share. No account, no ads, no tracking.\n\nDroneMap Pro adds:\nSun planner with the hours when the sun stands between your chosen angles for photogrammetry, and facade glare for inspections\nImport of KML, KMZ and GPX areas and waypoint missions\nPDF preflight report and KML export\nSaved sites downloaded for checks without signal\nAreas larger than 2 km (1.2 mi) across\nUnlimited saved sites\n\nGround heights come from a bare-earth model with 30 m cells, so buildings, trees, towers and wires are not in it. DroneMap helps you prepare a flight; you stay responsible for flying it. It shows no weather, airspace or no-fly zones and does not connect to the drone.\n\nDroneMap Pro is a monthly or yearly subscription (the yearly plan begins with a free week) or a single lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Payment is charged to your Apple Account; manage or cancel it in your Apple Account settings.\n\nTerms of Use (EULA): https://developer-barseghyan.github.io/dronemap-support/terms\nPrivacy Policy: https://developer-barseghyan.github.io/dronemap-support/privacy",
+  "version": "1.0",
+  "released": "2026-11-19",
+  "updated": "2026-11-19",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "17.0",
+  "sizeMB": 4,
+  "languages": [
+    "EN"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Navigation",
+    "Utilities"
+  ],
+  "bundleId": "com.tigranbarseghyan.DroneMap",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/dronemap/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/dronemap/shot-08.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/dronemap/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "jCz-CAKK0UA",
+      "title": "What RTH Altitude Is Safe? Check Return to Home Against Terrain",
+      "uploadDate": "2026-11-21T12:34:47-08:00",
+      "seconds": 60
+    },
+    "short": {
+      "id": "z2KltNgZyJM",
+      "title": "Your RTH altitude may be too low #shorts #drone",
+      "uploadDate": "2026-11-21T12:44:06-08:00",
+      "seconds": 59
+    }
+  }
+}

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DroneMap: Terrain &amp; RTH Check for iPhone and iPad · Tigran Barseghyan</title>
+<meta name="description" content="Check a drone flight plan and its return-to-home height against the terrain.">
+<link rel="canonical" href="https://developer-barseghyan.github.io/apps/dronemap/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Tigran Barseghyan">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" title="Apps by Tigran Barseghyan, for language models" href="/llms.txt">
+<link rel="stylesheet" href="/assets/site.css?v=20261214">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tigran Barseghyan">
+<meta property="og:title" content="DroneMap: Terrain &amp; RTH Check for iPhone and iPad · Tigran Barseghyan">
+<meta property="og:description" content="Check a drone flight plan and its return-to-home height against the terrain.">
+<meta property="og:url" content="https://developer-barseghyan.github.io/apps/dronemap/">
+<meta property="og:image" content="https://developer-barseghyan.github.io/assets/apps/dronemap/shot-01.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://developer-barseghyan.github.io/apps/dronemap/#app",
+      "name": "DroneMap: Terrain & RTH Check",
+      "description": "DroneMap compares a planned drone flight with the ground before takeoff: where the planned altitude meets the terrain, the lowest return-to-home height that clears every ridge on the way back, where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and which parts of the area are hidden from where you stand.",
+      "url": "https://developer-barseghyan.github.io/apps/dronemap/",
+      "image": "https://developer-barseghyan.github.io/assets/icons/dronemap.png",
+      "applicationCategory": "NavigationApplication",
+      "operatingSystem": "iOS 17.0 or later",
+      "author": {
+        "@id": "https://developer-barseghyan.github.io/#me"
+      },
+      "publisher": {
+        "@id": "https://developer-barseghyan.github.io/#me"
+      },
+      "screenshot": [
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-01.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-02.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-03.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-04.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-05.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-06.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-07.webp",
+        "https://developer-barseghyan.github.io/assets/apps/dronemap/shot-08.webp"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6826517871"
+      ],
+      "installUrl": "https://apps.apple.com/app/id6826517871",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/id6826517871"
+      },
+      "softwareVersion": "1.0",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "fileSize": "4 MB",
+      "inLanguage": [
+        "en"
+      ],
+      "video": {
+        "@type": "VideoObject",
+        "name": "What RTH Altitude Is Safe? Check Return to Home Against Terrain",
+        "description": "Check a drone flight plan and its return-to-home height against the terrain.",
+        "thumbnailUrl": "https://developer-barseghyan.github.io/assets/apps/dronemap/video.webp",
+        "uploadDate": "2026-11-21T12:34:47-08:00",
+        "embedUrl": "https://www.youtube.com/embed/jCz-CAKK0UA",
+        "url": "https://youtu.be/jCz-CAKK0UA",
+        "duration": "PT60S"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developer-barseghyan.github.io/#me",
+      "name": "Tigran Barseghyan",
+      "url": "https://developer-barseghyan.github.io/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developer-barseghyan.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Apps",
+          "item": "https://developer-barseghyan.github.io/apps/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DroneMap: Terrain & RTH Check",
+          "item": "https://developer-barseghyan.github.io/apps/dronemap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Tigran Barseghyan, home"><span class="mono" aria-hidden="true">TB</span>Tigran Barseghyan</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Apps</a>
+      <a class="opt" href="/#about">About</a>
+      <a href="/#support">Support</a>
+      <a class="opt" href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <section class="app-hero" style="--glow:#6b9bd1" aria-labelledby="app-title">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/#outdoors">Sky, mountains and flight</a></li><li aria-current="page">DroneMap: Terrain &amp; RTH Check</li></ol>
+    <div class="app-head">
+      <img class="icon" src="/assets/icons/dronemap.png" width="128" height="128" alt="DroneMap: Terrain &amp; RTH Check app icon">
+      <div>
+        <p class="eyebrow">Navigation · iPhone &amp; iPad</p>
+        <h1 id="app-title">DroneMap: Terrain &amp; RTH Check</h1>
+        <p class="lede">Check a drone flight plan and its return-to-home height against the terrain.</p>
+      </div>
+    </div>
+    <div class="app-actions"><div class="badges"><a class="badge lg" href="https://apps.apple.com/app/id6826517871" aria-label="Download DroneMap: Terrain &amp; RTH Check on the App Store"><img class="badge-light" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"><img class="badge-dark" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></div><a class="yt" href="https://youtu.be/jCz-CAKK0UA" aria-label="Watch the DroneMap: Terrain &amp; RTH Check demo on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Demo</a><a class="yt" href="https://youtu.be/z2KltNgZyJM" aria-label="Watch the DroneMap: Terrain &amp; RTH Check Short on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Short</a></div>
+  </section>
+
+  <section class="shots-wrap" aria-label="Screenshots"><div class="shots-nav" aria-hidden="true"><button type="button" data-dir="-1">‹</button><button type="button" data-dir="1">›</button></div><div class="shots" tabindex="0"><img src="/assets/apps/dronemap/shot-01.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 1">
+<img src="/assets/apps/dronemap/shot-02.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 2">
+<img src="/assets/apps/dronemap/shot-03.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 3" loading="lazy" decoding="async">
+<img src="/assets/apps/dronemap/shot-04.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 4" loading="lazy" decoding="async">
+<img src="/assets/apps/dronemap/shot-05.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 5" loading="lazy" decoding="async">
+<img src="/assets/apps/dronemap/shot-06.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 6" loading="lazy" decoding="async">
+<img src="/assets/apps/dronemap/shot-07.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 7" loading="lazy" decoding="async">
+<img src="/assets/apps/dronemap/shot-08.webp" width="600" height="1304" alt="DroneMap: Terrain &amp; RTH Check screenshot 8" loading="lazy" decoding="async"></div></section>
+
+  <div class="app-body">
+    <div>
+      <section class="block" aria-labelledby="short-title">
+        <h2 id="short-title">In short</h2>
+        <p class="summary">DroneMap compares a planned drone flight with the ground before takeoff: where the planned altitude meets the terrain, the lowest return-to-home height that clears every ridge on the way back, where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and which parts of the area are hidden from where you stand.</p>
+      </section>
+      <section class="block" aria-labelledby="good-title">
+        <h2 id="good-title">Good for</h2>
+        <ul class="ticks"><li>Drone pilots flying in hills, valleys and canyons</li><li>Choosing a return-to-home altitude that clears the ground</li><li>Checking legal height above ground over falling terrain</li><li>Planning sun angles for photogrammetry and facade glare (Pro)</li></ul>
+      </section>
+      <section class="block" aria-labelledby="watch-title">
+      <h2 id="watch-title">Watch the demo</h2>
+      <div class="watch"><a class="video" href="https://youtu.be/jCz-CAKK0UA">
+        <span class="thumb"><img src="/assets/apps/dronemap/video.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
+        <span class="cap"><img src="/assets/icons/dronemap.png" width="36" height="36" alt="DroneMap: Terrain &amp; RTH Check app icon" loading="lazy"><span><strong>What RTH Altitude Is Safe? Check Return to Home Against Terrain</strong><span>YouTube · 60 s</span></span></span>
+      </a></div>
+    </section>
+      <section class="block desc" aria-labelledby="desc-title">
+        <h2 id="desc-title">From the App Store</h2>
+<p>Return-to-home flies a drone back at one fixed height above the spot where it took off. When a ridge between you and the drone rises higher than that, the drone flies straight into it. In hills, valleys and canyons this is how many drones are lost.</p>
+<p>DroneMap compares your plan with the ground before you launch. Set the takeoff point, draw the area, enter your flight and RTH heights, and four checks run on your iPhone.</p>
+<p>Terrain marks on a red, amber and green map where the planned altitude meets the ground or comes closer than your margin, and gives the altitude that clears the whole area.</p>
+<p>Safe RTH gives the lowest return-to-home setting that clears the ground on the way back from anywhere in the area, and draws the line from the point that sets it.</p>
+<p>Legal AGL finds where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and the band of altitudes that is both legal and clear, or tells you that no such band exists.</p>
+<p>Line of sight shows which parts of the area are hidden behind terrain from where you stand, with Earth curvature and the 2.4 or 5.8 GHz Fresnel zone, and the nearby spot that sees the most (&quot;+48% of area visible from here&quot;).</p>
+<p>A side view from takeoff to any point shows the ground, your flight and RTH lines, the margin and the legal limit; slide a finger along it to read your height above the ground. Tap corners or place a circle, drag and add corners, undo any step, and work in meters or feet. Two sample sites in Utah, one unsafe and one clear, open without a connection.</p>
+<p>Free for everyone: the four checks, the side view, three saved sites and PNG images to share. No account, no ads, no tracking.</p>
+<p>DroneMap Pro adds:</p>
+<ul><li>Sun planner with the hours when the sun stands between your chosen angles for photogrammetry, and facade glare for inspections</li><li>Import of KML, KMZ and GPX areas and waypoint missions</li><li>PDF preflight report and KML export</li><li>Saved sites downloaded for checks without signal</li><li>Areas larger than 2 km (1.2 mi) across</li><li>Unlimited saved sites</li></ul>
+<p>Ground heights come from a bare-earth model with 30 m cells, so buildings, trees, towers and wires are not in it. DroneMap helps you prepare a flight; you stay responsible for flying it. It shows no weather, airspace or no-fly zones and does not connect to the drone.</p>
+<p>DroneMap Pro is a monthly or yearly subscription (the yearly plan begins with a free week) or a single lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Payment is charged to your Apple Account; manage or cancel it in your Apple Account settings.</p>
+<p>Terms of Use (EULA): <a href="https://developer-barseghyan.github.io/dronemap-support/terms">https://developer-barseghyan.github.io/dronemap-support/terms</a></p>
+<p>Privacy Policy: <a href="https://developer-barseghyan.github.io/dronemap-support/privacy">https://developer-barseghyan.github.io/dronemap-support/privacy</a></p>
+      </section>
+      <section class="block" aria-labelledby="limits-title">
+      <h2 id="limits-title">Good to know</h2>
+      <ul class="notes"><li>The ground model has 30 m cells, so buildings, trees, towers and wires are not in it.</li><li>It shows no weather, airspace or no-fly zones and does not connect to the drone.</li></ul>
+    </section>
+    </div>
+    <aside>
+      <div class="panel">
+        <h2>At a glance</h2>
+        <dl class="facts"><dt>Developer</dt><dd>Tigran Barseghyan</dd><dt>Status</dt><dd>Available</dd><dt>Price</dt><dd>Free, in-app purchases</dd><dt>Platforms</dt><dd>iPhone &amp; iPad</dd><dt>Category</dt><dd>Navigation</dd><dt>Requires</dt><dd>iOS 17.0 or later</dd><dt>Languages</dt><dd>English</dd><dt>Size</dt><dd>4 MB</dd><dt>Version</dt><dd>1.0, Nov 19, 2026</dd><dt>Released</dt><dd>Nov 19, 2026</dd><dt>Age rating</dt><dd>4+</dd></dl>
+      </div>
+      <div class="panel">
+        <h2>Pricing</h2>
+        <p class="price-line">The four checks are free. Pro is monthly, yearly (first week free) or a one-time lifetime purchase. No ads, no account.</p>
+      </div>
+      <div class="panel">
+        <h2>Help</h2>
+        <ul class="help-links">
+          <li><a href="/dronemap-support/">Support and FAQ</a></li>
+          <li><a href="/dronemap-support/privacy">Privacy policy</a></li>
+          <li><a href="/dronemap-support/terms">Terms of use</a></li>
+          <li><a href="mailto:developer.barseghyan@gmail.com?subject=DroneMap%3A%20Terrain%20%26%20RTH%20Check">Email the developer</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title" style="font-size:26px;margin:24px 0 20px">More from Tigran Barseghyan</h2>
+    <div class="grid">
+<a class="card" href="/apps/gps-test/" style="--glow:#3f7fd8">
+  <div class="card-top"><img src="/assets/icons/gps-test.png" width="64" height="64" alt="GPS Test Satellite Tracker app icon" loading="lazy"><div><h4>GPS Test Satellite Tracker</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>Live satellite radar, your iPhone&#x27;s real GPS status and a GPS accuracy test.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+<a class="card" href="/apps/mountain-weather-summit/" style="--glow:#8aa6c8">
+  <div class="card-top"><img src="/assets/icons/summitweather.png" width="64" height="64" alt="Mountain Weather: Summit app icon" loading="lazy"><div><h4>Mountain Weather: Summit</h4><div class="chips"><span class="chip new">New</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>Mountain weather for your route, at the hour you reach each point.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+<a class="card" href="/apps/binozoom-gps/" style="--glow:#c9a227">
+  <div class="card-top"><img src="/assets/icons/binozoom.png" width="64" height="64" alt="BinoZoom GPS: Zoom Camera app icon" loading="lazy"><div><h4>BinoZoom GPS: Zoom Camera</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone</span></div></div></div>
+  <p>A long-range zoom camera with a GPS and compass display that stamps every photo.</p>
+  <span class="more">Learn more <span aria-hidden="true">›</span></span>
+</a>
+    </div>
+  </section>
+  <p class="page-meta">App Store details as of Nov 19, 2026. Page updated Dec 14, 2026.</p>
+</div>
+</main>
+<script>
+(function(){var s=document.querySelector('.shots');if(!s)return;var b=document.querySelectorAll('.shots-nav button');
+function u(){b[0].disabled=s.scrollLeft<8;b[1].disabled=s.scrollLeft+s.clientWidth>s.scrollWidth-8;}
+b.forEach(function(x){x.addEventListener('click',function(){s.scrollBy({left:x.dataset.dir*s.clientWidth*.8,behavior:'smooth'});});});
+s.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <span>&copy; 2026 Tigran Barseghyan · Independent iOS developer, Armenia</span>
+      <nav aria-label="Footer">
+        <a href="/#apps">All apps</a>
+        <a href="/#support">Support</a>
+        <a href="mailto:developer.barseghyan@gmail.com">Email</a>
+        <a href="https://www.youtube.com/@TigranBarseghyanApps">YouTube</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+    <p>Apple, the Apple logo, iPhone, iPad and App Store are trademarks of Apple Inc. Google Play, the Google Play logo and YouTube are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

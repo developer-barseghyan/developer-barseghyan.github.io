@@ -1,0 +1,80 @@
+{
+  "source": "appstore",
+  "trackName": "Map Area & Distance Calc",
+  "description": "Map Area Calculator turns your iPhone or iPad into a fast, precise land-measuring tool. Drop a few points on the map and instantly see the area, perimeter or path length — no GPS walk-around, no paperwork.\n\nMEASURE ANYTHING ON THE MAP\n• Area mode – outline a field, lot, roof, lake or building and get its area and perimeter\n• Distance mode – trace a route, fence line or trail and get the total length\n• Marker mode – pin a single point of interest and read its coordinates\n• Live preview shows the distance from your last point as you move the crosshair\n• Drag any vertex to fine-tune the shape; undo, redo and clear in one tap\n• Geodesic calculations account for the curvature of the Earth, so results stay accurate over large distances\n\nTHREE BASEMAPS\n• Satellite – high-resolution aerial imagery to trace real edges of fields and plots\n• Street map – roads, blocks and place names from OpenStreetMap\n• Terrain – topographic contours for hikes, trails and rural land\n\nUNITS FOR EVERY JOB\n• Area: square meters, hectares, acres, square kilometers, square feet, square miles\n• Distance: meters, kilometers, feet, yards, miles, nautical miles\n• Switch units at any time — your measurement converts instantly\n\nIMPORT & EXPORT\n• Export any shape as KML, GPX or KMZ and share it with Google Earth, QGIS, GPS units or a colleague\n• Import KML, GPX and KMZ files from Files, Mail or any other app, or paste XML directly\n• Everything you save stays on your device\n\nSAVE & ORGANIZE\n• Save measurements with a title, notes, a category (Field, Land, Construction) and a color tag\n• Search your saved list and reload any measurement with one tap\n• Jump to a location by searching for it or use your current GPS position\n\nBUILT FOR\nFarmers and agronomists sizing fields • Landscapers and contractors quoting jobs • Surveyors and real-estate agents checking lot sizes • Roofers and solar installers estimating surfaces • Hikers, runners and cyclists planning routes • Anyone who has ever wondered \"how big is that?\"\n\nFREE AND PRO\n• Free: two area and two distance measurements, unlimited markers, every basemap and unit\n• Map Area Pro: unlimited area and distance measurements — monthly, yearly or a one-time lifetime purchase\n\nNo account. No ads. Just accurate measurements on a beautiful map.\n\nSubscriptions are billed to your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in Settings › Apple ID › Subscriptions.\nPrivacy Policy: https://developer-barseghyan.github.io/map-area-calculator-support/privacy\nTerms of Use: https://developer-barseghyan.github.io/map-area-calculator-support/terms\n\nMap data © OpenStreetMap contributors, © OpenTopoMap (CC-BY-SA), satellite imagery © Esri.",
+  "version": "1.0.0",
+  "released": "2026-09-20",
+  "updated": "2026-09-20",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "17.0",
+  "sizeMB": 1,
+  "languages": [
+    "EN"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Utilities",
+    "Productivity"
+  ],
+  "bundleId": "TB.TM.MapAreaCalculator",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/map-area-calculator/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/map-area-calculator/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/map-area-calculator/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "_KI6Qb7woFY",
+      "title": "How Many Acres Is That Field? Measure Land on a Map",
+      "uploadDate": "2026-11-22T04:26:32-08:00",
+      "seconds": 60
+    },
+    "short": {
+      "id": "3tc9UG7tiRM",
+      "title": "How many acres is that field? #shorts",
+      "uploadDate": "2026-11-22T04:35:55-08:00",
+      "seconds": 59
+    }
+  }
+}

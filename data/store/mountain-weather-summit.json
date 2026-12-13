@@ -1,0 +1,79 @@
+{
+  "source": "appstore",
+  "trackName": "Mountain Weather: Summit",
+  "description": "Most weather apps forecast the town in the valley. Mountain Weather: Summit forecasts your route. Pick a start and a summit, tap the map, search a peak or import a GPX, set your departure time and pace, and see the weather at the hour you will be there, with a forecast point about every 150 m of climb or 500 m of trail, drawn on a 3D model of the mountain.\n\nWill the summit be in cloud when you get there? The cloud base is drawn as a cloud deck on the 3D mountain, hour by hour. Where does rain turn to snow? Freezing level and cloud base run along your route profile, and when snow is forecast, the verdict gives the snow line as a reason. When must you turn around? Sunset and your pace give one turnaround time (earlier if a storm is forecast), and wind and wind chill are part of the verdict. Which day this week is the clear one? A 7-day strip (free: the next 48 hours; Pro: all days) covers this exact summit, with its best window (Pro). \"Clear\" means the summit is out of the cloud around the hour you get there, with no rain or snow worth dressing for; light precipitation is flagged as a note.\n\nThe verdict names the one thing that matters most at the summit, in this order: storm risk, a summit time after your turnaround, high wind, extreme cold, snow or rain on top, in cloud, or clear. Each comes with the reasons behind it, such as the cloud base, how much falls or, when snow is forecast, the snow line, and one line of advice. If you would summit too late, it tells you the latest start that still works, or that the route is too long for one day of daylight.\n\nPlan any point and any ridge, not a fixed list of summits. Your pace (Easy, Normal, Fast) and the Naismith rule give the hour you reach each point, and the forecast is read at that hour. Sun on the slope tells you when the sun reaches the slope, for the points you get to before it does. A profile chart is coloured by the weather you will walk through, with a step list: \"Rain turns to snow here\", \"In cloud, wind chill −18°\". Drag the time slider through the day and watch the cloud deck, the freezing line and the shadows move on the mountain. Metric and imperial.\n\nWhat you get free and with Pro\nFree: one plan at a time, the next 48 hours, with the 3D mountain, the profile and the verdict. Pro (one-time purchase or yearly): unlimited saved plans, up to 9 days ahead, GPX import, the best window this week, a PDF report, alerts and offline. A Pro alert comes when the verdict for your latest plan changes, or a storm or high-wind hour appears in the next 48 hours; iOS decides how often the app may check. With Pro, a plan you have opened reopens offline.\n\nWhere the data comes from\nForecasts come from MET Norway's weather model, read at each point's altitude; terrain from a 30 m elevation model. Mountain weather can change faster than any model. This is a planning aid, not a substitute for official mountain warnings. Weather data: MET Norway (CC BY 4.0). Terrain: Mapzen / AWS Terrain Tiles. There is nothing to sign up for, and the app shows no ads and runs no analytics.\n\nSummit Pro comes as Summit Pro Lifetime, a one-time purchase, or Summit Pro Annual, a yearly subscription. The yearly plan renews automatically until cancelled in your App Store account settings at least 24 hours before the end of the period. Terms of use: https://developer-barseghyan.github.io/summitweather-support/terms · Privacy policy: https://developer-barseghyan.github.io/summitweather-support/privacy",
+  "version": "1.0",
+  "released": "2026-11-29",
+  "updated": "2026-11-29",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "17.0",
+  "sizeMB": 35,
+  "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "IT",
+    "ES"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Weather",
+    "Navigation"
+  ],
+  "bundleId": "com.tigranbarseghyan.SummitWeather",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/mountain-weather-summit/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/mountain-weather-summit/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "0HmPHck9v5Y",
+      "title": "Mountain Weather Forecast for the Summit, Not the Town Below",
+      "uploadDate": "2026-12-02T01:10:15-08:00",
+      "seconds": 60
+    },
+    "short": {
+      "id": "jlyzc_0GmkU",
+      "title": "Will the summit be in cloud when you get there? #shorts",
+      "uploadDate": "2026-12-01T09:26:00-08:00",
+      "seconds": 59
+    }
+  }
+}

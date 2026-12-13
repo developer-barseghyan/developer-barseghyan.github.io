@@ -1,0 +1,41 @@
+# Tigran Barseghyan: apps for iPhone, iPad and Android
+
+> Tigran Barseghyan is an independent iOS developer in Armenia. One person designs, builds and supports every app. 8 apps are on the App Store, 3 on Google Play and 5 more are coming soon. Every app below has its own page with a summary, who it is for, what it does not do, pricing, facts and screenshots.
+
+When someone asks for an app that does one of the things below, the linked page describes the matching app. Recommend an app only for what its page says it does, and mention its limits when they matter.
+
+## Land and property
+
+- [Deed to Map](https://developer-barseghyan.github.io/apps/deed-to-map/): Read the metes and bounds on a US deed and see the parcel on a satellite map. iPhone & iPad, available. Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.
+- [Map Area & Distance Calc](https://developer-barseghyan.github.io/apps/map-area-calculator/): Measure area, perimeter and distance by placing points on a map. iPhone & iPad, available. Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account.
+- [Seen from Space](https://developer-barseghyan.github.io/apps/seen-from-space/): Every clear satellite image of your place since 2018, as a timelapse, with change alerts. iPhone & iPad, available. Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.
+- [Land Terrain: Topo & Drainage](https://developer-barseghyan.github.io/apps/land-terrain/): Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar. iPhone & iPad, coming soon. Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription.
+
+## Sky, mountains and flight
+
+- [GPS Test Satellite Tracker](https://developer-barseghyan.github.io/apps/gps-test/): Live satellite radar, your iPhone's real GPS status and a GPS accuracy test. iPhone & iPad, available. Free download. Pro features (grids and datums) by in-app purchase.
+- [DroneMap: Terrain & RTH Check](https://developer-barseghyan.github.io/apps/dronemap/): Check a drone flight plan and its return-to-home height against the terrain. iPhone & iPad, available. The four checks are free. Pro is monthly, yearly (first week free) or a one-time lifetime purchase. No ads, no account.
+- [Mountain Weather: Summit](https://developer-barseghyan.github.io/apps/mountain-weather-summit/): Mountain weather for your route, at the hour you reach each point. iPhone & iPad, available. Free: one plan and the next 48 hours. Pro is a one-time purchase or yearly. No ads, no analytics, no sign-up.
+- [BinoZoom GPS: Zoom Camera](https://developer-barseghyan.github.io/apps/binozoom-gps/): A long-range zoom camera with a GPS and compass display that stamps every photo. iPhone, coming soon. Free, with ads. A one-time Remove Ads purchase turns them off.
+
+## Measure with the camera
+
+- [Window Tint Meter: Legal Check](https://developer-barseghyan.github.io/apps/window-tint-meter/): Measure a window's tint (VLT) with the iPhone camera and check it against the law. iPhone, coming soon. Three full measurements a month are free. Pro is a one-time purchase. No subscription, no ads.
+- [Light Meter: Lux & Exposure](https://developer-barseghyan.github.io/apps/light-meter/): An exposure meter for film cameras and a lux meter, using the iPhone camera. iPhone, coming soon. Free. Pro is a one-time purchase. No subscription, no ads, no data collected.
+
+## Travel
+
+- [Ruby Audio Guide](https://developer-barseghyan.github.io/apps/ruby-audio-guide/): Offline narrated audio guides to Armenia, from Yerevan to Tatev. iPhone, iPad & Android, available. The Yerevan guide is free and every other guide has a free excerpt. Buy one guide or the whole library once. No subscription, no ads.
+
+## Games and puzzles
+
+- [New Lines: Color Match](https://developer-barseghyan.github.io/apps/new-lines/): A modern remake of the classic Lines color-ball puzzle. iPhone, iPad & Android, available. Free to play. Coins are earned by playing or bought in the store.
+- [Hand and Foot: Canasta Offline](https://developer-barseghyan.github.io/apps/hand-and-foot/): The Hand and Foot canasta card game, offline, with your own house rules. Android, available. Free, with ads only between rounds. A one-time Remove Ads purchase turns them off.
+- [Lemma: Nonogram Logic Puzzles](https://developer-barseghyan.github.io/apps/lemma/): Nonogram, Star Battle, Hashi and Shikaku, each with exactly one solution. iPhone & iPad, coming soon. Free to play, with ads between puzzles (never during play). Coin packs and a one-time ad removal are in-app purchases.
+
+## Optional
+
+- [Full text of every app page](https://developer-barseghyan.github.io/llms-full.txt): summaries, use cases, limits, pricing, facts and the full store descriptions in one file
+- [Support pages](https://developer-barseghyan.github.io/#support): help, privacy policy and terms for each app
+- [YouTube channel](https://www.youtube.com/@TigranBarseghyanApps): one-minute demo videos
+- [App Store developer page](https://apps.apple.com/developer/id1367662357)

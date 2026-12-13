@@ -1,0 +1,80 @@
+{
+  "source": "appstore",
+  "trackName": "Deed to Map: Property Lines",
+  "description": "Read the boundary description on your deed and see your land on the map.\n\nDeed to Map reads US-style metes and bounds, the bearings and distances written on deeds, surveys, plats and annexation ordinances, and draws the parcel they describe. Photograph the page, check what was read, and watch the shape appear over satellite imagery.\n\nYour deed is read on your device and is never uploaded.\n\nFIND YOUR PINS, WALK YOUR LINES (new in 2.0)\nCounty parcel maps are drawn for taxes, not for finding corners, and phone GPS wanders under trees.\n- Stand on a pin you found and average the GPS: the deed snaps to it\n- A second pin turns the deed to fit and tells you whether the two agree with the deed\n- Walk the line: distance to go and feet left or right, on the Lock Screen too\n- A search circle where the next pin should be\n- Mark stations every 8 feet\n- Every pin in the PDF report and exports with its accuracy and date\n\nDeed to Map is not a survey; for anything you will build or dispute, hire a licensed surveyor.\n\nREAD YOUR DOCUMENT\n- Photograph a page, or import a photo or PDF you already have\n- Text recognition runs entirely on your iPhone\n- Review every call before anything is drawn, and correct it by hand where the paper is unclear\n\nCHECK THAT IT READ CORRECTLY\n- The app walks the calls and tells you whether the description closes\n- See the misclosure in feet and the precision as a ratio\n- Compare the computed acreage against the acreage your deed states\n- When a description does not close, the app names the call most likely at fault\n\nClosure is the real check. A misread call can move part of a boundary without changing its area at all, so the app treats closure, not acreage, as proof that it read your document correctly.\n\nWRITTEN THE WAY DEEDS ARE WRITTEN\n- Quadrant bearings such as N 45°30' E, and azimuths, including azimuths measured clockwise from true south as Hawaii descriptions are written\n- Curves by radius, arc, chord and delta\n- Feet, US survey feet, meters, chains, rods, poles, perches, links and varas\n- Magnetic bearings corrected for the year of the survey\n- Bearings are shown exactly as your document wrote them\n\nSEE IT ON THE GROUND (Pro)\n- Place the parcel on satellite imagery from printed coordinates, an address you type, your GPS position, or by hand\n- Mark the pins you find; the first on each parcel is free\n- Walk your lines and find the next pin\n- Walk to each corner with live GPS accuracy\n- Measure distances and areas on your land\n- Check whether a spot is inside your boundary\n- Export to KML, GPX and CSV\n- A PDF report of the plat, every call, its closure and your pins\n- Watch from space: send a placed parcel to Seen from Space, our satellite app, for images of it since 2018, what changed and alerts\n\nFREE AND PRO\nReading your deed is free and always will be: scanning, recognition, the review screen, the drawing, the acreage and the closure check. Your first pin on each parcel is free too.\n\nPro adds the map, Find address, more pins, walking your lines, measuring, exports, the PDF report and Watch from space. A one-time purchase. Not a subscription. Nothing to renew and nothing to cancel.\n\nWHAT THIS IS NOT\nThis is not a land survey and has no legal standing. It draws what your document says, at the position you choose. Boundary disputes, construction and property transactions require a licensed surveyor.\n\nWHERE IT WORKS\nDeed to Map reads US-style metes and bounds. PLSS aliquot descriptions such as the NE1/4 of the SW1/4 of Section 14 are not metes and bounds; the app says so rather than guessing.\n\nPRIVACY\nNo accounts, no analytics, no tracking, no advertising. Your documents, parcels, pins and their photos stay on your device.\n\nApple Maps draws the map. To do that and to find places, Apple receives the map area you view, an address you search for, an address or road name printed on your document, and the center of your placed parcel. Nothing else leaves your device unless you share it.",
+  "version": "2.1",
+  "released": "2026-10-08",
+  "updated": "2026-12-02",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "17.0",
+  "sizeMB": 7,
+  "languages": [
+    "EN"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Navigation",
+    "Utilities"
+  ],
+  "bundleId": "com.tigranbarseghyan.deed2map",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/deed-to-map/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/deed-to-map/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/deed-to-map/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "IgeanZB4Ckc",
+      "title": "How to Plot a Deed on a Map: Metes and Bounds to Property Lines",
+      "uploadDate": "2026-11-07T10:48:03-08:00",
+      "seconds": 60
+    },
+    "short": {
+      "id": "pdV_jShEgV0",
+      "title": "Plot Your Deed on a Satellite Map #shorts",
+      "uploadDate": "2026-11-08T23:41:11-08:00",
+      "seconds": 59
+    }
+  }
+}

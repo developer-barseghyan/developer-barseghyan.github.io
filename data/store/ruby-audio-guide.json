@@ -1,0 +1,75 @@
+{
+  "source": "appstore",
+  "trackName": "Ruby — Audio Guide",
+  "description": "Armenia in your ears — from the pink stone of Yerevan to a monastery on the edge of a cliff.\n\nNarrated audio guides to the places travellers actually go in Armenia. Download once and they play anywhere: in a gorge, on a marshrutka, at 3,000 metres — with no signal, no roaming and no data.\n\nSTART FREE\nThe whole Yerevan guide is free, from a fortress raised in 782 BC to the singing fountains of Republic Square. Every other guide has a free excerpt, so you hear the narrator before you pay anything.\n\nNO SUBSCRIPTION — EVER\nBuy one guide, or unlock the entire library with a single payment and keep it for life. Nothing renews. Nothing expires. New guides are included in full access as they arrive.\n\nWHAT'S INSIDE\n• Yerevan — Republic Square, the Opera, the Cascade, the Matenadaran, Tsitsernakaberd (free)\n• Garni Temple — Armenia's only Greco-Roman temple, and the Symphony of Stones\n• Geghard Monastery — hewn into living rock, UNESCO World Heritage\n• Khor Virap — the deep pit of St Gregory, with Mount Ararat filling the sky behind it\n• Mother See of Holy Etchmiadzin — the cathedral of the world's first Christian nation\n• Zvartnots Cathedral — the 7th-century rotunda an earthquake brought down\n• Tatev Monastery — cliff-top, reached by the world's longest reversible cable car\n• Sevanavank — two dark churches on a peninsula in Lake Sevan\n• Haghartsin — honey-coloured churches deep in the forests of Dilijan\n• Goshavank — a medieval university, and a khachkar carved like lace\n...and more added over time.\n\nEvery guide is cut into short chapters you can take at your own pace.\n\nBUILT FOR THE ROAD\n• Genuinely offline — the audio lives on your phone, it is not streamed\n• Chapter by chapter, so you listen while you walk and pause while you look\n• Every guide resumes exactly where you stopped\n• Plays in the background, with lock screen, AirPods and car controls\n• Open any site in Apple, Google or Yandex Maps, in one tap\n• Storage you control — see what each guide takes up, delete it, and it stays yours to download again\n\nTIPS FROM PEOPLE WHO LIVE HERE\nWhich ride app to use, and why there is no Uber. Why you need dram and not dollars. What to wear inside a monastery. Which sites pair up on one day's drive. Where the best gata is. Practical advice, not filler.\n\nENGLISH AND RUSSIAN\nBoth the guides and the app speak either language, and the two are chosen separately. Change either at any time.\n\nWHO IT IS FOR\nIndependent travellers, road trips with a hired driver, cruise and layover visitors, diaspora coming home, and anyone who would rather have a story in their ear than follow a stranger holding an umbrella.\n\nNo account. No sign-up. No ads. No tracking.",
+  "version": "1.0.0",
+  "released": "2026-09-08",
+  "updated": "2026-09-09",
+  "price": "Free",
+  "priceValue": 0.0,
+  "currency": "USD",
+  "minimumOs": "15.6",
+  "sizeMB": 14,
+  "languages": [
+    "EN",
+    "RU"
+  ],
+  "ageRating": "4+",
+  "genres": [
+    "Travel"
+  ],
+  "bundleId": "com.TBNT.Ruby",
+  "ratingValue": 0,
+  "ratingCount": 0,
+  "screenshots": [
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/ruby-audio-guide/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ],
+  "videoThumb": {
+    "src": "assets/apps/ruby-audio-guide/video.webp",
+    "w": 800,
+    "h": 450
+  },
+  "videos": {
+    "demo": {
+      "id": "fbAo5dsbeQ4",
+      "title": "Ruby Audio Guide: Armenia in your ears | Offline audio tours of Yerevan, Garni, Geghard, Tatev, ...",
+      "uploadDate": "2026-11-12T06:00:17-08:00",
+      "seconds": 34
+    },
+    "short": {
+      "id": "ASbImoIjeW0",
+      "title": "Armenia in your ears 🎧 Offline audio guide #shorts",
+      "uploadDate": "2026-11-12T08:00:21-08:00",
+      "seconds": 34
+    }
+  }
+}

@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<<<<<<< HEAD
   <url><loc>https://developer-barseghyan.github.io/</loc></url>
+=======
+  <url><loc>https://developer-barseghyan.github.io/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/gps-test/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/deed-to-map/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/map-area-calculator/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/seen-from-space/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/dronemap/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/mountain-weather-summit/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/ruby-audio-guide/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/new-lines/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/hand-and-foot/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/land-terrain/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/window-tint-meter/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/lemma/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/binozoom-gps/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/light-meter/</loc><lastmod>2026-12-14</lastmod></url>
+>>>>>>> 420d7a8 (update)
   <url><loc>https://developer-barseghyan.github.io/satellite-tracker-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/satellite-tracker-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/satellite-tracker-support/terms</loc></url>
@@ -10,6 +29,7 @@
   <url><loc>https://developer-barseghyan.github.io/map-area-calculator-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/map-area-calculator-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/map-area-calculator-support/terms</loc></url>
+<<<<<<< HEAD
   <url><loc>https://developer-barseghyan.github.io/ruby-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/ruby-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/ruby-support/terms</loc></url>
@@ -34,13 +54,45 @@
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/terms</loc></url>
+=======
+  <url><loc>https://developer-barseghyan.github.io/seen-from-space-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/seen-from-space-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/seen-from-space-support/terms</loc></url>
+>>>>>>> 420d7a8 (update)
   <url><loc>https://developer-barseghyan.github.io/dronemap-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/dronemap-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/dronemap-support/terms</loc></url>
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/terms</loc></url>
+<<<<<<< HEAD
   <url><loc>https://developer-barseghyan.github.io/land-terrain-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/land-terrain-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/land-terrain-support/terms</loc></url>
+=======
+  <url><loc>https://developer-barseghyan.github.io/ruby-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/ruby-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/ruby-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/newlines-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/newlines-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/newlines-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/handandfoot-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/handandfoot-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/handandfoot-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/tint-meter-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/tint-meter-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/tint-meter-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/lemma-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/lemma-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/lemma-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/binozoom-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/binozoom-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/binozoom-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/light-meter-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/light-meter-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/light-meter-support/terms</loc></url>
+>>>>>>> 420d7a8 (update)
 </urlset>

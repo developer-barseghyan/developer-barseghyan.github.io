@@ -1,0 +1,41 @@
+{
+  "source": "local",
+  "description": "Lemma is a collection of classic logic puzzles made for people who like to think. Every puzzle has exactly one solution, and every one can be solved by reasoning alone. No guessing, ever.\n\nFOUR PUZZLES\n• Nonogram (also called griddlers or hanjie): fill cells so every row and column matches its numbers, and watch the picture appear.\n• Star Battle: place stars so every row, column and region has its share, with no two stars touching.\n• Hashi (Bridges): connect the islands until every island has as many bridges as its number.\n• Shikaku: divide the grid into rectangles, each holding one number equal to its area.\n\nEVERY PUZZLE IS CHECKED\nBefore you ever see a puzzle, it is solved twice: once by a solver that thinks the way a person does, step by step, and once by a separate solver that counts every possible solution. A puzzle is shown only when both agree there is exactly one.\n\nA NEW DAILY, EVERY DAY\nOne daily puzzle for each type, with difficulty that rises through the week. Keep your streak alive, travel across time zones without losing a day, and use a streak freeze when life gets in the way.\n\nHINTS THAT TEACH\nStuck? A hint highlights the next logical step and explains why it works, so you learn the technique instead of copying a move. Check outlines any mistakes. Each type has a How to play page with its full rules and every technique, shown on real boards.\n\nFROM EASY TO EXPERT\nFour difficulty levels and several grid sizes per type. Difficulty is set by the hardest technique a puzzle needs, so Easy is truly easy and Expert truly earns its name.\n\nMADE WITH CARE\n• Pinch to zoom on large grids, drag to fill many cells at once, undo and redo everything.\n• Progress, streaks and statistics sync across your devices with iCloud.\n• Works offline: puzzles are made on your device.\n• Dark and light appearance, in 18 languages.\n\nFREE TO PLAY\nEarn coins by playing and spend them on hints, checks, streak freezes and past dailies. Buy coin packs, or remove the ads shown between puzzles with a one-time purchase. Ads never appear while you play.\n\nTerms of Use: https://developer-barseghyan.github.io/lemma-support/terms\nPrivacy Policy: https://developer-barseghyan.github.io/lemma-support/privacy\n",
+  "screenshots": [
+    {
+      "src": "assets/apps/lemma/shot-01.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-02.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-03.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-04.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-05.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-06.webp",
+      "w": 600,
+      "h": 1304
+    },
+    {
+      "src": "assets/apps/lemma/shot-07.webp",
+      "w": 600,
+      "h": 1304
+    }
+  ]
+}

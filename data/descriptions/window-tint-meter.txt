@@ -1,0 +1,40 @@
+Tint Meter turns your iPhone camera into a window tint meter. Roll the window down, roll it up, and the app reads the visible light transmission (VLT) of the glass and tells you whether it passes the tint law in your region.
+
+WHY THIS ONE
+• Camera, not the ambient light sensor. The app reads the sensor's RAW data with exposure, white balance and focus locked, auto-ranges the exposure for bright or dark scenes, and averages twenty frames per capture.
+• The two views are lined up and compared cell by cell, so a small shift of the phone between the shots does not become tint.
+• Every result comes with an uncertainty band and a confidence grade, and the app refuses to guess: too bright, too dark, something moving in the view, and it tells you what to fix.
+• An aiming cross, driven by the motion sensors, brings you back to the same spot, so you can put the phone down between the two shots.
+• Legal verdict for the window you measured: front, rear, back glass or windshield. Your region is picked from the phone's locale; change it any time.
+• Check the app yourself in ten seconds, no instrument needed: measure with the window down both times and it should read close to 100 %.
+• Honest pricing. 3 measurements a month are free with nothing held back, and Pro is a single purchase. No subscription, no account, no ads, no network.
+
+HOW IT WORKS
+1. Window down. Tap Set. The app records the light without the glass.
+2. Window up. Hold the phone where the cross sits in the ring. The reading takes itself once it settles.
+3. Optional: window down again to confirm the light did not change. Fixed glass at home or in the office? Measure it from both sides instead.
+
+WHAT YOU GET
+• VLT percentage with ± uncertainty and a confidence grade
+• Pass / fail against the legal limit for your region and window position
+• The film shade your reading most likely matches (70, 50, 35, 20, 15, 5 %)
+• Built-in guide: where to point, how close to hold, what a bare window or factory privacy glass should read
+
+FREE
+• 3 measurements every month
+• Full result, uncertainty, confidence and legal verdict
+
+TINT METER PRO — PAY ONCE
+• Unlimited measurements
+• Saved history with vehicle labels and window positions
+• Notes for film brand and install date
+• PDF report for all four windows
+• Compare a result against every bundled region
+
+TINT LAWS INCLUDED
+All 50 US states and DC, Canadian provinces, the UK, Germany, France, Spain, Italy, Poland, Ukraine, Russia, Kazakhstan, Armenia, Georgia, Turkey, the UAE, Australian states and New Zealand: 83 regions in all, each with the date it was last checked. Limits are informational and not legal advice.
+
+PRIVACY
+No accounts, no network, no analytics. Camera frames are reduced to numbers on the spot and are never stored as images.
+
+Tint Meter estimates visible light transmission with the phone camera. It is not a calibrated photometric instrument and is not certified for legal or regulatory use. For enforcement or inspection, use a certified tint meter.

@@ -1,0 +1,935 @@
+# Tigran Barseghyan: every app in full
+
+> Independent iOS developer in Armenia. Contact: developer.barseghyan@gmail.com. Generated 2026-12-14 from the App Store listings and the developer's own notes.
+
+## GPS Test Satellite Tracker
+
+- Page: https://developer-barseghyan.github.io/apps/gps-test/
+- App Store: https://apps.apple.com/app/id6791295491
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Navigation
+- Requires: iOS 18.0 or later
+- Languages: English, French, German, Italian, Spanish
+- Size: 8 MB
+- Version: 1.3.0, Nov 20, 2026
+- Released: Jul 26, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/satellite-tracker-support/ (privacy: https://developer-barseghyan.github.io/satellite-tracker-support/privacy, terms: https://developer-barseghyan.github.io/satellite-tracker-support/terms)
+- Demo video: https://youtu.be/XK2Jotmy--M
+- Short video: https://youtu.be/mqEj7X1hK-4
+
+Live satellite radar, your iPhone's real GPS status and a GPS accuracy test.
+
+GPS Test Satellite Tracker shows Starlink, the ISS and other satellites on a compass radar around your location, next to your iPhone's real GPS fix and the navigation satellites (GPS, Galileo, GLONASS, BeiDou, QZSS, SBAS, NavIC) calculated to be above your horizon. A stationary accuracy test plots every fix with CEP50 and CEP95 circles, and coordinates can be shown in military grids and older map datums.
+
+Good for:
+- Spotting Starlink trains and the ISS as they pass overhead
+- Checking how accurate your iPhone's GPS really is at one spot
+- Reading your position in UTM, MGRS, USNG, GEOREF or Gauss-Krüger (Pro)
+- Sending your position as a report or a one-line text message
+
+Good to know:
+- iOS does not give apps the receiver's raw satellite list, so the satellite view is computed from orbit data. Your position and accuracy are the device's real values.
+- Datum conversions are approximate and are not for navigation.
+
+Pricing: Free download. Pro features (grids and datums) by in-app purchase.
+
+### Description (App Store)
+
+GPS Test Satellite Tracker combines a live satellite radar with a real GPS/GNSS status screen and a GPS accuracy test.
+
+RADAR
+Track Starlink, the ISS, navigation satellites, communication satellites and other orbital objects on a compass radar, positioned relative to your location. Satellite positions are predicted from public orbital data (TLE) using the SGP4 model.
+
+GPS / GNSS STATUS
+See your device's real GPS fix from iOS — position, altitude, speed and location accuracy. Alongside it, view the navigation satellites (GPS, Galileo, GLONASS, BeiDou, QZSS, SBAS and NavIC) calculated to be above your horizon, split into "in use" and "in view," with signal estimated from elevation. Because iOS does not expose the receiver's raw satellite list, the satellite view is computed from orbit data — while your position and accuracy are the device's real values.
+
+ACCURACY TEST
+Leave your device still for 1, 5 or 10 minutes and see how steady its position really is. Every fix is plotted on a scatter chart with CEP50 and CEP95 circles, alongside RMS, 2DRMS, maximum drift and height statistics. Measure against the session average or against a known coordinate, and compare the accuracy iOS reports with the scatter actually measured. The test uses iOS system positioning (Core Location), not raw GNSS measurements.
+
+COORDINATES
+Show your position in decimal degrees, degrees and minutes, or DMS. With Pro, use UTM, MGRS, USNG, GEOREF or Gauss-Krüger grids, on the WGS84, SK-42, ED50 or NAD27 datums, so a reading can match the paper map in your hand. Datum conversions are approximate; do not rely on them for navigation. Send your position as a full report or a one-line SMS from the iOS share sheet.
+
+FEATURES
+- Live satellite radar for Starlink, ISS and orbital objects
+- Real GPS fix quality, accuracy and location data
+- GNSS satellites overhead: in use vs in view
+- Stationary GPS accuracy test with CEP50 / CEP95 and scatter plot
+- Coordinate formats, military grids and map datums
+- Send your position as text
+- Full orbit track and telemetry for any satellite
+- Signal indicators, NORAD IDs, footprint, altitude and more
+
+Terms of Use (EULA): https://developer-barseghyan.github.io/satellite-tracker-support/terms
+Privacy Policy: https://developer-barseghyan.github.io/satellite-tracker-support/privacy
+
+## Deed to Map: Property Lines
+
+- Page: https://developer-barseghyan.github.io/apps/deed-to-map/
+- App Store: https://apps.apple.com/app/id6816499245
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Navigation
+- Requires: iOS 17.0 or later
+- Languages: English
+- Size: 7 MB
+- Version: 2.1, Dec 2, 2026
+- Released: Oct 8, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/deed-to-map-support/ (privacy: https://developer-barseghyan.github.io/deed-to-map-support/privacy, terms: https://developer-barseghyan.github.io/deed-to-map-support/terms)
+- Demo video: https://youtu.be/IgeanZB4Ckc
+- Short video: https://youtu.be/pdV_jShEgV0
+
+Read the metes and bounds on a US deed and see the parcel on a satellite map.
+
+Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.
+
+Good for:
+- Landowners and buyers who want to see what their deed describes
+- Checking whether a metes and bounds description closes, and finding the call most likely at fault
+- Finding property pins and walking boundary lines with GPS (Pro)
+- Exporting a parcel to KML, GPX, CSV or a PDF report (Pro)
+
+Good to know:
+- Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.
+- Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so.
+
+Pricing: Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.
+
+### Description (App Store)
+
+Read the boundary description on your deed and see your land on the map.
+
+Deed to Map reads US-style metes and bounds, the bearings and distances written on deeds, surveys, plats and annexation ordinances, and draws the parcel they describe. Photograph the page, check what was read, and watch the shape appear over satellite imagery.
+
+Your deed is read on your device and is never uploaded.
+
+FIND YOUR PINS, WALK YOUR LINES (new in 2.0)
+County parcel maps are drawn for taxes, not for finding corners, and phone GPS wanders under trees.
+- Stand on a pin you found and average the GPS: the deed snaps to it
+- A second pin turns the deed to fit and tells you whether the two agree with the deed
+- Walk the line: distance to go and feet left or right, on the Lock Screen too
+- A search circle where the next pin should be
+- Mark stations every 8 feet
+- Every pin in the PDF report and exports with its accuracy and date
+
+Deed to Map is not a survey; for anything you will build or dispute, hire a licensed surveyor.
+
+READ YOUR DOCUMENT
+- Photograph a page, or import a photo or PDF you already have
+- Text recognition runs entirely on your iPhone
+- Review every call before anything is drawn, and correct it by hand where the paper is unclear
+
+CHECK THAT IT READ CORRECTLY
+- The app walks the calls and tells you whether the description closes
+- See the misclosure in feet and the precision as a ratio
+- Compare the computed acreage against the acreage your deed states
+- When a description does not close, the app names the call most likely at fault
+
+Closure is the real check. A misread call can move part of a boundary without changing its area at all, so the app treats closure, not acreage, as proof that it read your document correctly.
+
+WRITTEN THE WAY DEEDS ARE WRITTEN
+- Quadrant bearings such as N 45°30' E, and azimuths, including azimuths measured clockwise from true south as Hawaii descriptions are written
+- Curves by radius, arc, chord and delta
+- Feet, US survey feet, meters, chains, rods, poles, perches, links and varas
+- Magnetic bearings corrected for the year of the survey
+- Bearings are shown exactly as your document wrote them
+
+SEE IT ON THE GROUND (Pro)
+- Place the parcel on satellite imagery from printed coordinates, an address you type, your GPS position, or by hand
+- Mark the pins you find; the first on each parcel is free
+- Walk your lines and find the next pin
+- Walk to each corner with live GPS accuracy
+- Measure distances and areas on your land
+- Check whether a spot is inside your boundary
+- Export to KML, GPX and CSV
+- A PDF report of the plat, every call, its closure and your pins
+- Watch from space: send a placed parcel to Seen from Space, our satellite app, for images of it since 2018, what changed and alerts
+
+FREE AND PRO
+Reading your deed is free and always will be: scanning, recognition, the review screen, the drawing, the acreage and the closure check. Your first pin on each parcel is free too.
+
+Pro adds the map, Find address, more pins, walking your lines, measuring, exports, the PDF report and Watch from space. A one-time purchase. Not a subscription. Nothing to renew and nothing to cancel.
+
+WHAT THIS IS NOT
+This is not a land survey and has no legal standing. It draws what your document says, at the position you choose. Boundary disputes, construction and property transactions require a licensed surveyor.
+
+WHERE IT WORKS
+Deed to Map reads US-style metes and bounds. PLSS aliquot descriptions such as the NE1/4 of the SW1/4 of Section 14 are not metes and bounds; the app says so rather than guessing.
+
+PRIVACY
+No accounts, no analytics, no tracking, no advertising. Your documents, parcels, pins and their photos stay on your device.
+
+Apple Maps draws the map. To do that and to find places, Apple receives the map area you view, an address you search for, an address or road name printed on your document, and the center of your placed parcel. Nothing else leaves your device unless you share it.
+
+## Map Area & Distance Calc
+
+- Page: https://developer-barseghyan.github.io/apps/map-area-calculator/
+- App Store: https://apps.apple.com/app/id6811883479
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Utilities
+- Requires: iOS 17.0 or later
+- Languages: English
+- Size: 1 MB
+- Version: 1.0.0, Sep 20, 2026
+- Released: Sep 20, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/map-area-calculator-support/ (privacy: https://developer-barseghyan.github.io/map-area-calculator-support/privacy, terms: https://developer-barseghyan.github.io/map-area-calculator-support/terms)
+- Demo video: https://youtu.be/_KI6Qb7woFY
+- Short video: https://youtu.be/3tc9UG7tiRM
+
+Measure area, perimeter and distance by placing points on a map.
+
+Map Area & Distance Calc measures fields, lots, roofs and routes: drop points on a satellite, street or terrain map and read the area, perimeter or path length, calculated geodesically. Units include acres, hectares, square feet, miles and nautical miles, and shapes import and export as KML, GPX and KMZ.
+
+Good for:
+- Sizing a field or lot in acres or hectares
+- Measuring a fence line, trail or route
+- Estimating roof and solar surfaces
+- Moving shapes to and from Google Earth, QGIS or a GPS unit
+
+Pricing: Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account.
+
+### Description (App Store)
+
+Map Area Calculator turns your iPhone or iPad into a fast, precise land-measuring tool. Drop a few points on the map and instantly see the area, perimeter or path length — no GPS walk-around, no paperwork.
+
+MEASURE ANYTHING ON THE MAP
+• Area mode – outline a field, lot, roof, lake or building and get its area and perimeter
+• Distance mode – trace a route, fence line or trail and get the total length
+• Marker mode – pin a single point of interest and read its coordinates
+• Live preview shows the distance from your last point as you move the crosshair
+• Drag any vertex to fine-tune the shape; undo, redo and clear in one tap
+• Geodesic calculations account for the curvature of the Earth, so results stay accurate over large distances
+
+THREE BASEMAPS
+• Satellite – high-resolution aerial imagery to trace real edges of fields and plots
+• Street map – roads, blocks and place names from OpenStreetMap
+• Terrain – topographic contours for hikes, trails and rural land
+
+UNITS FOR EVERY JOB
+• Area: square meters, hectares, acres, square kilometers, square feet, square miles
+• Distance: meters, kilometers, feet, yards, miles, nautical miles
+• Switch units at any time — your measurement converts instantly
+
+IMPORT & EXPORT
+• Export any shape as KML, GPX or KMZ and share it with Google Earth, QGIS, GPS units or a colleague
+• Import KML, GPX and KMZ files from Files, Mail or any other app, or paste XML directly
+• Everything you save stays on your device
+
+SAVE & ORGANIZE
+• Save measurements with a title, notes, a category (Field, Land, Construction) and a color tag
+• Search your saved list and reload any measurement with one tap
+• Jump to a location by searching for it or use your current GPS position
+
+BUILT FOR
+Farmers and agronomists sizing fields • Landscapers and contractors quoting jobs • Surveyors and real-estate agents checking lot sizes • Roofers and solar installers estimating surfaces • Hikers, runners and cyclists planning routes • Anyone who has ever wondered "how big is that?"
+
+FREE AND PRO
+• Free: two area and two distance measurements, unlimited markers, every basemap and unit
+• Map Area Pro: unlimited area and distance measurements — monthly, yearly or a one-time lifetime purchase
+
+No account. No ads. Just accurate measurements on a beautiful map.
+
+Subscriptions are billed to your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in Settings › Apple ID › Subscriptions.
+Privacy Policy: https://developer-barseghyan.github.io/map-area-calculator-support/privacy
+Terms of Use: https://developer-barseghyan.github.io/map-area-calculator-support/terms
+
+Map data © OpenStreetMap contributors, © OpenTopoMap (CC-BY-SA), satellite imagery © Esri.
+
+## Seen from Space: Satellite Map
+
+- Page: https://developer-barseghyan.github.io/apps/seen-from-space/
+- App Store: https://apps.apple.com/app/id6818997472
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Utilities
+- Requires: iOS 18.0 or later
+- Languages: English
+- Size: 18 MB
+- Version: 1.2, Dec 2, 2026
+- Released: Oct 14, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/seen-from-space-support/ (privacy: https://developer-barseghyan.github.io/seen-from-space-support/privacy, terms: https://developer-barseghyan.github.io/seen-from-space-support/terms)
+- Demo video: https://youtu.be/uoFaE_p80vE
+- Short video: https://youtu.be/GUdP8TgYonA
+
+Every clear satellite image of your place since 2018, as a timelapse, with change alerts.
+
+Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.
+
+Good for:
+- Owners watching rural land or a property from far away
+- Seeing when a road, building or clearing appeared near a place
+- Comparing US aerial photos year by year
+- Knowing in advance when the next satellite passes over
+
+Good to know:
+- Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not.
+
+Pricing: Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.
+
+### Description (App Store)
+
+Watch your land or property from space. Every clear satellite image of your place since 2018 plays as a timelapse, the app lists what changed with the date, the size and a before and after, and it tells you when a new image arrives. Free for one place, no account.
+
+SINCE 2018, AS A FILM
+• One clear Sentinel-2 image per season since 2018, built on your phone in seconds, played as a timelapse with a scrubber
+• 2.5 km around your pin at 10 m: fields, clearings, roads and buildings show; cars and people do not
+• Share it as a video
+
+WHAT CHANGED, WITH DATES
+• A list of lasting changes near your pin: construction, ground cleared, regrowth, water, each with its size, distance and direction from your pin and the date it first showed
+• Before and after for every change, and a plain note on how it was found
+• Seasonal and farming changes kept apart, so a harvest is not news
+• No change is an answer too: "No lasting change within 2.5 km since 2018"
+
+ALERTS THAT SAY WHAT HAPPENED
+• When a new image arrives: "New image of Cabin: no change", or what changed and where
+• Know in advance when the next satellite passes over
+
+HISTORICAL AERIAL PHOTOS (United States)
+• Aerial photos down to 0.3 m for any US address, year by year since 2010 (1 m in the oldest flights, 0.6 m or 0.3 m in newer ones)
+• Play the aerial years on the same timeline, or compare two years side by side
+
+YOUR PARCEL, NOT JUST A POINT
+• Draw your boundary, import a KML, KMZ or GPX file, or bring it from Deed to Map
+• Changes inside, touching or near your parcel, listed in that order
+
+FOR
+Land owners watching rural land from far away · farmers and ranchers · home buyers and sellers · builders and site managers · anyone keeping an eye on a place they care about.
+
+Free: one place with its whole film since 2018, the newest change in full, one boundary, and alerts when something changes. Seen from Space Pro adds: films and changes for every place, every change with its details, alerts with size, kind and direction, the sharper US aerial years, a 5 km view, clean exports, all commercial and radar satellites, and alerts before a pass. Try Annual free for 7 days, or buy Lifetime once.
+
+Imagery: Copernicus Sentinel-2 (ESA) via Microsoft Planetary Computer and Element 84 Earth Search; USDA NAIP aerial photography via Microsoft Planetary Computer and USGS. Changes are computed on your phone from the images' colours; no AI model and no server. Your points and boundaries never leave your phone except as the area of the image you request.
+
+Contains modified Copernicus Sentinel data 2026. Seen from Space is independent and not affiliated with ESA, NASA, USGS or any satellite operator.
+
+Privacy policy: https://developer-barseghyan.github.io/seen-from-space-support/privacy
+Terms of use: https://developer-barseghyan.github.io/seen-from-space-support/terms
+
+## DroneMap: Terrain & RTH Check
+
+- Page: https://developer-barseghyan.github.io/apps/dronemap/
+- App Store: https://apps.apple.com/app/id6826517871
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Navigation
+- Requires: iOS 17.0 or later
+- Languages: English
+- Size: 4 MB
+- Version: 1.0, Nov 19, 2026
+- Released: Nov 19, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/dronemap-support/ (privacy: https://developer-barseghyan.github.io/dronemap-support/privacy, terms: https://developer-barseghyan.github.io/dronemap-support/terms)
+- Demo video: https://youtu.be/jCz-CAKK0UA
+- Short video: https://youtu.be/z2KltNgZyJM
+
+Check a drone flight plan and its return-to-home height against the terrain.
+
+DroneMap compares a planned drone flight with the ground before takeoff: where the planned altitude meets the terrain, the lowest return-to-home height that clears every ridge on the way back, where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and which parts of the area are hidden from where you stand.
+
+Good for:
+- Drone pilots flying in hills, valleys and canyons
+- Choosing a return-to-home altitude that clears the ground
+- Checking legal height above ground over falling terrain
+- Planning sun angles for photogrammetry and facade glare (Pro)
+
+Good to know:
+- The ground model has 30 m cells, so buildings, trees, towers and wires are not in it.
+- It shows no weather, airspace or no-fly zones and does not connect to the drone.
+
+Pricing: The four checks are free. Pro is monthly, yearly (first week free) or a one-time lifetime purchase. No ads, no account.
+
+### Description (App Store)
+
+Return-to-home flies a drone back at one fixed height above the spot where it took off. When a ridge between you and the drone rises higher than that, the drone flies straight into it. In hills, valleys and canyons this is how many drones are lost.
+
+DroneMap compares your plan with the ground before you launch. Set the takeoff point, draw the area, enter your flight and RTH heights, and four checks run on your iPhone.
+
+Terrain marks on a red, amber and green map where the planned altitude meets the ground or comes closer than your margin, and gives the altitude that clears the whole area.
+
+Safe RTH gives the lowest return-to-home setting that clears the ground on the way back from anywhere in the area, and draws the line from the point that sets it.
+
+Legal AGL finds where a height counted from takeoff passes 400 ft (FAA) or 120 m (EASA) above lower ground, and the band of altitudes that is both legal and clear, or tells you that no such band exists.
+
+Line of sight shows which parts of the area are hidden behind terrain from where you stand, with Earth curvature and the 2.4 or 5.8 GHz Fresnel zone, and the nearby spot that sees the most ("+48% of area visible from here").
+
+A side view from takeoff to any point shows the ground, your flight and RTH lines, the margin and the legal limit; slide a finger along it to read your height above the ground. Tap corners or place a circle, drag and add corners, undo any step, and work in meters or feet. Two sample sites in Utah, one unsafe and one clear, open without a connection.
+
+Free for everyone: the four checks, the side view, three saved sites and PNG images to share. No account, no ads, no tracking.
+
+DroneMap Pro adds:
+Sun planner with the hours when the sun stands between your chosen angles for photogrammetry, and facade glare for inspections
+Import of KML, KMZ and GPX areas and waypoint missions
+PDF preflight report and KML export
+Saved sites downloaded for checks without signal
+Areas larger than 2 km (1.2 mi) across
+Unlimited saved sites
+
+Ground heights come from a bare-earth model with 30 m cells, so buildings, trees, towers and wires are not in it. DroneMap helps you prepare a flight; you stay responsible for flying it. It shows no weather, airspace or no-fly zones and does not connect to the drone.
+
+DroneMap Pro is a monthly or yearly subscription (the yearly plan begins with a free week) or a single lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Payment is charged to your Apple Account; manage or cancel it in your Apple Account settings.
+
+Terms of Use (EULA): https://developer-barseghyan.github.io/dronemap-support/terms
+Privacy Policy: https://developer-barseghyan.github.io/dronemap-support/privacy
+
+## Mountain Weather: Summit
+
+- Page: https://developer-barseghyan.github.io/apps/mountain-weather-summit/
+- App Store: https://apps.apple.com/app/id6828432475
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Weather
+- Requires: iOS 17.0 or later
+- Languages: English, French, German, Italian, Spanish
+- Size: 35 MB
+- Version: 1.0, Nov 29, 2026
+- Released: Nov 29, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/summitweather-support/ (privacy: https://developer-barseghyan.github.io/summitweather-support/privacy, terms: https://developer-barseghyan.github.io/summitweather-support/terms)
+- Demo video: https://youtu.be/0HmPHck9v5Y
+- Short video: https://youtu.be/jlyzc_0GmkU
+
+Mountain weather for your route, at the hour you reach each point.
+
+Mountain Weather: Summit forecasts a hiking or climbing route instead of the town in the valley: cloud base, freezing level, wind, wind chill and precipitation at each point's altitude and at the hour you get there, drawn on a 3D model of the mountain. One verdict names what matters most at the summit, with a turnaround time and the clearest day of the week.
+
+Good for:
+- Hikers and climbers asking whether the summit will be in cloud
+- Seeing where rain turns to snow along a route
+- Setting a turnaround time from sunset, pace and storms
+- Comparing the days of a week for one summit
+
+Good to know:
+- A planning aid, not a substitute for official mountain warnings. Mountain weather can change faster than any model.
+
+Pricing: Free: one plan and the next 48 hours. Pro is a one-time purchase or yearly. No ads, no analytics, no sign-up.
+
+### Description (App Store)
+
+Most weather apps forecast the town in the valley. Mountain Weather: Summit forecasts your route. Pick a start and a summit, tap the map, search a peak or import a GPX, set your departure time and pace, and see the weather at the hour you will be there, with a forecast point about every 150 m of climb or 500 m of trail, drawn on a 3D model of the mountain.
+
+Will the summit be in cloud when you get there? The cloud base is drawn as a cloud deck on the 3D mountain, hour by hour. Where does rain turn to snow? Freezing level and cloud base run along your route profile, and when snow is forecast, the verdict gives the snow line as a reason. When must you turn around? Sunset and your pace give one turnaround time (earlier if a storm is forecast), and wind and wind chill are part of the verdict. Which day this week is the clear one? A 7-day strip (free: the next 48 hours; Pro: all days) covers this exact summit, with its best window (Pro). "Clear" means the summit is out of the cloud around the hour you get there, with no rain or snow worth dressing for; light precipitation is flagged as a note.
+
+The verdict names the one thing that matters most at the summit, in this order: storm risk, a summit time after your turnaround, high wind, extreme cold, snow or rain on top, in cloud, or clear. Each comes with the reasons behind it, such as the cloud base, how much falls or, when snow is forecast, the snow line, and one line of advice. If you would summit too late, it tells you the latest start that still works, or that the route is too long for one day of daylight.
+
+Plan any point and any ridge, not a fixed list of summits. Your pace (Easy, Normal, Fast) and the Naismith rule give the hour you reach each point, and the forecast is read at that hour. Sun on the slope tells you when the sun reaches the slope, for the points you get to before it does. A profile chart is coloured by the weather you will walk through, with a step list: "Rain turns to snow here", "In cloud, wind chill −18°". Drag the time slider through the day and watch the cloud deck, the freezing line and the shadows move on the mountain. Metric and imperial.
+
+What you get free and with Pro
+Free: one plan at a time, the next 48 hours, with the 3D mountain, the profile and the verdict. Pro (one-time purchase or yearly): unlimited saved plans, up to 9 days ahead, GPX import, the best window this week, a PDF report, alerts and offline. A Pro alert comes when the verdict for your latest plan changes, or a storm or high-wind hour appears in the next 48 hours; iOS decides how often the app may check. With Pro, a plan you have opened reopens offline.
+
+Where the data comes from
+Forecasts come from MET Norway's weather model, read at each point's altitude; terrain from a 30 m elevation model. Mountain weather can change faster than any model. This is a planning aid, not a substitute for official mountain warnings. Weather data: MET Norway (CC BY 4.0). Terrain: Mapzen / AWS Terrain Tiles. There is nothing to sign up for, and the app shows no ads and runs no analytics.
+
+Summit Pro comes as Summit Pro Lifetime, a one-time purchase, or Summit Pro Annual, a yearly subscription. The yearly plan renews automatically until cancelled in your App Store account settings at least 24 hours before the end of the period. Terms of use: https://developer-barseghyan.github.io/summitweather-support/terms · Privacy policy: https://developer-barseghyan.github.io/summitweather-support/privacy
+
+## Ruby — Audio Guide
+
+- Page: https://developer-barseghyan.github.io/apps/ruby-audio-guide/
+- App Store: https://apps.apple.com/app/id1628887991
+- Google Play: https://play.google.com/store/apps/details?id=com.tbnt.ruby.android
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone, iPad & Android
+- Category: Travel
+- Requires: iOS 15.6 or later
+- Languages: English, Russian
+- Size: 14 MB
+- Version: 1.0.0, Sep 9, 2026
+- Released: Sep 8, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/ruby-support/ (privacy: https://developer-barseghyan.github.io/ruby-support/privacy, terms: https://developer-barseghyan.github.io/ruby-support/terms)
+- Demo video: https://youtu.be/fbAo5dsbeQ4
+- Short video: https://youtu.be/ASbImoIjeW0
+
+Offline narrated audio guides to Armenia, from Yerevan to Tatev.
+
+Ruby Audio Guide has narrated guides to Yerevan, Garni, Geghard, Khor Virap, Etchmiadzin, Zvartnots, Tatev, Sevanavank, Haghartsin, Goshavank and more, in English or Russian. Guides download once and play offline, chapter by chapter, with practical tips from people who live in Armenia.
+
+Good for:
+- Independent travellers and road trips in Armenia
+- Cruise and layover visitors with a few hours
+- Diaspora coming home
+- Listening without mobile data or roaming
+
+Pricing: The Yerevan guide is free and every other guide has a free excerpt. Buy one guide or the whole library once. No subscription, no ads.
+
+### Description (App Store)
+
+Armenia in your ears — from the pink stone of Yerevan to a monastery on the edge of a cliff.
+
+Narrated audio guides to the places travellers actually go in Armenia. Download once and they play anywhere: in a gorge, on a marshrutka, at 3,000 metres — with no signal, no roaming and no data.
+
+START FREE
+The whole Yerevan guide is free, from a fortress raised in 782 BC to the singing fountains of Republic Square. Every other guide has a free excerpt, so you hear the narrator before you pay anything.
+
+NO SUBSCRIPTION — EVER
+Buy one guide, or unlock the entire library with a single payment and keep it for life. Nothing renews. Nothing expires. New guides are included in full access as they arrive.
+
+WHAT'S INSIDE
+• Yerevan — Republic Square, the Opera, the Cascade, the Matenadaran, Tsitsernakaberd (free)
+• Garni Temple — Armenia's only Greco-Roman temple, and the Symphony of Stones
+• Geghard Monastery — hewn into living rock, UNESCO World Heritage
+• Khor Virap — the deep pit of St Gregory, with Mount Ararat filling the sky behind it
+• Mother See of Holy Etchmiadzin — the cathedral of the world's first Christian nation
+• Zvartnots Cathedral — the 7th-century rotunda an earthquake brought down
+• Tatev Monastery — cliff-top, reached by the world's longest reversible cable car
+• Sevanavank — two dark churches on a peninsula in Lake Sevan
+• Haghartsin — honey-coloured churches deep in the forests of Dilijan
+• Goshavank — a medieval university, and a khachkar carved like lace
+...and more added over time.
+
+Every guide is cut into short chapters you can take at your own pace.
+
+BUILT FOR THE ROAD
+• Genuinely offline — the audio lives on your phone, it is not streamed
+• Chapter by chapter, so you listen while you walk and pause while you look
+• Every guide resumes exactly where you stopped
+• Plays in the background, with lock screen, AirPods and car controls
+• Open any site in Apple, Google or Yandex Maps, in one tap
+• Storage you control — see what each guide takes up, delete it, and it stays yours to download again
+
+TIPS FROM PEOPLE WHO LIVE HERE
+Which ride app to use, and why there is no Uber. Why you need dram and not dollars. What to wear inside a monastery. Which sites pair up on one day's drive. Where the best gata is. Practical advice, not filler.
+
+ENGLISH AND RUSSIAN
+Both the guides and the app speak either language, and the two are chosen separately. Change either at any time.
+
+WHO IT IS FOR
+Independent travellers, road trips with a hired driver, cruise and layover visitors, diaspora coming home, and anyone who would rather have a story in their ear than follow a stranger holding an umbrella.
+
+No account. No sign-up. No ads. No tracking.
+
+## New Lines: Color Match
+
+- Page: https://developer-barseghyan.github.io/apps/new-lines/
+- App Store: https://apps.apple.com/app/id1616641155
+- Google Play: https://play.google.com/store/apps/details?id=com.tb.norlines
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone, iPad & Android
+- Category: Puzzle game
+- Requires: iOS 16.0 or later
+- Languages: English
+- Size: 22 MB
+- Version: 3.0.1, Oct 17, 2026
+- Released: Apr 15, 2022
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/newlines-support/ (privacy: https://developer-barseghyan.github.io/newlines-support/privacy, terms: https://developer-barseghyan.github.io/newlines-support/terms)
+
+A modern remake of the classic Lines color-ball puzzle.
+
+New Lines is a relaxing puzzle game: line up four or more balls of one color, horizontally, vertically or diagonally, to clear them before the board fills up. It has 57 levels in two packages, four kinds of bombs, undo and a preview of the next balls.
+
+Good for:
+- Fans of the classic Lines game
+- Short, relaxing puzzle sessions
+
+Pricing: Free to play. Coins are earned by playing or bought in the store.
+
+### Description (App Store)
+
+New Lines — now with an all-new visual redesign!
+
+New Lines is a relaxing, addictive puzzle game played on boards of different sizes with colorful balls. A modern remake of the classic "Lines" logic game, it's easy to pick up and surprisingly hard to master.
+
+The goal: clear balls off the board by lining up 4 or more of the same color — horizontally, vertically, or diagonally. Every move you don't clear a line adds new balls to the board, so plan ahead before it fills up!
+
+FEATURES
+• 2 packages, 57 levels total, each with its own twist on the board
+• Watch a short video after finishing a level to double the coins you earned
+• The next balls to appear are clearly marked on the board, so you can always plan your move
+• Undo your last move if you change your mind
+• 4 different bombs to blast your way out of a tough spot
+• A quick, friendly tutorial to get you playing in minutes
+• Clean, colorful interface designed for phones of every size
+
+New Lines is free to play. Coins can be earned by playing or purchased in the store if you'd rather skip the grind.
+
+Easy to play, hard to master — see how many lines you can clear before the board fills up!
+
+## Hand and Foot: Canasta Offline
+
+- Page: https://developer-barseghyan.github.io/apps/hand-and-foot/
+- Google Play: https://play.google.com/store/apps/details?id=com.tigranbarseghyan.handandfoot
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: Android
+- Category: Card game
+- Support: https://developer-barseghyan.github.io/handandfoot-support/ (privacy: https://developer-barseghyan.github.io/handandfoot-support/privacy, terms: https://developer-barseghyan.github.io/handandfoot-support/terms)
+
+The Hand and Foot canasta card game, offline, with your own house rules.
+
+Hand and Foot: Canasta Offline is the family canasta game for 2, 3, 4 or 6 players against computer opponents and partners at three levels. Every house rule can be set and saved, cards come in large sizes with light, dark and high-contrast themes, and the game saves after every move.
+
+Good for:
+- Families who play Hand and Foot at the kitchen table
+- Playing canasta offline against the computer
+- Players who want large cards, high contrast or a left-handed layout
+- Learning the game with a tutorial and "Why?" hints
+
+Pricing: Free, with ads only between rounds. A one-time Remove Ads purchase turns them off.
+
+### Description
+
+Hand and Foot is the canasta card game families have played around the kitchen table for years. Now you can play it anytime as an offline card game. Play against computer opponents and partners, and enjoy the game the way your family plays it.
+
+No account. No sign-in. Just open the app and play.
+
+PLAY YOUR WAY
+• 2 players: one on one against a computer opponent
+• 3 players: cutthroat, everyone for themselves
+• 4 players: two teams of two, with a computer partner
+• 6 players: three teams of two
+
+Choose from three computer levels: Easy, Normal and Expert. Expert is a strong player, and it never cheats. It never peeks at hidden cards and only reasons about what it has seen, just like a person at your table.
+
+YOUR HOUSE RULES, NOT OURS
+Every family plays Hand and Foot canasta a little differently. Start from a ready-made rule set or build your own:
+• Classic (most common), Pagat (Whitnack), or Simple / Beginner
+• Hand and foot size from 11 to 15 cards, and the number of decks
+• Round minimums such as 50, 90, 120 and 150
+• Pile pickup rules, frozen pile and black-three block
+• Wild-card limits, wild books and book bonuses
+• Going-out requirements and asking your partner
+• Red three scoring, final discard, and more
+
+Save your house rules under your own name and pick them for every new game.
+
+EASY ON THE EYES
+• Large cards: choose Normal, Large or Extra Large card size
+• Light, dark and high-contrast themes
+• Left-handed layout
+• Adjustable animation speed
+• TalkBack screen reader labels
+• Works on phones and tablets, in portrait or landscape
+
+NEVER LOSE A GAME
+The game saves after every move. Take a phone call, close the app, or put your tablet away for the night. When you come back, you pick up exactly where you left off.
+
+LEARN AS YOU GO
+New to the game, or rusty? The interactive tutorial shows you how to play, and the readable rules page explains every rule in plain words. Want to know what a good player would do? Tap "Why?" to see what the computer would play and the reason behind it.
+
+TRACK YOUR PROGRESS
+See games played and won for each mode and difficulty, your best score, books made, and your clean book rate.
+
+A FAIR, RELAXED OFFLINE CARD GAME
+• Ads appear only between rounds or after a game, never while you are playing
+• No banner ads
+• A one-time "Remove Ads" purchase turns off ads between rounds and makes "Why?" hints free
+• An internet connection is needed only for ads, privacy choices and purchases
+
+Whether you learned Hand and Foot from your grandparents or are trying it for the first time, deal yourself in and enjoy a calm, friendly game.
+
+## Land Terrain: Topo & Drainage
+
+- Page: https://developer-barseghyan.github.io/apps/land-terrain/
+- Status: Coming soon
+- Price: Free download planned
+- Platforms: iPhone & iPad
+- Category: Navigation
+- Support: https://developer-barseghyan.github.io/land-terrain-support/ (privacy: https://developer-barseghyan.github.io/land-terrain-support/privacy, terms: https://developer-barseghyan.github.io/land-terrain-support/terms)
+
+Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.
+
+Land Terrain shows where water flows on a parcel, where a pond could sit and how much it would hold, how steep a driveway is and how much water drains through a creek crossing. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and works offline once a parcel is downloaded.
+
+Good for:
+- Owners and buyers of rural land in the United States
+- Planning a pond or a driveway before hiring help
+- Finding the flat, buildable ground on a parcel
+- Bringing a boundary from Deed to Map, KML, KMZ, GPX or GeoJSON
+
+Good to know:
+- A planning tool, not a survey and not an engineering design.
+- The land has to be in the United States, because the elevation data comes from the USGS.
+
+Pricing: Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription.
+
+### Description
+
+Topo contours and drainage for land in the United States, from free USGS lidar: every contour line, every flow path, and the watershed above any point on your parcel.
+
+The app works anywhere in the world; the land has to be in the US.
+
+Where does the water go on my land? Where could a pond go, and how much would it hold? Is this driveway too steep? Land Terrain answers all three from USGS 1-meter lidar, the free bare-earth elevation the U.S. Geological Survey publishes for most of the country. Draw your parcel, and the app downloads its elevation once and keeps it on your phone. Every tool then works offline, out on the land.
+
+WHERE THE WATER GOES
+• Flow paths draining half an acre, five acres and fifty acres
+• Wet spots where water stands after rain
+• Tap anywhere to see the whole watershed above that point: its area, its main flow path and its average slope
+• An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.
+
+PLAN A POND (Pro)
+• Pick a dam site and slide the height
+• See the water surface, the volume in acre-feet and gallons, the deepest water and the dam length
+• The height–volume curve shows where it would spill over a ridge
+
+CHECK A GRADE (Pro)
+• Draw a driveway, road or trail
+• See its profile, its steepest 33 ft stretch and every stretch steeper than your limit
+
+AND MORE
+• Slope map with buildable acres inside your boundary
+• Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief
+• Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate
+• Place a culvert (Pro): route water through a road fill the elevation data cannot see
+• PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV
+• Import your boundary from KML, KMZ, GPX or GeoJSON, or from Deed to Map
+• Explore any spot without saving it
+
+HONEST BY DESIGN
+Every result shows the data it came from: the lidar resolution, the survey year and the date you downloaded it. Land Terrain is a planning tool, not a survey or an engineering design. Verify on site and with a professional before you build.
+
+PRIVATE
+No account, no analytics, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between.
+
+Free: one parcel with the Terrain, Water and Slope layers, plus Explore. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels and every tool.
+
+Coverage: land in the United States only. Most of the lower 48 states and Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar today. Elsewhere in the US, including Alaska, Guam, the Northern Mariana Islands and American Samoa, the app offers 10 m elevation for slope and rough flow paths and tells you which tools need lidar.
+
+## Window Tint Meter: Legal Check
+
+- Page: https://developer-barseghyan.github.io/apps/window-tint-meter/
+- Status: Coming soon
+- Price: Free download planned
+- Platforms: iPhone
+- Category: Utilities
+- Support: https://developer-barseghyan.github.io/tint-meter-support/ (privacy: https://developer-barseghyan.github.io/tint-meter-support/privacy, terms: https://developer-barseghyan.github.io/tint-meter-support/terms)
+
+Measure a window's tint (VLT) with the iPhone camera and check it against the law.
+
+Window Tint Meter reads the visible light transmission (VLT) of car, home or office glass with the iPhone camera: window down, window up, and the result comes with an uncertainty band, a confidence grade, the film shade it most likely matches and the legal limit for that window in 83 regions.
+
+Good for:
+- Drivers checking whether their tint is legal before an inspection or a move
+- Buyers checking a used car's film
+- Measuring home or office window film
+
+Good to know:
+- Not a calibrated or certified instrument, and not for enforcement or inspection.
+- Legal limits are informational and are not legal advice.
+
+Pricing: Three full measurements a month are free. Pro is a one-time purchase. No subscription, no ads.
+
+### Description
+
+Tint Meter turns your iPhone camera into a window tint meter. Roll the window down, roll it up, and the app reads the visible light transmission (VLT) of the glass and tells you whether it passes the tint law in your region.
+
+WHY THIS ONE
+• Camera, not the ambient light sensor. The app reads the sensor's RAW data with exposure, white balance and focus locked, auto-ranges the exposure for bright or dark scenes, and averages twenty frames per capture.
+• The two views are lined up and compared cell by cell, so a small shift of the phone between the shots does not become tint.
+• Every result comes with an uncertainty band and a confidence grade, and the app refuses to guess: too bright, too dark, something moving in the view, and it tells you what to fix.
+• An aiming cross, driven by the motion sensors, brings you back to the same spot, so you can put the phone down between the two shots.
+• Legal verdict for the window you measured: front, rear, back glass or windshield. Your region is picked from the phone's locale; change it any time.
+• Check the app yourself in ten seconds, no instrument needed: measure with the window down both times and it should read close to 100 %.
+• Honest pricing. 3 measurements a month are free with nothing held back, and Pro is a single purchase. No subscription, no account, no ads, no network.
+
+HOW IT WORKS
+1. Window down. Tap Set. The app records the light without the glass.
+2. Window up. Hold the phone where the cross sits in the ring. The reading takes itself once it settles.
+3. Optional: window down again to confirm the light did not change. Fixed glass at home or in the office? Measure it from both sides instead.
+
+WHAT YOU GET
+• VLT percentage with ± uncertainty and a confidence grade
+• Pass / fail against the legal limit for your region and window position
+• The film shade your reading most likely matches (70, 50, 35, 20, 15, 5 %)
+• Built-in guide: where to point, how close to hold, what a bare window or factory privacy glass should read
+
+FREE
+• 3 measurements every month
+• Full result, uncertainty, confidence and legal verdict
+
+TINT METER PRO — PAY ONCE
+• Unlimited measurements
+• Saved history with vehicle labels and window positions
+• Notes for film brand and install date
+• PDF report for all four windows
+• Compare a result against every bundled region
+
+TINT LAWS INCLUDED
+All 50 US states and DC, Canadian provinces, the UK, Germany, France, Spain, Italy, Poland, Ukraine, Russia, Kazakhstan, Armenia, Georgia, Turkey, the UAE, Australian states and New Zealand: 83 regions in all, each with the date it was last checked. Limits are informational and not legal advice.
+
+PRIVACY
+No accounts, no network, no analytics. Camera frames are reduced to numbers on the spot and are never stored as images.
+
+Tint Meter estimates visible light transmission with the phone camera. It is not a calibrated photometric instrument and is not certified for legal or regulatory use. For enforcement or inspection, use a certified tint meter.
+
+## Lemma: Nonogram Logic Puzzles
+
+- Page: https://developer-barseghyan.github.io/apps/lemma/
+- Status: Coming soon
+- Price: Free download planned
+- Platforms: iPhone & iPad
+- Category: Puzzle game
+- Support: https://developer-barseghyan.github.io/lemma-support/ (privacy: https://developer-barseghyan.github.io/lemma-support/privacy, terms: https://developer-barseghyan.github.io/lemma-support/terms)
+
+Nonogram, Star Battle, Hashi and Shikaku, each with exactly one solution.
+
+Lemma is a collection of four classic logic puzzles, Nonogram, Star Battle, Hashi and Shikaku, where every puzzle has exactly one solution and can be solved by reasoning alone. It has a new daily for each type, hints that explain the next step, four difficulty levels and iCloud sync, in 18 languages.
+
+Good for:
+- People who like logic puzzles without guessing
+- A daily puzzle habit with streaks
+- Learning solving techniques from hints
+
+Pricing: Free to play, with ads between puzzles (never during play). Coin packs and a one-time ad removal are in-app purchases.
+
+### Description
+
+Lemma is a collection of classic logic puzzles made for people who like to think. Every puzzle has exactly one solution, and every one can be solved by reasoning alone. No guessing, ever.
+
+FOUR PUZZLES
+• Nonogram (also called griddlers or hanjie): fill cells so every row and column matches its numbers, and watch the picture appear.
+• Star Battle: place stars so every row, column and region has its share, with no two stars touching.
+• Hashi (Bridges): connect the islands until every island has as many bridges as its number.
+• Shikaku: divide the grid into rectangles, each holding one number equal to its area.
+
+EVERY PUZZLE IS CHECKED
+Before you ever see a puzzle, it is solved twice: once by a solver that thinks the way a person does, step by step, and once by a separate solver that counts every possible solution. A puzzle is shown only when both agree there is exactly one.
+
+A NEW DAILY, EVERY DAY
+One daily puzzle for each type, with difficulty that rises through the week. Keep your streak alive, travel across time zones without losing a day, and use a streak freeze when life gets in the way.
+
+HINTS THAT TEACH
+Stuck? A hint highlights the next logical step and explains why it works, so you learn the technique instead of copying a move. Check outlines any mistakes. Each type has a How to play page with its full rules and every technique, shown on real boards.
+
+FROM EASY TO EXPERT
+Four difficulty levels and several grid sizes per type. Difficulty is set by the hardest technique a puzzle needs, so Easy is truly easy and Expert truly earns its name.
+
+MADE WITH CARE
+• Pinch to zoom on large grids, drag to fill many cells at once, undo and redo everything.
+• Progress, streaks and statistics sync across your devices with iCloud.
+• Works offline: puzzles are made on your device.
+• Dark and light appearance, in 18 languages.
+
+FREE TO PLAY
+Earn coins by playing and spend them on hints, checks, streak freezes and past dailies. Buy coin packs, or remove the ads shown between puzzles with a one-time purchase. Ads never appear while you play.
+
+Terms of Use: https://developer-barseghyan.github.io/lemma-support/terms
+Privacy Policy: https://developer-barseghyan.github.io/lemma-support/privacy
+
+## BinoZoom GPS: Zoom Camera
+
+- Page: https://developer-barseghyan.github.io/apps/binozoom-gps/
+- Status: Coming soon
+- Price: Free download planned
+- Platforms: iPhone
+- Category: Photo & Video
+- Support: https://developer-barseghyan.github.io/binozoom-support/ (privacy: https://developer-barseghyan.github.io/binozoom-support/privacy, terms: https://developer-barseghyan.github.io/binozoom-support/terms)
+
+A long-range zoom camera with a GPS and compass display that stamps every photo.
+
+BinoZoom GPS is a zoom camera with a live heads-up display of coordinates, altitude, heading and accuracy. Each photo can be stamped with where and when it was taken and kept in an offline archive with a map. Reticles, a grid, a target tag and amber, night, thermal-style and black-and-white filters help with spotting.
+
+Good for:
+- Scouting from a distance and logging every spot
+- Photos that prove where and when they were taken
+- Hikers, birders and anyone who wants to see far
+
+Good to know:
+- Zoom beyond the iPhone's own lenses is digital, and the display labels each range as optical, digital or super zoom.
+- The thermal and night looks are color filters for contrast. The app cannot detect heat or see in the dark.
+
+Pricing: Free, with ads. A one-time Remove Ads purchase turns them off.
+
+### Description
+
+BinoZoom GPS is a long-range zoom camera with a live GPS and compass display. See far, and know exactly where you were standing and which way you were looking when you took the shot.
+
+SEE FAR
+• Up to 100x digital zoom on top of your iPhone's own optical lenses
+• The display labels each range as OPTICAL, DIGITAL or SUPER ZOOM, so you always know what you are looking at
+• Zoom lock and a stabilizer for steady framing at high zoom
+
+KNOW WHERE
+• Live coordinates, MGRS grid reference, altitude, accuracy and a heading tape on screen
+• Stamp coordinates, altitude, heading and time into every photo
+• Coordinates are also written into the photo's metadata (EXIF); turn on "Strip GPS metadata when sharing" to share a copy without it
+
+EVERY SHOT ON A MAP
+• Photos are kept in the app's own offline archive on your iPhone, pinned on a map where you stood
+• Save any photo to the Photos app, share it or delete it
+
+TAG WHAT YOU SPOT
+• Three reticles, a grid and a target tag saved with each shot
+• Four filters: amber, night (phosphor green), thermal-style and black and white
+• The thermal and night looks are colour filters for contrast. They are not heat sensors or night-vision hardware, and the app cannot detect heat or see in the dark.
+
+PRIVACY
+No account and no sign-up. Location is processed on your iPhone only and is never uploaded.
+
+FREE WITH ADS
+BinoZoom GPS is free with ads, which never appear while you are aiming or capturing. A one-time Remove Ads purchase turns them off; it is not a subscription.
+
+## Light Meter: Lux & Exposure
+
+- Page: https://developer-barseghyan.github.io/apps/light-meter/
+- Status: Coming soon
+- Price: Free download planned
+- Platforms: iPhone
+- Category: Photo & Video
+- Support: https://developer-barseghyan.github.io/light-meter-support/ (privacy: https://developer-barseghyan.github.io/light-meter-support/privacy, terms: https://developer-barseghyan.github.io/light-meter-support/terms)
+
+An exposure meter for film cameras and a lux meter, using the iPhone camera.
+
+Light Meter is two meters in one: an exposure meter for film cameras with spot or average metering, aperture or shutter priority and real dial values, and a lux meter for plants, desks, studios and aquariums with a plain guide to what the light is good for. Every reading shows its expected error.
+
+Good for:
+- Film photographers metering with an older camera
+- Checking light levels for houseplants, seedlings, desks or video
+- Logging exposures with frame numbers and notes
+
+Good to know:
+- A phone camera is a good meter, not a lab instrument: about ±1/3 stop or ±10% once calibrated, ±1/2 stop or ±25% otherwise.
+
+Pricing: Free. Pro is a one-time purchase. No subscription, no ads, no data collected.
+
+### Description
+
+Two meters in one app: an exposure meter for your film camera, and a lux meter for plants, desks, studios and everything else.
+
+FOR FILM PHOTOGRAPHERS
+• Spot metering with a movable spot, or center-weighted average
+• Aperture or shutter priority: lock one, read the other
+• Full, half and third stops, rounded to the real values on your dial: f/5.6, 1/125, 1/320
+• The Same exposure row shows every equivalent in one line: f/8 at 1/500, f/11 at 1/250, f/16 at 1/125. Tap one to set it
+• Hold a reading, then save it with a frame number and a note
+• Save your cameras and films, with each camera's aperture and shutter range
+• More than 40 films built in, or any ISO from 6 to 12800
+• Reciprocity correction for long exposures (Pro)
+
+FOR MEASURING LIGHT
+• Illuminance in lux or foot-candles
+• A plain-language guide to what the light is good for: office work, reading, kitchens, houseplants from pothos to cacti, seedlings, video lighting, aquariums and reptile basking spots
+• The maximum over the last 30 seconds
+• Color temperature in Kelvin (Pro)
+• Front camera for light falling on the phone, or rear camera for a surface
+• Save readings with the place and time
+
+HONEST ACCURACY
+The app uses the iPhone camera as its light sensor with the exposure locked, so readings come from the light and not from the camera's automatic adjustments. Every iPhone gets an automatic profile on first launch. For the best accuracy, calibrate it once against your own meter or a reference, then run three check points: Sunny 16 outdoors, a 500 lux desk, and low light.
+Every reading shows its expected error next to it: ±1/3 stop or ±10% once calibrated with a clean signal, ±1/2 stop or ±25% otherwise, and "low light" when the light is too dim for more. A phone camera is a good meter, not a lab instrument, and the app says so.
+
+PRO: ONE-TIME PURCHASE
+• Unlimited cameras, films and saved readings (the free version keeps 3 cameras and 10 readings)
+• Reciprocity correction for long exposures
+• Color temperature in Lux mode
+• Export readings as CSV
+• Future Pro features included
+No subscription, no ads, no trial.
+
+PRIVACY: NO DATA COLLECTED
+No account, no analytics, no ads. Nothing is recorded or uploaded: the camera is used only as a light sensor, and your cameras, films and readings stay on your iPhone.
+
+Terms of Use: https://developer-barseghyan.github.io/light-meter-support/terms
+Privacy Policy: https://developer-barseghyan.github.io/light-meter-support/privacy
