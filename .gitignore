@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python (tools/)
+__pycache__/
+*.pyc
+.venv/
+
+# Never publish build or dependency folders
+node_modules/
+DerivedData/
+build/
+xcuserdata/
