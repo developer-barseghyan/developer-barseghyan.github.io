@@ -220,7 +220,7 @@ section{scroll-margin-top:72px}
 .support-table td:first-child{font-weight:600}
 .support-table td:first-child a{color:var(--text);display:inline-flex;align-items:center;gap:10px}
 .support-table td:first-child img{width:28px;height:28px;border-radius:7px;box-shadow:var(--icon-shadow)}
-.support-table .links a{margin-right:16px;font-weight:500}
+.support-table .links a{display:inline-block;white-space:nowrap;margin-right:16px;font-weight:500}
 .contact{margin:88px 0 0;padding:48px 44px;border-radius:34px;background:var(--surface);box-shadow:var(--shadow);
   display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
 .contact p{margin:12px 0 0;color:var(--muted)}
@@ -334,3 +334,6 @@ aside .panel h2{font-size:18px;letter-spacing:-.01em;margin-bottom:14px}
 }
 @media (min-width:1001px){aside{position:sticky;top:84px}}
 @media (min-width:1001px){.grid.n4 .card-top{flex-direction:column;align-items:flex-start;gap:12px}}
+.faq h3{font-family:var(--body);font-size:17px;font-weight:650;letter-spacing:-.01em;color:var(--text);margin:24px 0 6px}
+.faq h3:first-of-type{margin-top:4px}
+.faq p{margin:0;color:var(--muted)}

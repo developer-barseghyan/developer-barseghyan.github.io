@@ -85,6 +85,17 @@ def appstore_url(a):
     return f"https://apps.apple.com/app/id{a['appStoreId']}" if a.get("appStoreId") else None
 
 
+def store_link(a, ct):
+    """App Store link for a visible button or text link. Adds App Store Connect campaign
+    tracking (pt, ct) when developer.campaignProviderToken is set in data/apps.json."""
+    url = appstore_url(a)
+    pt = DEV.get("campaignProviderToken")
+    if not (url and pt):
+        return url
+    # the form App Store Connect's "Generate a Campaign Link" gives
+    return f"https://apps.apple.com/app/apple-store/id{a['appStoreId']}?pt={pt}&ct={ct}&mt=8"
+
+
 def play_url(a):
     return f"https://play.google.com/store/apps/details?id={a['playId']}" if a.get("playId") else None
 
@@ -105,12 +116,12 @@ def chips_for(a, with_platform=True):
     return f'<div class="chips">{"".join(out)}</div>'
 
 
-def badges(a, large=False):
+def badges(a, large=False, ct="site"):
     lg = " lg" if large else ""
     out = []
     if a.get("appStoreId"):
         out.append(
-            f'<a class="badge{lg}" href="{appstore_url(a)}" aria-label="Download {e(display_name(a))} on the App Store">'
+            f'<a class="badge{lg}" href="{e(store_link(a, ct))}" aria-label="Download {e(display_name(a))} on the App Store">'
             '<img class="badge-light" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy">'
             '<img class="badge-dark" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy">'
             '</a>')
@@ -325,10 +336,20 @@ def build_home():
   <span class="cap">{icon(a, 36)}<span><strong>{e(display_name(a))}</strong><span>{e(v.get('title', 'Demo video'))}</span></span></span>
 </a>""")
 
+    def get_links(a):
+        if a["status"] != "live":
+            return ""
+        out = ""
+        if a.get("appStoreId"):
+            out += f'<a href="{e(store_link(a, "site-home"))}">App Store</a>'
+        if a.get("playId"):
+            out += f'<a href="{play_url(a)}">Google Play</a>'
+        return out
+
     support_rows = "\n".join(
         f"""<tr><td><a href="{app_url(a)}">{icon(a, 28)}{e(display_name(a))}</a></td>
 <td class="status">{'Coming soon' if a['status'] != 'live' else e(platforms_text(a))}</td>
-<td class="links"><a href="/{a['support']}/">Support</a><a href="/{a['support']}/privacy">Privacy</a><a href="/{a['support']}/terms">Terms</a></td></tr>"""
+<td class="links">{get_links(a)}<a href="/{a['support']}/">Support</a><a href="/{a['support']}/privacy">Privacy</a><a href="/{a['support']}/terms">Terms</a></td></tr>"""
         for a in ordered(APPS))
 
     item_list = [{"@type": "ListItem", "position": i, "url": SITE + app_url(a), "name": store_name(a)}
@@ -372,7 +393,7 @@ def build_home():
       <div>
         <div class="spot-head">{icon(newest, 72)}<div><h3>{e(display_name(newest))}</h3>{chips_for(newest)}</div></div>
         <p>{e(newest['summary'])}</p>
-        <div class="btns"><a class="btn" href="{app_url(newest)}">Learn more</a>{badges(newest)}</div>
+        <div class="btns"><a class="btn" href="{app_url(newest)}">Learn more</a>{badges(newest, ct="site-home")}</div>
       </div>
       <div class="spot-shots" aria-hidden="true">{spot_shots}</div>
     </div>
@@ -422,9 +443,9 @@ def build_home():
   </section>
 
   <section class="section" id="support" aria-labelledby="support-title">
-    <div class="section-head"><h2 id="support-title">Support</h2><p>Help, frequent questions, the privacy policy and the terms for each app.</p></div>
+    <div class="section-head"><h2 id="support-title">Support</h2><p>Where to get each app, with its help page, privacy policy and terms.</p></div>
     <table class="support-table">
-      <thead><tr><th scope="col">App</th><th scope="col">Platforms</th><th scope="col">Pages</th></tr></thead>
+      <thead><tr><th scope="col">App</th><th scope="col">Platforms</th><th scope="col">Links</th></tr></thead>
       <tbody>
 {support_rows}
       </tbody>
@@ -499,7 +520,7 @@ def build_app(a):
     fact_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in facts(a))
     sup = a["support"]
 
-    actions = badges(a, large=True) if a["status"] == "live" else '<span class="soon-note">Coming soon to the App Store</span>'
+    actions = badges(a, large=True, ct="site-app") if a["status"] == "live" else '<span class="soon-note">Coming soon to the App Store</span>'
     vids = a["store"].get("videos", {})
     yt = "".join(f'<a class="yt" href="https://youtu.be/{v["id"]}" aria-label="Watch the {e(name)} {"demo" if k == "demo" else "Short"} on YouTube">{YT_ICON}{"Demo" if k == "demo" else "Short"}</a>'
                  for k, v in vids.items())
@@ -522,6 +543,13 @@ def build_app(a):
       <h2 id="limits-title">Good to know</h2>
       <ul class="notes">{''.join(f'<li>{e(x)}</li>' for x in a['limits'])}</ul>
     </section>"""
+
+    faq = ""
+    if a.get("faq"):
+        qa = "".join(f"<h3>{e(x['q'])}</h3>\n<p>{e(x['a'])}</p>\n" for x in a["faq"])
+        faq = f"""<section class="block faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions and answers</h2>
+{qa}    </section>"""
 
     family = next(f for f in FAMILIES if f["id"] == a["family"])
     related = [x for x in ordered(APPS) if x["family"] == a["family"] and x is not a]
@@ -580,8 +608,12 @@ def build_app(a):
             {"@type": "ListItem", "position": 2, "name": "Apps", "item": SITE + "/apps/"},
             {"@type": "ListItem", "position": 3, "name": name, "item": SITE + app_url(a)}]},
     ]}
+    if a.get("faq"):
+        ld["@graph"].append({"@type": "FAQPage", "@id": SITE + app_url(a) + "#faq", "mainEntity": [
+            {"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in a["faq"]]})
 
-    title = f"{name} {for_platforms(a)} · {DEV['name']}"
+    # titlePhrase: the words people search for, so the page title is more than the brand name
+    title = f"{name}: {a['titlePhrase']}" if a.get("titlePhrase") else f"{name} {for_platforms(a)} · {DEV['name']}"
     og = SITE + "/" + shots[0]["src"] if shots else None
     desc_html = render_description(s.get("description", ""))
     updated = s.get("updated")
@@ -613,6 +645,7 @@ def build_app(a):
         <h2 id="good-title">Good for</h2>
         <ul class="ticks">{good}</ul>
       </section>
+      {faq}
       {watch}
       <section class="block desc" aria-labelledby="desc-title">
         <h2 id="desc-title">{'From the App Store' if s.get('source') == 'appstore' else 'About the app'}</h2>
@@ -680,7 +713,8 @@ def build_llms():
         lines.append("")
         for a in apps:
             status = "available" if a["status"] == "live" else "coming soon"
-            lines.append(f"{needs_line(a)} {platforms_text(a)}, {status}. {a['pricing']}")
+            get = f" App Store: {appstore_url(a)}" if a["status"] == "live" and appstore_url(a) else ""
+            lines.append(f"{needs_line(a)} {platforms_text(a)}, {status}. {a['pricing']}{get}")
         lines.append("")
     lines += ["## Optional", "",
               f"- [Full text of every app page]({SITE}/llms-full.txt): summaries, use cases, limits, pricing, facts and the full store descriptions in one file",
@@ -709,6 +743,10 @@ def build_llms():
         if a.get("limits"):
             full += ["", "Good to know:"] + [f"- {x}" for x in a["limits"]]
         full += ["", f"Pricing: {a['pricing']}", ""]
+        if a.get("faq"):
+            full += ["### Questions and answers", ""]
+            for x in a["faq"]:
+                full += [f"**{x['q']}**", "", x["a"], ""]
         if s.get("description"):
             full += ["### Description" + (" (App Store)" if s.get("source") == "appstore" else ""), "", s["description"].strip(), ""]
     write("llms-full.txt", "\n".join(full))

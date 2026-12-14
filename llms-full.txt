@@ -80,8 +80,8 @@ Privacy Policy: https://developer-barseghyan.github.io/satellite-tracker-support
 - Released: Oct 8, 2026
 - Age rating: 4+
 - Support: https://developer-barseghyan.github.io/deed-to-map-support/ (privacy: https://developer-barseghyan.github.io/deed-to-map-support/privacy, terms: https://developer-barseghyan.github.io/deed-to-map-support/terms)
-- Demo video: https://youtu.be/IgeanZB4Ckc
-- Short video: https://youtu.be/pdV_jShEgV0
+- Demo video: https://youtu.be/py13qnqe3yM
+- Short video: https://youtu.be/rNx5AxPX5JY
 
 Read the metes and bounds on a US deed and see the parcel on a satellite map.
 
@@ -98,6 +98,40 @@ Good to know:
 - Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so.
 
 Pricing: Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.
+
+### Questions and answers
+
+**How do I plot a metes and bounds deed on a map?**
+
+Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position or by hand.
+
+**Can I find my property lines from my deed?**
+
+The bearings and distances on a deed describe where the lines run, and the app draws them. With Pro you can stand on a pin you found, average the GPS so the deed snaps to it, and walk a line with the distance to go and the feet left or right. It is not a survey: for anything you will build or dispute, hire a licensed surveyor.
+
+**How is this different from a county parcel map?**
+
+County parcel maps are drawn for taxes, not for finding corners. Deed to Map draws what your own deed says, checks that the description closes, and lets you fit it to pins you find on the ground.
+
+**Why doesn't my deed close?**
+
+The app walks the calls and shows the misclosure in feet and the precision as a ratio. When a description does not close, it names the call most likely at fault, and it compares the computed acreage with the acreage the deed states.
+
+**Which bearings and units can it read?**
+
+Quadrant bearings such as N 45°30' E, azimuths (including azimuths measured from true south, as Hawaii descriptions are written), and curves by radius, arc, chord and delta. Distances can be in feet, US survey feet, meters, chains, rods, poles, perches, links and varas. Magnetic bearings are corrected for the year of the survey.
+
+**Does it read section, township and range descriptions?**
+
+No. PLSS aliquot descriptions, such as the NE1/4 of the SW1/4 of Section 14, are not metes and bounds, and the app says so when it sees one.
+
+**Is my deed uploaded anywhere?**
+
+No. Text recognition runs entirely on the iPhone and the deed is never uploaded.
+
+**Is Deed to Map free?**
+
+Reading a deed is free: scanning, recognition, the review screen, the drawing, the acreage and the closure check, plus the first pin on each parcel. Pro adds the map, pins, walking your lines, measuring, exports and the PDF report. It is a one-time purchase, not a subscription.
 
 ### Description (App Store)
 
@@ -257,8 +291,8 @@ Map data © OpenStreetMap contributors, © OpenTopoMap (CC-BY-SA), satellite ima
 - Released: Oct 14, 2026
 - Age rating: 4+
 - Support: https://developer-barseghyan.github.io/seen-from-space-support/ (privacy: https://developer-barseghyan.github.io/seen-from-space-support/privacy, terms: https://developer-barseghyan.github.io/seen-from-space-support/terms)
-- Demo video: https://youtu.be/uoFaE_p80vE
-- Short video: https://youtu.be/GUdP8TgYonA
+- Demo video: https://youtu.be/Zd0VVpKv0WQ
+- Short video: https://youtu.be/BQRuf09wpCw
 
 Every clear satellite image of your place since 2018, as a timelapse, with change alerts.
 
@@ -274,6 +308,40 @@ Good to know:
 - Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not.
 
 Pricing: Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.
+
+### Questions and answers
+
+**How can I see satellite images of my property over time?**
+
+Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a timelapse you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free.
+
+**How do I find out what changed on my land, and when?**
+
+The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news.
+
+**Can I see old aerial photos of a US address?**
+
+Yes. For places in the United States the app adds USDA NAIP aerial photos year by year since 2010, at 1 m in the oldest flights and 0.6 m or 0.3 m in newer ones. You can play the years on the same timeline or compare two years side by side. The sharper aerial years are part of Pro.
+
+**Can it tell me when there is a new satellite image of my place?**
+
+Yes. When a new image arrives the app sends an alert that says whether something changed, and it shows in advance when the next satellite passes over.
+
+**Can I watch a whole parcel instead of a single point?**
+
+Yes. Draw the boundary, import a KML, KMZ or GPX file, or bring the parcel from Deed to Map. Changes are then listed as inside, touching or near the parcel.
+
+**How detailed are the images? Can I see cars or people?**
+
+No. Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show, cars and people do not. The US aerial photos are sharper, down to 0.3 m, but they are taken only every few years.
+
+**Does it work outside the United States?**
+
+The satellite timelapse, the list of changes and the alerts use Sentinel-2, which images land worldwide. The historical aerial photos are for the United States only.
+
+**Is Seen from Space free?**
+
+One place is free, with its whole timelapse since 2018, the newest change in full, one boundary and alerts. Pro adds every place and every change, and is annual with 7 days free or a one-time lifetime purchase.
 
 ### Description (App Store)
 

@@ -8,7 +8,8 @@
     "appStoreDeveloperId": "1367662357",
     "youtube": "https://www.youtube.com/@TigranBarseghyanApps",
     "since": 2022,
-    "playDeveloperId": "TigranBarseghyan"
+    "playDeveloperId": "TigranBarseghyan",
+    "campaignProviderToken": "119032751"
   },
   "families": [
     {
@@ -85,8 +86,8 @@
       "icon": "deed-to-map.png",
       "support": "deed-to-map-support",
       "videos": {
-        "demo": "IgeanZB4Ckc",
-        "short": "pdV_jShEgV0"
+        "demo": "py13qnqe3yM",
+        "short": "rNx5AxPX5JY"
       },
       "tagline": "Read the metes and bounds on a US deed and see the parcel on a satellite map.",
       "summary": "Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.",
@@ -100,7 +101,42 @@
         "Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.",
         "Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so."
       ],
-      "pricing": "Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription."
+      "pricing": "Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.",
+      "titlePhrase": "plot a metes and bounds deed on a satellite map",
+      "faq": [
+        {
+          "q": "How do I plot a metes and bounds deed on a map?",
+          "a": "Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position or by hand."
+        },
+        {
+          "q": "Can I find my property lines from my deed?",
+          "a": "The bearings and distances on a deed describe where the lines run, and the app draws them. With Pro you can stand on a pin you found, average the GPS so the deed snaps to it, and walk a line with the distance to go and the feet left or right. It is not a survey: for anything you will build or dispute, hire a licensed surveyor."
+        },
+        {
+          "q": "How is this different from a county parcel map?",
+          "a": "County parcel maps are drawn for taxes, not for finding corners. Deed to Map draws what your own deed says, checks that the description closes, and lets you fit it to pins you find on the ground."
+        },
+        {
+          "q": "Why doesn't my deed close?",
+          "a": "The app walks the calls and shows the misclosure in feet and the precision as a ratio. When a description does not close, it names the call most likely at fault, and it compares the computed acreage with the acreage the deed states."
+        },
+        {
+          "q": "Which bearings and units can it read?",
+          "a": "Quadrant bearings such as N 45°30' E, azimuths (including azimuths measured from true south, as Hawaii descriptions are written), and curves by radius, arc, chord and delta. Distances can be in feet, US survey feet, meters, chains, rods, poles, perches, links and varas. Magnetic bearings are corrected for the year of the survey."
+        },
+        {
+          "q": "Does it read section, township and range descriptions?",
+          "a": "No. PLSS aliquot descriptions, such as the NE1/4 of the SW1/4 of Section 14, are not metes and bounds, and the app says so when it sees one."
+        },
+        {
+          "q": "Is my deed uploaded anywhere?",
+          "a": "No. Text recognition runs entirely on the iPhone and the deed is never uploaded."
+        },
+        {
+          "q": "Is Deed to Map free?",
+          "a": "Reading a deed is free: scanning, recognition, the review screen, the drawing, the acreage and the closure check, plus the first pin on each parcel. Pro adds the map, pins, walking your lines, measuring, exports and the PDF report. It is a one-time purchase, not a subscription."
+        }
+      ]
     },
     {
       "slug": "map-area-calculator",
@@ -146,8 +182,8 @@
       "icon": "seen-from-space.png",
       "support": "seen-from-space-support",
       "videos": {
-        "demo": "uoFaE_p80vE",
-        "short": "GUdP8TgYonA"
+        "demo": "Zd0VVpKv0WQ",
+        "short": "BQRuf09wpCw"
       },
       "tagline": "Every clear satellite image of your place since 2018, as a timelapse, with change alerts.",
       "summary": "Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.",
@@ -160,7 +196,42 @@
       "limits": [
         "Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not."
       ],
-      "pricing": "Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase."
+      "pricing": "Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.",
+      "titlePhrase": "satellite images of your property over time",
+      "faq": [
+        {
+          "q": "How can I see satellite images of my property over time?",
+          "a": "Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a timelapse you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free."
+        },
+        {
+          "q": "How do I find out what changed on my land, and when?",
+          "a": "The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news."
+        },
+        {
+          "q": "Can I see old aerial photos of a US address?",
+          "a": "Yes. For places in the United States the app adds USDA NAIP aerial photos year by year since 2010, at 1 m in the oldest flights and 0.6 m or 0.3 m in newer ones. You can play the years on the same timeline or compare two years side by side. The sharper aerial years are part of Pro."
+        },
+        {
+          "q": "Can it tell me when there is a new satellite image of my place?",
+          "a": "Yes. When a new image arrives the app sends an alert that says whether something changed, and it shows in advance when the next satellite passes over."
+        },
+        {
+          "q": "Can I watch a whole parcel instead of a single point?",
+          "a": "Yes. Draw the boundary, import a KML, KMZ or GPX file, or bring the parcel from Deed to Map. Changes are then listed as inside, touching or near the parcel."
+        },
+        {
+          "q": "How detailed are the images? Can I see cars or people?",
+          "a": "No. Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show, cars and people do not. The US aerial photos are sharper, down to 0.3 m, but they are taken only every few years."
+        },
+        {
+          "q": "Does it work outside the United States?",
+          "a": "The satellite timelapse, the list of changes and the alerts use Sentinel-2, which images land worldwide. The historical aerial photos are for the United States only."
+        },
+        {
+          "q": "Is Seen from Space free?",
+          "a": "One place is free, with its whole timelapse since 2018, the newest change in full, one boundary and alerts. Pro adds every place and every change, and is annual with 7 days free or a one-time lifetime purchase."
+        }
+      ]
     },
     {
       "slug": "dronemap",
