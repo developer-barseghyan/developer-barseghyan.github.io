@@ -491,7 +491,10 @@ def build_apps_index():
 
 def facts(a):
     s = a["store"]
-    rows = [("Developer", DEV["name"]),
+    rows = [("Developer", DEV["name"])]
+    if display_name(a).lower() not in store_name(a).lower():
+        rows.append(("App Store name", store_name(a)))
+    rows += [
             ("Status", "Available" if a["status"] == "live" else "Coming soon"),
             ("Price", (s.get("price") or "Free") + (", in-app purchases" if a["status"] == "live" else "") if a.get("appStoreId") else
              ("Free, in-app purchases" if a["status"] == "live" else "Free download planned")),

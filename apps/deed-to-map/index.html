@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deed to Map: plot a metes and bounds deed on a satellite map</title>
-<meta name="description" content="Read the metes and bounds on a US deed and see the parcel on a satellite map.">
+<title>Deed to Map: property lines by address or from your deed</title>
+<meta name="description" content="Find your property lines by address, or photograph your deed and see the boundary it describes.">
 <link rel="canonical" href="https://developer-barseghyan.github.io/apps/deed-to-map/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
@@ -14,11 +14,11 @@
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/markdown" title="Apps by Tigran Barseghyan, for language models" href="/llms.txt">
-<link rel="stylesheet" href="/assets/site.css?v=20261214">
+<link rel="stylesheet" href="/assets/site.css?v=20261229">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tigran Barseghyan">
-<meta property="og:title" content="Deed to Map: plot a metes and bounds deed on a satellite map">
-<meta property="og:description" content="Read the metes and bounds on a US deed and see the parcel on a satellite map.">
+<meta property="og:title" content="Deed to Map: property lines by address or from your deed">
+<meta property="og:description" content="Find your property lines by address, or photograph your deed and see the boundary it describes.">
 <meta property="og:url" content="https://developer-barseghyan.github.io/apps/deed-to-map/">
 <meta property="og:image" content="https://developer-barseghyan.github.io/assets/apps/deed-to-map/shot-01.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
       "@type": "MobileApplication",
       "@id": "https://developer-barseghyan.github.io/apps/deed-to-map/#app",
       "name": "Deed to Map: Property Lines",
-      "description": "Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.",
+      "description": "Deed to Map shows your land in two ways. Type an address and see the county's parcel on satellite imagery, with its acreage and parcel number, in the 950 counties of 38 states and Washington, D.C. whose parcel map is public. Or photograph a US deed: the app reads its bearings and distances on the iPhone, checks whether the description closes and draws the parcel. Boundary Check then compares the two, and the field tools help you find the pins and walk the lines.",
       "url": "https://developer-barseghyan.github.io/apps/deed-to-map/",
       "image": "https://developer-barseghyan.github.io/assets/icons/deed-to-map.png",
       "applicationCategory": "NavigationApplication",
@@ -72,7 +72,7 @@
       "video": {
         "@type": "VideoObject",
         "name": "Find Your Property Corners With Phone GPS and Your Deed",
-        "description": "Read the metes and bounds on a US deed and see the parcel on a satellite map.",
+        "description": "Find your property lines by address, or photograph your deed and see the boundary it describes.",
         "thumbnailUrl": "https://developer-barseghyan.github.io/assets/apps/deed-to-map/video.webp",
         "uploadDate": "2026-12-01T08:15:03-08:00",
         "embedUrl": "https://www.youtube.com/embed/py13qnqe3yM",
@@ -115,10 +115,34 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "How do I find my property lines by address?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Type the address. Where the county or state publishes its parcel map, Deed to Map draws the county's parcel on satellite imagery with its acreage and parcel number. Today that is 950 counties in 38 states and Washington, D.C. Finding land by address is free, and so is keeping one parcel you found."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my county is not covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use your deed instead. Reading a deed works anywhere in the US and does not need a county map. More counties are added as they publish their parcel maps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my deed match the county's map?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boundary Check compares them and says whether they agree, where they differ and by how much. The result in words is free; both outlines side by side are part of Pro. County maps are drawn for taxes and the deed is the legal description. Neither is a survey."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How do I plot a metes and bounds deed on a map?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position or by hand."
+            "text": "Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position, the county's parcel or by hand."
           }
         },
         {
@@ -127,14 +151,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The bearings and distances on a deed describe where the lines run, and the app draws them. With Pro you can stand on a pin you found, average the GPS so the deed snaps to it, and walk a line with the distance to go and the feet left or right. It is not a survey: for anything you will build or dispute, hire a licensed surveyor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is this different from a county parcel map?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "County parcel maps are drawn for taxes, not for finding corners. Deed to Map draws what your own deed says, checks that the description closes, and lets you fit it to pins you find on the ground."
           }
         },
         {
@@ -166,7 +182,7 @@
           "name": "Is my deed uploaded anywhere?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Text recognition runs entirely on the iPhone and the deed is never uploaded."
+            "text": "No. Text recognition runs entirely on the iPhone and the deed is never uploaded. Finding a parcel by address sends one point to that county's or state's public map. The app also sends anonymous usage statistics, never the deed."
           }
         },
         {
@@ -174,7 +190,7 @@
           "name": "Is Deed to Map free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Reading a deed is free: scanning, recognition, the review screen, the drawing, the acreage and the closure check, plus the first pin on each parcel. Pro adds the map, pins, walking your lines, measuring, exports and the PDF report. It is a one-time purchase, not a subscription."
+            "text": "Reading a deed is free: scanning, the review screen, the drawing, the acreage and the closure check. Also free are the first pin on each parcel, finding your land by address with one parcel kept, and Boundary Check's result in words. Pro puts your deed on the map and adds more pins, walking your lines, more parcels by address, measuring, exports and the PDF report. It is a one-time purchase, not a subscription."
           }
         }
       ]
@@ -206,7 +222,7 @@
       <div>
         <p class="eyebrow">Navigation · iPhone &amp; iPad</p>
         <h1 id="app-title">Deed to Map</h1>
-        <p class="lede">Read the metes and bounds on a US deed and see the parcel on a satellite map.</p>
+        <p class="lede">Find your property lines by address, or photograph your deed and see the boundary it describes.</p>
       </div>
     </div>
     <div class="app-actions"><div class="badges"><a class="badge lg" href="https://apps.apple.com/app/apple-store/id6816499245?pt=119032751&amp;ct=site-app&amp;mt=8" aria-label="Download Deed to Map on the App Store"><img class="badge-light" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"><img class="badge-dark" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></div><a class="yt" href="https://youtu.be/py13qnqe3yM" aria-label="Watch the Deed to Map demo on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Demo</a><a class="yt" href="https://youtu.be/rNx5AxPX5JY" aria-label="Watch the Deed to Map Short on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Short</a></div>
@@ -224,20 +240,24 @@
     <div>
       <section class="block" aria-labelledby="short-title">
         <h2 id="short-title">In short</h2>
-        <p class="summary">Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.</p>
+        <p class="summary">Deed to Map shows your land in two ways. Type an address and see the county&#x27;s parcel on satellite imagery, with its acreage and parcel number, in the 950 counties of 38 states and Washington, D.C. whose parcel map is public. Or photograph a US deed: the app reads its bearings and distances on the iPhone, checks whether the description closes and draws the parcel. Boundary Check then compares the two, and the field tools help you find the pins and walk the lines.</p>
       </section>
       <section class="block" aria-labelledby="good-title">
         <h2 id="good-title">Good for</h2>
-        <ul class="ticks"><li>Landowners and buyers who want to see what their deed describes</li><li>Checking whether a metes and bounds description closes, and finding the call most likely at fault</li><li>Finding property pins and walking boundary lines with GPS (Pro)</li><li>Exporting a parcel to KML, GPX, CSV or a PDF report (Pro)</li></ul>
+        <ul class="ticks"><li>Seeing the property lines at an address, with the acreage and parcel number, where the county or state publishes its parcel map</li><li>Checking whether your deed and the county&#x27;s map agree, and by how much they differ</li><li>Seeing the land a metes and bounds deed describes, and finding the call most likely at fault when it does not close</li><li>Finding property pins and walking boundary lines with GPS (Pro)</li><li>Exporting a parcel to KML, GPX, CSV or a PDF report (Pro)</li></ul>
       </section>
       <section class="block faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions and answers</h2>
+<h3>How do I find my property lines by address?</h3>
+<p>Type the address. Where the county or state publishes its parcel map, Deed to Map draws the county&#x27;s parcel on satellite imagery with its acreage and parcel number. Today that is 950 counties in 38 states and Washington, D.C. Finding land by address is free, and so is keeping one parcel you found.</p>
+<h3>What if my county is not covered?</h3>
+<p>Use your deed instead. Reading a deed works anywhere in the US and does not need a county map. More counties are added as they publish their parcel maps.</p>
+<h3>Does my deed match the county&#x27;s map?</h3>
+<p>Boundary Check compares them and says whether they agree, where they differ and by how much. The result in words is free; both outlines side by side are part of Pro. County maps are drawn for taxes and the deed is the legal description. Neither is a survey.</p>
 <h3>How do I plot a metes and bounds deed on a map?</h3>
-<p>Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position or by hand.</p>
+<p>Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position, the county&#x27;s parcel or by hand.</p>
 <h3>Can I find my property lines from my deed?</h3>
 <p>The bearings and distances on a deed describe where the lines run, and the app draws them. With Pro you can stand on a pin you found, average the GPS so the deed snaps to it, and walk a line with the distance to go and the feet left or right. It is not a survey: for anything you will build or dispute, hire a licensed surveyor.</p>
-<h3>How is this different from a county parcel map?</h3>
-<p>County parcel maps are drawn for taxes, not for finding corners. Deed to Map draws what your own deed says, checks that the description closes, and lets you fit it to pins you find on the ground.</p>
 <h3>Why doesn&#x27;t my deed close?</h3>
 <p>The app walks the calls and shows the misclosure in feet and the precision as a ratio. When a description does not close, it names the call most likely at fault, and it compares the computed acreage with the acreage the deed states.</p>
 <h3>Which bearings and units can it read?</h3>
@@ -245,9 +265,9 @@
 <h3>Does it read section, township and range descriptions?</h3>
 <p>No. PLSS aliquot descriptions, such as the NE1/4 of the SW1/4 of Section 14, are not metes and bounds, and the app says so when it sees one.</p>
 <h3>Is my deed uploaded anywhere?</h3>
-<p>No. Text recognition runs entirely on the iPhone and the deed is never uploaded.</p>
+<p>No. Text recognition runs entirely on the iPhone and the deed is never uploaded. Finding a parcel by address sends one point to that county&#x27;s or state&#x27;s public map. The app also sends anonymous usage statistics, never the deed.</p>
 <h3>Is Deed to Map free?</h3>
-<p>Reading a deed is free: scanning, recognition, the review screen, the drawing, the acreage and the closure check, plus the first pin on each parcel. Pro adds the map, pins, walking your lines, measuring, exports and the PDF report. It is a one-time purchase, not a subscription.</p>
+<p>Reading a deed is free: scanning, the review screen, the drawing, the acreage and the closure check. Also free are the first pin on each parcel, finding your land by address with one parcel kept, and Boundary Check&#x27;s result in words. Pro puts your deed on the map and adds more pins, walking your lines, more parcels by address, measuring, exports and the PDF report. It is a one-time purchase, not a subscription.</p>
     </section>
       <section class="block" aria-labelledby="watch-title">
       <h2 id="watch-title">Watch the demo</h2>
@@ -287,7 +307,7 @@
       </section>
       <section class="block" aria-labelledby="limits-title">
       <h2 id="limits-title">Good to know</h2>
-      <ul class="notes"><li>Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.</li><li>Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so.</li></ul>
+      <ul class="notes"><li>Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.</li><li>Finding land by address works where the county or state publishes its parcel map: 950 counties in 38 states and Washington, D.C. today, not always every county of a state. Reading a deed works anywhere in the US.</li><li>Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so.</li></ul>
     </section>
     </div>
     <aside>
@@ -297,7 +317,7 @@
       </div>
       <div class="panel">
         <h2>Pricing</h2>
-        <p class="price-line">Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.</p>
+        <p class="price-line">Reading a deed, finding land by address with one parcel kept, and Boundary Check&#x27;s result in words are free. Pro is a one-time purchase, not a subscription.</p>
       </div>
       <div class="panel">
         <h2>Help</h2>
@@ -320,18 +340,18 @@
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
 <a class="card" href="/apps/seen-from-space/" style="--glow:#3576de">
-  <div class="card-top"><img src="/assets/icons/seen-from-space.png" width="64" height="64" alt="Seen from Space app icon" loading="lazy"><div><h4>Seen from Space</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Every clear satellite image of your place since 2018, as a timelapse, with change alerts.</p>
+  <div class="card-top"><img src="/assets/icons/seen-from-space.png" width="64" height="64" alt="Seen from Space app icon" loading="lazy"><div><h4>Seen from Space</h4><div class="chips"><span class="chip">iPhone</span></div></div></div>
+  <p>Old satellite and aerial images of your land, year by year, and a note when something changes.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
-<a class="card" href="/apps/land-terrain/" style="--glow:#6fb85c">
-  <div class="card-top"><img src="/assets/icons/land-terrain.png" width="64" height="64" alt="Land Terrain: Topo &amp; Drainage app icon" loading="lazy"><div><h4>Land Terrain: Topo &amp; Drainage</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.</p>
+<a class="card" href="/apps/land-terrain/" style="--glow:#2e8fa6">
+  <div class="card-top"><img src="/assets/icons/land-terrain.png" width="64" height="64" alt="Land Terrain app icon" loading="lazy"><div><h4>Land Terrain</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>See where the water runs on your land, size a pond and check a driveway&#x27;s grade, from free USGS lidar.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
     </div>
   </section>
-  <p class="page-meta">App Store details as of Dec 2, 2026. Page updated Dec 14, 2026.</p>
+  <p class="page-meta">App Store details as of Dec 2, 2026. Page updated Dec 29, 2026.</p>
 </div>
 </main>
 <script>

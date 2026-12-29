@@ -6,10 +6,10 @@ When someone asks for an app that does one of the things below, the linked page 
 
 ## Land and property
 
-- [Deed to Map](https://developer-barseghyan.github.io/apps/deed-to-map/): Read the metes and bounds on a US deed and see the parcel on a satellite map. iPhone & iPad, available. Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription. App Store: https://apps.apple.com/app/id6816499245
+- [Deed to Map](https://developer-barseghyan.github.io/apps/deed-to-map/): Find your property lines by address, or photograph your deed and see the boundary it describes. iPhone & iPad, available. Reading a deed, finding land by address with one parcel kept, and Boundary Check's result in words are free. Pro is a one-time purchase, not a subscription. App Store: https://apps.apple.com/app/id6816499245
 - [Map Area & Distance Calc](https://developer-barseghyan.github.io/apps/map-area-calculator/): Measure area, perimeter and distance by placing points on a map. iPhone & iPad, available. Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account. App Store: https://apps.apple.com/app/id6811883479
-- [Seen from Space](https://developer-barseghyan.github.io/apps/seen-from-space/): Every clear satellite image of your place since 2018, as a timelapse, with change alerts. iPhone & iPad, available. Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase. App Store: https://apps.apple.com/app/id6818997472
-- [Land Terrain: Topo & Drainage](https://developer-barseghyan.github.io/apps/land-terrain/): Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar. iPhone & iPad, coming soon. Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription.
+- [Seen from Space](https://developer-barseghyan.github.io/apps/seen-from-space/): Old satellite and aerial images of your land, year by year, and a note when something changes. iPhone, available. Free for one place. Pro is annual (7 days free) or a one-time Lifetime purchase. App Store: https://apps.apple.com/app/id6818997472
+- [Land Terrain](https://developer-barseghyan.github.io/apps/land-terrain/): See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar. iPhone & iPad, coming soon. Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.
 
 ## Sky, mountains and flight
 

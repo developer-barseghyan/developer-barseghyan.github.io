@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Land Terrain: Topo &amp; Drainage for iPhone and iPad · Tigran Barseghyan</title>
-<meta name="description" content="Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.">
+<title>Land Terrain: topo contours, drainage and ponds from lidar</title>
+<meta name="description" content="See where the water runs on your land, size a pond and check a driveway&#x27;s grade, from free USGS lidar.">
 <link rel="canonical" href="https://developer-barseghyan.github.io/apps/land-terrain/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
@@ -14,11 +14,11 @@
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/markdown" title="Apps by Tigran Barseghyan, for language models" href="/llms.txt">
-<link rel="stylesheet" href="/assets/site.css?v=20261214">
+<link rel="stylesheet" href="/assets/site.css?v=20261229">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tigran Barseghyan">
-<meta property="og:title" content="Land Terrain: Topo &amp; Drainage for iPhone and iPad · Tigran Barseghyan">
-<meta property="og:description" content="Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.">
+<meta property="og:title" content="Land Terrain: topo contours, drainage and ponds from lidar">
+<meta property="og:description" content="See where the water runs on your land, size a pond and check a driveway&#x27;s grade, from free USGS lidar.">
 <meta property="og:url" content="https://developer-barseghyan.github.io/apps/land-terrain/">
 <meta property="og:image" content="https://developer-barseghyan.github.io/assets/apps/land-terrain/shot-01.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,8 +29,8 @@
     {
       "@type": "MobileApplication",
       "@id": "https://developer-barseghyan.github.io/apps/land-terrain/#app",
-      "name": "Land Terrain: Topo & Drainage",
-      "description": "Land Terrain shows where water flows on a parcel, where a pond could sit and how much it would hold, how steep a driveway is and how much water drains through a creek crossing. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and works offline once a parcel is downloaded.",
+      "name": "Land Terrain",
+      "description": "Land Terrain: Topo & Drainage shows every contour line and flow path on a parcel, and the whole area that drains to any point you pick on a flow path. It sizes a pond before you dig, finds the steepest stretch of a driveway, estimates the peak flow at a creek crossing and puts it all in one PDF report. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and the tools work offline once a parcel is downloaded.",
       "url": "https://developer-barseghyan.github.io/apps/land-terrain/",
       "image": "https://developer-barseghyan.github.io/assets/icons/land-terrain.png",
       "applicationCategory": "NavigationApplication",
@@ -75,8 +75,78 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Land Terrain: Topo & Drainage",
+          "name": "Land Terrain",
           "item": "https://developer-barseghyan.github.io/apps/land-terrain/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://developer-barseghyan.github.io/apps/land-terrain/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I see where water flows on my land?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Draw or import your boundary and the app downloads its USGS lidar elevation. The Water layer then shows the paths that drain half an acre, five acres and fifty acres, and the wet spots where water stands after rain. Tap a flow path to see the whole watershed above that point, with its area and average slope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much water would a pond on my land hold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Pro you pick a dam site and slide the height. The app draws the water surface and shows the volume in acre-feet and gallons, the deepest water and the length of the dam. It is a planning estimate, not a dam design."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my driveway too steep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Pro you draw the driveway, road or trail on the map. The app shows its profile, its steepest 33 ft stretch and every stretch steeper than the limit you set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size culvert does a creek crossing need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Pro the app estimates the peak flow at the crossing from NOAA Atlas 14 rainfall and shows a table of pipe sizes. Use it for planning, and have an engineer confirm the size before you build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate are the watersheds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every watershed carries a confidence grade. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, culverts and tile drains hide from the elevation data, and the app says so."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, after the first download. The app keeps a parcel's elevation on your device, and every tool then works without a signal, out on the land."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work outside the United States?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can use the app from any country, but the land has to be in the US. The elevation comes from the U.S. Geological Survey, which covers the United States only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Land Terrain free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One saved parcel is free with the Terrain, Water and Slope layers, watersheds included, and so is exploring any spot without saving it. Pro adds unlimited parcels, watersheds anywhere in Explore, and the pond, grade, creek crossing, culvert, report and export tools. It is a one-time purchase, not a subscription."
+          }
         }
       ]
     }
@@ -100,38 +170,56 @@
 
 <main id="main">
 <div class="wrap">
-  <section class="app-hero" style="--glow:#6fb85c" aria-labelledby="app-title">
-    <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/#land">Land and property</a></li><li aria-current="page">Land Terrain: Topo &amp; Drainage</li></ol>
+  <section class="app-hero" style="--glow:#2e8fa6" aria-labelledby="app-title">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/#land">Land and property</a></li><li aria-current="page">Land Terrain</li></ol>
     <div class="app-head">
-      <img class="icon" src="/assets/icons/land-terrain.png" width="128" height="128" alt="Land Terrain: Topo &amp; Drainage app icon">
+      <img class="icon" src="/assets/icons/land-terrain.png" width="128" height="128" alt="Land Terrain app icon">
       <div>
         <p class="eyebrow">Navigation · iPhone &amp; iPad</p>
-        <h1 id="app-title">Land Terrain: Topo &amp; Drainage</h1>
-        <p class="lede">Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.</p>
+        <h1 id="app-title">Land Terrain</h1>
+        <p class="lede">See where the water runs on your land, size a pond and check a driveway&#x27;s grade, from free USGS lidar.</p>
       </div>
     </div>
     <div class="app-actions"><span class="soon-note">Coming soon to the App Store</span></div>
   </section>
 
-  <section class="shots-wrap" aria-label="Screenshots"><div class="shots-nav" aria-hidden="true"><button type="button" data-dir="-1">‹</button><button type="button" data-dir="1">›</button></div><div class="shots" tabindex="0"><img src="/assets/apps/land-terrain/shot-01.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 1">
-<img src="/assets/apps/land-terrain/shot-02.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 2">
-<img src="/assets/apps/land-terrain/shot-03.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 3" loading="lazy" decoding="async">
-<img src="/assets/apps/land-terrain/shot-04.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 4" loading="lazy" decoding="async">
-<img src="/assets/apps/land-terrain/shot-05.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 5" loading="lazy" decoding="async">
-<img src="/assets/apps/land-terrain/shot-06.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 6" loading="lazy" decoding="async">
-<img src="/assets/apps/land-terrain/shot-07.webp" width="600" height="1304" alt="Land Terrain: Topo &amp; Drainage screenshot 7" loading="lazy" decoding="async"></div></section>
+  <section class="shots-wrap" aria-label="Screenshots"><div class="shots-nav" aria-hidden="true"><button type="button" data-dir="-1">‹</button><button type="button" data-dir="1">›</button></div><div class="shots" tabindex="0"><img src="/assets/apps/land-terrain/shot-01.webp" width="600" height="1304" alt="Land Terrain screenshot 1">
+<img src="/assets/apps/land-terrain/shot-02.webp" width="600" height="1304" alt="Land Terrain screenshot 2">
+<img src="/assets/apps/land-terrain/shot-03.webp" width="600" height="1304" alt="Land Terrain screenshot 3" loading="lazy" decoding="async">
+<img src="/assets/apps/land-terrain/shot-04.webp" width="600" height="1304" alt="Land Terrain screenshot 4" loading="lazy" decoding="async">
+<img src="/assets/apps/land-terrain/shot-05.webp" width="600" height="1304" alt="Land Terrain screenshot 5" loading="lazy" decoding="async">
+<img src="/assets/apps/land-terrain/shot-06.webp" width="600" height="1304" alt="Land Terrain screenshot 6" loading="lazy" decoding="async">
+<img src="/assets/apps/land-terrain/shot-07.webp" width="600" height="1304" alt="Land Terrain screenshot 7" loading="lazy" decoding="async"></div></section>
 
   <div class="app-body">
     <div>
       <section class="block" aria-labelledby="short-title">
         <h2 id="short-title">In short</h2>
-        <p class="summary">Land Terrain shows where water flows on a parcel, where a pond could sit and how much it would hold, how steep a driveway is and how much water drains through a creek crossing. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and works offline once a parcel is downloaded.</p>
+        <p class="summary">Land Terrain: Topo &amp; Drainage shows every contour line and flow path on a parcel, and the whole area that drains to any point you pick on a flow path. It sizes a pond before you dig, finds the steepest stretch of a driveway, estimates the peak flow at a creek crossing and puts it all in one PDF report. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and the tools work offline once a parcel is downloaded.</p>
       </section>
       <section class="block" aria-labelledby="good-title">
         <h2 id="good-title">Good for</h2>
-        <ul class="ticks"><li>Owners and buyers of rural land in the United States</li><li>Planning a pond or a driveway before hiring help</li><li>Finding the flat, buildable ground on a parcel</li><li>Bringing a boundary from Deed to Map, KML, KMZ, GPX or GeoJSON</li></ul>
+        <ul class="ticks"><li>Owners and buyers of rural land in the United States</li><li>Seeing where water runs and stands, and how many acres drain to a spot</li><li>Sizing a pond, a driveway or a creek crossing before hiring help (Pro)</li><li>Finding the gentle, buildable ground on a parcel</li><li>Taking a boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map</li></ul>
       </section>
-      
+      <section class="block faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions and answers</h2>
+<h3>How can I see where water flows on my land?</h3>
+<p>Draw or import your boundary and the app downloads its USGS lidar elevation. The Water layer then shows the paths that drain half an acre, five acres and fifty acres, and the wet spots where water stands after rain. Tap a flow path to see the whole watershed above that point, with its area and average slope.</p>
+<h3>How much water would a pond on my land hold?</h3>
+<p>With Pro you pick a dam site and slide the height. The app draws the water surface and shows the volume in acre-feet and gallons, the deepest water and the length of the dam. It is a planning estimate, not a dam design.</p>
+<h3>Is my driveway too steep?</h3>
+<p>With Pro you draw the driveway, road or trail on the map. The app shows its profile, its steepest 33 ft stretch and every stretch steeper than the limit you set.</p>
+<h3>What size culvert does a creek crossing need?</h3>
+<p>With Pro the app estimates the peak flow at the crossing from NOAA Atlas 14 rainfall and shows a table of pipe sizes. Use it for planning, and have an engineer confirm the size before you build.</p>
+<h3>How accurate are the watersheds?</h3>
+<p>Every watershed carries a confidence grade. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, culverts and tile drains hide from the elevation data, and the app says so.</p>
+<h3>Does it work offline?</h3>
+<p>Yes, after the first download. The app keeps a parcel&#x27;s elevation on your device, and every tool then works without a signal, out on the land.</p>
+<h3>Does it work outside the United States?</h3>
+<p>You can use the app from any country, but the land has to be in the US. The elevation comes from the U.S. Geological Survey, which covers the United States only.</p>
+<h3>Is Land Terrain free?</h3>
+<p>One saved parcel is free with the Terrain, Water and Slope layers, watersheds included, and so is exploring any spot without saving it. Pro adds unlimited parcels, watersheds anywhere in Explore, and the pond, grade, creek crossing, culvert, report and export tools. It is a one-time purchase, not a subscription.</p>
+    </section>
       
       <section class="block desc" aria-labelledby="desc-title">
         <h2 id="desc-title">About the app</h2>
@@ -139,23 +227,23 @@
 <p>The app works anywhere in the world; the land has to be in the US.</p>
 <p>Where does the water go on my land? Where could a pond go, and how much would it hold? Is this driveway too steep? Land Terrain answers all three from USGS 1-meter lidar, the free bare-earth elevation the U.S. Geological Survey publishes for most of the country. Draw your parcel, and the app downloads its elevation once and keeps it on your phone. Every tool then works offline, out on the land.</p>
 <h3>WHERE THE WATER GOES</h3>
-<ul><li>Flow paths draining half an acre, five acres and fifty acres</li><li>Wet spots where water stands after rain</li><li>Tap anywhere to see the whole watershed above that point: its area, its main flow path and its average slope</li><li>An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.</li></ul>
+<ul><li>Flow paths draining half an acre, five acres and fifty acres</li><li>Wet spots where water stands after rain</li><li>Tap a flow path to see the whole watershed above that point: its area, its main flow path and its average slope</li><li>An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.</li></ul>
 <h3>PLAN A POND (Pro)</h3>
 <ul><li>Pick a dam site and slide the height</li><li>See the water surface, the volume in acre-feet and gallons, the deepest water and the dam length</li><li>The height–volume curve shows where it would spill over a ridge</li></ul>
 <h3>CHECK A GRADE (Pro)</h3>
 <ul><li>Draw a driveway, road or trail</li><li>See its profile, its steepest 33 ft stretch and every stretch steeper than your limit</li></ul>
 <h3>AND MORE</h3>
-<ul><li>Slope map with buildable acres inside your boundary</li><li>Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief</li><li>Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate</li><li>Place a culvert (Pro): route water through a road fill the elevation data cannot see</li><li>PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV</li><li>Import your boundary from KML, KMZ, GPX or GeoJSON, or from Deed to Map</li><li>Explore any spot without saving it</li></ul>
+<ul><li>Slope map with buildable acres inside your boundary</li><li>Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief</li><li>Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate</li><li>Place a culvert (Pro): route water through a road fill the elevation data cannot see</li><li>PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV</li><li>Import your boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map</li><li>Explore any spot without saving it</li></ul>
 <h3>HONEST BY DESIGN</h3>
 <p>Every result shows the data it came from: the lidar resolution, the survey year and the date you downloaded it. Land Terrain is a planning tool, not a survey or an engineering design. Verify on site and with a professional before you build.</p>
 <h3>PRIVATE</h3>
-<p>No account, no analytics, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between.</p>
-<p>Free: one parcel with the Terrain, Water and Slope layers, plus Explore. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels and every tool.</p>
+<p>No account, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between. Usage statistics, not linked to you and never with the location of your land, help us improve the app.</p>
+<p>Free: one saved parcel with the Terrain, Water and Slope layers, watersheds included, plus Explore to see flow paths, wet spots, slope and terrain anywhere without saving. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels, watersheds anywhere in Explore and every planning tool.</p>
 <p>Coverage: land in the United States only. Most of the lower 48 states and Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar today. Elsewhere in the US, including Alaska, Guam, the Northern Mariana Islands and American Samoa, the app offers 10 m elevation for slope and rough flow paths and tells you which tools need lidar.</p>
       </section>
       <section class="block" aria-labelledby="limits-title">
       <h2 id="limits-title">Good to know</h2>
-      <ul class="notes"><li>A planning tool, not a survey and not an engineering design.</li><li>The land has to be in the United States, because the elevation data comes from the USGS.</li></ul>
+      <ul class="notes"><li>A planning tool, not a survey and not an engineering design. Verify on site and with a professional before you build.</li><li>The app works anywhere, but the land has to be in the United States, because the elevation data comes from the USGS.</li><li>Most of the lower 48 states, Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar. Elsewhere in the US, including Alaska, the app offers 10 m elevation for slope and rough flow paths.</li></ul>
     </section>
     </div>
     <aside>
@@ -165,7 +253,7 @@
       </div>
       <div class="panel">
         <h2>Pricing</h2>
-        <p class="price-line">Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription.</p>
+        <p class="price-line">Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.</p>
       </div>
       <div class="panel">
         <h2>Help</h2>
@@ -173,7 +261,7 @@
           <li><a href="/land-terrain-support/">Support and FAQ</a></li>
           <li><a href="/land-terrain-support/privacy">Privacy policy</a></li>
           <li><a href="/land-terrain-support/terms">Terms of use</a></li>
-          <li><a href="mailto:developer.barseghyan@gmail.com?subject=Land%20Terrain%3A%20Topo%20%26%20Drainage">Email the developer</a></li>
+          <li><a href="mailto:developer.barseghyan@gmail.com?subject=Land%20Terrain">Email the developer</a></li>
         </ul>
       </div>
     </aside>
@@ -184,7 +272,7 @@
     <div class="grid">
 <a class="card" href="/apps/deed-to-map/" style="--glow:#4f9ad0">
   <div class="card-top"><img src="/assets/icons/deed-to-map.png" width="64" height="64" alt="Deed to Map app icon" loading="lazy"><div><h4>Deed to Map</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Read the metes and bounds on a US deed and see the parcel on a satellite map.</p>
+  <p>Find your property lines by address, or photograph your deed and see the boundary it describes.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
 <a class="card" href="/apps/map-area-calculator/" style="--glow:#7fcf95">
@@ -193,13 +281,13 @@
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
 <a class="card" href="/apps/seen-from-space/" style="--glow:#3576de">
-  <div class="card-top"><img src="/assets/icons/seen-from-space.png" width="64" height="64" alt="Seen from Space app icon" loading="lazy"><div><h4>Seen from Space</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Every clear satellite image of your place since 2018, as a timelapse, with change alerts.</p>
+  <div class="card-top"><img src="/assets/icons/seen-from-space.png" width="64" height="64" alt="Seen from Space app icon" loading="lazy"><div><h4>Seen from Space</h4><div class="chips"><span class="chip">iPhone</span></div></div></div>
+  <p>Old satellite and aerial images of your land, year by year, and a note when something changes.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
     </div>
   </section>
-  <p class="page-meta">Page updated Dec 14, 2026.</p>
+  <p class="page-meta">Page updated Dec 29, 2026.</p>
 </div>
 </main>
 <script>

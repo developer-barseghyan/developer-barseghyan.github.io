@@ -15,7 +15,7 @@
     {
       "id": "land",
       "title": "Land and property",
-      "blurb": "Read a deed, measure a field, watch a place from space and see where the water runs. The four apps share parcels with each other."
+      "blurb": "Find your property lines, measure a field, look back at a place from space and see where the water runs. A boundary saved as KML or GPX in one app opens in the others."
     },
     {
       "id": "outdoors",
@@ -89,32 +89,42 @@
         "demo": "py13qnqe3yM",
         "short": "rNx5AxPX5JY"
       },
-      "tagline": "Read the metes and bounds on a US deed and see the parcel on a satellite map.",
-      "summary": "Deed to Map reads the bearings and distances written on US deeds, surveys, plats and annexation ordinances, checks whether the description closes and draws the parcel over satellite imagery. Text recognition runs on the iPhone and the deed is never uploaded. Version 2 adds field tools: average the GPS on a pin you found, fit the deed to it and walk the line to the next corner.",
+      "tagline": "Find your property lines by address, or photograph your deed and see the boundary it describes.",
+      "summary": "Deed to Map shows your land in two ways. Type an address and see the county's parcel on satellite imagery, with its acreage and parcel number, in the 950 counties of 38 states and Washington, D.C. whose parcel map is public. Or photograph a US deed: the app reads its bearings and distances on the iPhone, checks whether the description closes and draws the parcel. Boundary Check then compares the two, and the field tools help you find the pins and walk the lines.",
       "goodFor": [
-        "Landowners and buyers who want to see what their deed describes",
-        "Checking whether a metes and bounds description closes, and finding the call most likely at fault",
+        "Seeing the property lines at an address, with the acreage and parcel number, where the county or state publishes its parcel map",
+        "Checking whether your deed and the county's map agree, and by how much they differ",
+        "Seeing the land a metes and bounds deed describes, and finding the call most likely at fault when it does not close",
         "Finding property pins and walking boundary lines with GPS (Pro)",
         "Exporting a parcel to KML, GPX, CSV or a PDF report (Pro)"
       ],
       "limits": [
         "Not a land survey and has no legal standing. Boundary disputes, construction and property transactions need a licensed surveyor.",
+        "Finding land by address works where the county or state publishes its parcel map: 950 counties in 38 states and Washington, D.C. today, not always every county of a state. Reading a deed works anywhere in the US.",
         "Reads US-style metes and bounds. PLSS aliquot descriptions (such as the NE1/4 of the SW1/4 of Section 14) are not metes and bounds, and the app says so."
       ],
-      "pricing": "Reading and drawing a deed is free. Pro is a one-time purchase, not a subscription.",
-      "titlePhrase": "plot a metes and bounds deed on a satellite map",
+      "pricing": "Reading a deed, finding land by address with one parcel kept, and Boundary Check's result in words are free. Pro is a one-time purchase, not a subscription.",
+      "titlePhrase": "property lines by address or from your deed",
       "faq": [
         {
+          "q": "How do I find my property lines by address?",
+          "a": "Type the address. Where the county or state publishes its parcel map, Deed to Map draws the county's parcel on satellite imagery with its acreage and parcel number. Today that is 950 counties in 38 states and Washington, D.C. Finding land by address is free, and so is keeping one parcel you found."
+        },
+        {
+          "q": "What if my county is not covered?",
+          "a": "Use your deed instead. Reading a deed works anywhere in the US and does not need a county map. More counties are added as they publish their parcel maps."
+        },
+        {
+          "q": "Does my deed match the county's map?",
+          "a": "Boundary Check compares them and says whether they agree, where they differ and by how much. The result in words is free; both outlines side by side are part of Pro. County maps are drawn for taxes and the deed is the legal description. Neither is a survey."
+        },
+        {
           "q": "How do I plot a metes and bounds deed on a map?",
-          "a": "Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position or by hand."
+          "a": "Photograph the page with the boundary description, or import a photo or PDF. Deed to Map reads the bearings and distances on the iPhone, lets you review and correct every call, and draws the parcel they describe. With Pro you place it on satellite imagery from printed coordinates, an address you type, your GPS position, the county's parcel or by hand."
         },
         {
           "q": "Can I find my property lines from my deed?",
           "a": "The bearings and distances on a deed describe where the lines run, and the app draws them. With Pro you can stand on a pin you found, average the GPS so the deed snaps to it, and walk a line with the distance to go and the feet left or right. It is not a survey: for anything you will build or dispute, hire a licensed surveyor."
-        },
-        {
-          "q": "How is this different from a county parcel map?",
-          "a": "County parcel maps are drawn for taxes, not for finding corners. Deed to Map draws what your own deed says, checks that the description closes, and lets you fit it to pins you find on the ground."
         },
         {
           "q": "Why doesn't my deed close?",
@@ -130,11 +140,11 @@
         },
         {
           "q": "Is my deed uploaded anywhere?",
-          "a": "No. Text recognition runs entirely on the iPhone and the deed is never uploaded."
+          "a": "No. Text recognition runs entirely on the iPhone and the deed is never uploaded. Finding a parcel by address sends one point to that county's or state's public map. The app also sends anonymous usage statistics, never the deed."
         },
         {
           "q": "Is Deed to Map free?",
-          "a": "Reading a deed is free: scanning, recognition, the review screen, the drawing, the acreage and the closure check, plus the first pin on each parcel. Pro adds the map, pins, walking your lines, measuring, exports and the PDF report. It is a one-time purchase, not a subscription."
+          "a": "Reading a deed is free: scanning, the review screen, the drawing, the acreage and the closure check. Also free are the first pin on each parcel, finding your land by address with one parcel kept, and Boundary Check's result in words. Pro puts your deed on the map and adds more pins, walking your lines, more parcels by address, measuring, exports and the PDF report. It is a one-time purchase, not a subscription."
         }
       ]
     },
@@ -175,8 +185,7 @@
       "appStoreId": "6818997472",
       "category": "Utilities",
       "platforms": [
-        "iPhone",
-        "iPad"
+        "iPhone"
       ],
       "glow": "#3576de",
       "icon": "seen-from-space.png",
@@ -185,35 +194,41 @@
         "demo": "Zd0VVpKv0WQ",
         "short": "BQRuf09wpCw"
       },
-      "tagline": "Every clear satellite image of your place since 2018, as a timelapse, with change alerts.",
-      "summary": "Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.",
+      "tagline": "Old satellite and aerial images of your land, year by year, and a note when something changes.",
+      "summary": "Seen from Space shows how a place looked before. It plays every clear Sentinel-2 satellite image since 2018 as a film of 2.5 km around your pin, and for US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. It lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and sends a note when a new image arrives. Changes are computed on the phone, with no AI model and no server. On the App Store it is called Satellite View & Earth Map.",
       "goodFor": [
-        "Owners watching rural land or a property from far away",
-        "Seeing when a road, building or clearing appeared near a place",
-        "Comparing US aerial photos year by year",
-        "Knowing in advance when the next satellite passes over"
+        "Seeing old satellite and US aerial images of a property, and comparing two years side by side",
+        "Owners and heirs keeping an eye on land they can't visit often",
+        "Finding out when a road, building or clearing appeared near a place",
+        "Buyers checking the history of a lot before they travel",
+        "Watching a whole parcel, drawn, imported or brought from Deed to Map"
       ],
       "limits": [
-        "Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not."
+        "Sentinel-2 images are 10 m per pixel: fields, clearings, roads, buildings and ponds show; fences, cars and people do not.",
+        "It shows what the images can show. It is not a survey or a legal record."
       ],
-      "pricing": "Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.",
-      "titlePhrase": "satellite images of your property over time",
+      "pricing": "Free for one place. Pro is annual (7 days free) or a one-time Lifetime purchase.",
+      "titlePhrase": "old satellite and aerial images of your land",
       "faq": [
         {
-          "q": "How can I see satellite images of my property over time?",
-          "a": "Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a timelapse you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free."
-        },
-        {
-          "q": "How do I find out what changed on my land, and when?",
-          "a": "The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news."
+          "q": "How can I see old satellite images of my property?",
+          "a": "Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a film you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free."
         },
         {
           "q": "Can I see old aerial photos of a US address?",
           "a": "Yes. For places in the United States the app adds USDA NAIP aerial photos year by year since 2010, at 1 m in the oldest flights and 0.6 m or 0.3 m in newer ones. You can play the years on the same timeline or compare two years side by side. The sharper aerial years are part of Pro."
         },
         {
+          "q": "How do I find out what changed on my land, and when?",
+          "a": "The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news."
+        },
+        {
           "q": "Can it tell me when there is a new satellite image of my place?",
           "a": "Yes. When a new image arrives the app sends an alert that says whether something changed, and it shows in advance when the next satellite passes over."
+        },
+        {
+          "q": "Can I keep an eye on land I can't visit?",
+          "a": "Yes, that is what the app is for: a vacant lot, a farm, inherited land or a house in another country. New images may arrive every few days, and one note says whether anything changed, or what changed and where. It helps when you worry about building or clearing on your land, within what 10 m images can show."
         },
         {
           "q": "Can I watch a whole parcel instead of a single point?",
@@ -224,8 +239,16 @@
           "a": "No. Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show, cars and people do not. The US aerial photos are sharper, down to 0.3 m, but they are taken only every few years."
         },
         {
+          "q": "Can I see my place on a globe or at street level?",
+          "a": "Yes, both are free. Spin a 3D globe with your places on it and fly down to one, or open Apple Look Around on a place's page where Apple has imagery. The page also shows how far the place is from you and in which direction."
+        },
+        {
           "q": "Does it work outside the United States?",
           "a": "The satellite timelapse, the list of changes and the alerts use Sentinel-2, which images land worldwide. The historical aerial photos are for the United States only."
+        },
+        {
+          "q": "Why is it called Satellite View & Earth Map on the App Store?",
+          "a": "It is the same app. Satellite View & Earth Map is its App Store name, and Seen from Space is its own name."
         },
         {
           "q": "Is Seen from Space free?",
@@ -378,7 +401,7 @@
     },
     {
       "slug": "land-terrain",
-      "name": "Land Terrain: Topo & Drainage",
+      "name": "Land Terrain",
       "family": "land",
       "status": "soon",
       "category": "Navigation",
@@ -386,22 +409,59 @@
         "iPhone",
         "iPad"
       ],
-      "glow": "#6fb85c",
+      "glow": "#2e8fa6",
       "icon": "land-terrain.png",
       "support": "land-terrain-support",
-      "tagline": "Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.",
-      "summary": "Land Terrain shows where water flows on a parcel, where a pond could sit and how much it would hold, how steep a driveway is and how much water drains through a creek crossing. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and works offline once a parcel is downloaded.",
+      "tagline": "See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar.",
+      "summary": "Land Terrain: Topo & Drainage shows every contour line and flow path on a parcel, and the whole area that drains to any point you pick on a flow path. It sizes a pond before you dig, finds the steepest stretch of a driveway, estimates the peak flow at a creek crossing and puts it all in one PDF report. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and the tools work offline once a parcel is downloaded.",
       "goodFor": [
         "Owners and buyers of rural land in the United States",
-        "Planning a pond or a driveway before hiring help",
-        "Finding the flat, buildable ground on a parcel",
-        "Bringing a boundary from Deed to Map, KML, KMZ, GPX or GeoJSON"
+        "Seeing where water runs and stands, and how many acres drain to a spot",
+        "Sizing a pond, a driveway or a creek crossing before hiring help (Pro)",
+        "Finding the gentle, buildable ground on a parcel",
+        "Taking a boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map"
       ],
       "limits": [
-        "A planning tool, not a survey and not an engineering design.",
-        "The land has to be in the United States, because the elevation data comes from the USGS."
+        "A planning tool, not a survey and not an engineering design. Verify on site and with a professional before you build.",
+        "The app works anywhere, but the land has to be in the United States, because the elevation data comes from the USGS.",
+        "Most of the lower 48 states, Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar. Elsewhere in the US, including Alaska, the app offers 10 m elevation for slope and rough flow paths."
       ],
-      "pricing": "Free for one parcel. Land Terrain Pro is a one-time purchase. No subscription."
+      "pricing": "Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.",
+      "titlePhrase": "topo contours, drainage and ponds from lidar",
+      "faq": [
+        {
+          "q": "How can I see where water flows on my land?",
+          "a": "Draw or import your boundary and the app downloads its USGS lidar elevation. The Water layer then shows the paths that drain half an acre, five acres and fifty acres, and the wet spots where water stands after rain. Tap a flow path to see the whole watershed above that point, with its area and average slope."
+        },
+        {
+          "q": "How much water would a pond on my land hold?",
+          "a": "With Pro you pick a dam site and slide the height. The app draws the water surface and shows the volume in acre-feet and gallons, the deepest water and the length of the dam. It is a planning estimate, not a dam design."
+        },
+        {
+          "q": "Is my driveway too steep?",
+          "a": "With Pro you draw the driveway, road or trail on the map. The app shows its profile, its steepest 33 ft stretch and every stretch steeper than the limit you set."
+        },
+        {
+          "q": "What size culvert does a creek crossing need?",
+          "a": "With Pro the app estimates the peak flow at the crossing from NOAA Atlas 14 rainfall and shows a table of pipe sizes. Use it for planning, and have an engineer confirm the size before you build."
+        },
+        {
+          "q": "How accurate are the watersheds?",
+          "a": "Every watershed carries a confidence grade. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, culverts and tile drains hide from the elevation data, and the app says so."
+        },
+        {
+          "q": "Does it work offline?",
+          "a": "Yes, after the first download. The app keeps a parcel's elevation on your device, and every tool then works without a signal, out on the land."
+        },
+        {
+          "q": "Does it work outside the United States?",
+          "a": "You can use the app from any country, but the land has to be in the US. The elevation comes from the U.S. Geological Survey, which covers the United States only."
+        },
+        {
+          "q": "Is Land Terrain free?",
+          "a": "One saved parcel is free with the Terrain, Water and Slope layers, watersheds included, and so is exploring any spot without saving it. Pro adds unlimited parcels, watersheds anywhere in Explore, and the pond, grade, creek crossing, culvert, report and export tools. It is a one-time purchase, not a subscription."
+        }
+      ]
     },
     {
       "slug": "window-tint-meter",

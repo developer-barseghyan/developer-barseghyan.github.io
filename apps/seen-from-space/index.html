@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seen from Space: satellite images of your property over time</title>
-<meta name="description" content="Every clear satellite image of your place since 2018, as a timelapse, with change alerts.">
+<title>Seen from Space: old satellite and aerial images of your land</title>
+<meta name="description" content="Old satellite and aerial images of your land, year by year, and a note when something changes.">
 <link rel="canonical" href="https://developer-barseghyan.github.io/apps/seen-from-space/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
@@ -14,11 +14,11 @@
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/markdown" title="Apps by Tigran Barseghyan, for language models" href="/llms.txt">
-<link rel="stylesheet" href="/assets/site.css?v=20261214">
+<link rel="stylesheet" href="/assets/site.css?v=20261229">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tigran Barseghyan">
-<meta property="og:title" content="Seen from Space: satellite images of your property over time">
-<meta property="og:description" content="Every clear satellite image of your place since 2018, as a timelapse, with change alerts.">
+<meta property="og:title" content="Seen from Space: old satellite and aerial images of your land">
+<meta property="og:description" content="Old satellite and aerial images of your land, year by year, and a note when something changes.">
 <meta property="og:url" content="https://developer-barseghyan.github.io/apps/seen-from-space/">
 <meta property="og:image" content="https://developer-barseghyan.github.io/assets/apps/seen-from-space/shot-01.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
       "@type": "MobileApplication",
       "@id": "https://developer-barseghyan.github.io/apps/seen-from-space/#app",
       "name": "Seen from Space: Satellite Map",
-      "description": "Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.",
+      "description": "Seen from Space shows how a place looked before. It plays every clear Sentinel-2 satellite image since 2018 as a film of 2.5 km around your pin, and for US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. It lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and sends a note when a new image arrives. Changes are computed on the phone, with no AI model and no server. On the App Store it is called Satellite View & Earth Map.",
       "url": "https://developer-barseghyan.github.io/apps/seen-from-space/",
       "image": "https://developer-barseghyan.github.io/assets/icons/seen-from-space.png",
       "applicationCategory": "UtilitiesApplication",
@@ -74,7 +74,7 @@
       "video": {
         "@type": "VideoObject",
         "name": "Satellite Timelapse of My Land Since 2018: See What Changed",
-        "description": "Every clear satellite image of your place since 2018, as a timelapse, with change alerts.",
+        "description": "Old satellite and aerial images of your land, year by year, and a note when something changes.",
         "thumbnailUrl": "https://developer-barseghyan.github.io/assets/apps/seen-from-space/video.webp",
         "uploadDate": "2026-12-13T06:58:53-08:00",
         "embedUrl": "https://www.youtube.com/embed/Zd0VVpKv0WQ",
@@ -117,18 +117,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How can I see satellite images of my property over time?",
+          "name": "How can I see old satellite images of my property?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a timelapse you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I find out what changed on my land, and when?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news."
+            "text": "Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a film you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free."
           }
         },
         {
@@ -141,10 +133,26 @@
         },
         {
           "@type": "Question",
+          "name": "How do I find out what changed on my land, and when?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can it tell me when there is a new satellite image of my place?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. When a new image arrives the app sends an alert that says whether something changed, and it shows in advance when the next satellite passes over."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep an eye on land I can't visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that is what the app is for: a vacant lot, a farm, inherited land or a house in another country. New images may arrive every few days, and one note says whether anything changed, or what changed and where. It helps when you worry about building or clearing on your land, within what 10 m images can show."
           }
         },
         {
@@ -165,10 +173,26 @@
         },
         {
           "@type": "Question",
+          "name": "Can I see my place on a globe or at street level?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, both are free. Spin a 3D globe with your places on it and fly down to one, or open Apple Look Around on a place's page where Apple has imagery. The page also shows how far the place is from you and in which direction."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Does it work outside the United States?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The satellite timelapse, the list of changes and the alerts use Sentinel-2, which images land worldwide. The historical aerial photos are for the United States only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is it called Satellite View & Earth Map on the App Store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the same app. Satellite View & Earth Map is its App Store name, and Seen from Space is its own name."
           }
         },
         {
@@ -206,9 +230,9 @@
     <div class="app-head">
       <img class="icon" src="/assets/icons/seen-from-space.png" width="128" height="128" alt="Seen from Space app icon">
       <div>
-        <p class="eyebrow">Utilities · iPhone &amp; iPad</p>
+        <p class="eyebrow">Utilities · iPhone</p>
         <h1 id="app-title">Seen from Space</h1>
-        <p class="lede">Every clear satellite image of your place since 2018, as a timelapse, with change alerts.</p>
+        <p class="lede">Old satellite and aerial images of your land, year by year, and a note when something changes.</p>
       </div>
     </div>
     <div class="app-actions"><div class="badges"><a class="badge lg" href="https://apps.apple.com/app/apple-store/id6818997472?pt=119032751&amp;ct=site-app&amp;mt=8" aria-label="Download Seen from Space on the App Store"><img class="badge-light" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"><img class="badge-dark" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></div><a class="yt" href="https://youtu.be/Zd0VVpKv0WQ" aria-label="Watch the Seen from Space demo on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Demo</a><a class="yt" href="https://youtu.be/BQRuf09wpCw" aria-label="Watch the Seen from Space Short on YouTube"><svg viewBox="0 0 24 17" width="20" height="14" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.9v7.2l6.2-3.6z" fill="#fff"/></svg>Short</a></div>
@@ -228,28 +252,34 @@
     <div>
       <section class="block" aria-labelledby="short-title">
         <h2 id="short-title">In short</h2>
-        <p class="summary">Seen from Space builds a Sentinel-2 timelapse of 2.5 km around any place since 2018, lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and tells you when a new image arrives. For US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. Changes are computed on the phone, with no AI model and no server.</p>
+        <p class="summary">Seen from Space shows how a place looked before. It plays every clear Sentinel-2 satellite image since 2018 as a film of 2.5 km around your pin, and for US addresses it adds historical aerial photos down to 0.3 m, year by year since 2010. It lists lasting changes such as construction, cleared ground, regrowth or water with their dates and sizes, and sends a note when a new image arrives. Changes are computed on the phone, with no AI model and no server. On the App Store it is called Satellite View &amp; Earth Map.</p>
       </section>
       <section class="block" aria-labelledby="good-title">
         <h2 id="good-title">Good for</h2>
-        <ul class="ticks"><li>Owners watching rural land or a property from far away</li><li>Seeing when a road, building or clearing appeared near a place</li><li>Comparing US aerial photos year by year</li><li>Knowing in advance when the next satellite passes over</li></ul>
+        <ul class="ticks"><li>Seeing old satellite and US aerial images of a property, and comparing two years side by side</li><li>Owners and heirs keeping an eye on land they can&#x27;t visit often</li><li>Finding out when a road, building or clearing appeared near a place</li><li>Buyers checking the history of a lot before they travel</li><li>Watching a whole parcel, drawn, imported or brought from Deed to Map</li></ul>
       </section>
       <section class="block faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions and answers</h2>
-<h3>How can I see satellite images of my property over time?</h3>
-<p>Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a timelapse you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free.</p>
-<h3>How do I find out what changed on my land, and when?</h3>
-<p>The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news.</p>
+<h3>How can I see old satellite images of my property?</h3>
+<p>Seen from Space collects every clear Sentinel-2 satellite image of a place since 2018, one per season, and plays them as a film you can scrub through. Use your location, search for an address or drop a pin. The view covers 2.5 km around the pin at 10 m per pixel, and one place is free.</p>
 <h3>Can I see old aerial photos of a US address?</h3>
 <p>Yes. For places in the United States the app adds USDA NAIP aerial photos year by year since 2010, at 1 m in the oldest flights and 0.6 m or 0.3 m in newer ones. You can play the years on the same timeline or compare two years side by side. The sharper aerial years are part of Pro.</p>
+<h3>How do I find out what changed on my land, and when?</h3>
+<p>The app lists lasting changes near your pin, such as construction, cleared ground, regrowth or water, each with its size, its distance and direction from the pin and the date it first showed, with a before and after image. Seasonal and farming changes are kept apart, so a harvest is not reported as news.</p>
 <h3>Can it tell me when there is a new satellite image of my place?</h3>
 <p>Yes. When a new image arrives the app sends an alert that says whether something changed, and it shows in advance when the next satellite passes over.</p>
+<h3>Can I keep an eye on land I can&#x27;t visit?</h3>
+<p>Yes, that is what the app is for: a vacant lot, a farm, inherited land or a house in another country. New images may arrive every few days, and one note says whether anything changed, or what changed and where. It helps when you worry about building or clearing on your land, within what 10 m images can show.</p>
 <h3>Can I watch a whole parcel instead of a single point?</h3>
 <p>Yes. Draw the boundary, import a KML, KMZ or GPX file, or bring the parcel from Deed to Map. Changes are then listed as inside, touching or near the parcel.</p>
 <h3>How detailed are the images? Can I see cars or people?</h3>
 <p>No. Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show, cars and people do not. The US aerial photos are sharper, down to 0.3 m, but they are taken only every few years.</p>
+<h3>Can I see my place on a globe or at street level?</h3>
+<p>Yes, both are free. Spin a 3D globe with your places on it and fly down to one, or open Apple Look Around on a place&#x27;s page where Apple has imagery. The page also shows how far the place is from you and in which direction.</p>
 <h3>Does it work outside the United States?</h3>
 <p>The satellite timelapse, the list of changes and the alerts use Sentinel-2, which images land worldwide. The historical aerial photos are for the United States only.</p>
+<h3>Why is it called Satellite View &amp; Earth Map on the App Store?</h3>
+<p>It is the same app. Satellite View &amp; Earth Map is its App Store name, and Seen from Space is its own name.</p>
 <h3>Is Seen from Space free?</h3>
 <p>One place is free, with its whole timelapse since 2018, the newest change in full, one boundary and alerts. Pro adds every place and every change, and is annual with 7 days free or a one-time lifetime purchase.</p>
     </section>
@@ -283,17 +313,17 @@
       </section>
       <section class="block" aria-labelledby="limits-title">
       <h2 id="limits-title">Good to know</h2>
-      <ul class="notes"><li>Sentinel-2 images are 10 m per pixel: fields, clearings, roads and buildings show; cars and people do not.</li></ul>
+      <ul class="notes"><li>Sentinel-2 images are 10 m per pixel: fields, clearings, roads, buildings and ponds show; fences, cars and people do not.</li><li>It shows what the images can show. It is not a survey or a legal record.</li></ul>
     </section>
     </div>
     <aside>
       <div class="panel">
         <h2>At a glance</h2>
-        <dl class="facts"><dt>Developer</dt><dd>Tigran Barseghyan</dd><dt>Status</dt><dd>Available</dd><dt>Price</dt><dd>Free, in-app purchases</dd><dt>Platforms</dt><dd>iPhone &amp; iPad</dd><dt>Category</dt><dd>Utilities</dd><dt>Requires</dt><dd>iOS 18.0 or later</dd><dt>Languages</dt><dd>English</dd><dt>Size</dt><dd>18 MB</dd><dt>Version</dt><dd>1.2, Dec 2, 2026</dd><dt>Released</dt><dd>Oct 14, 2026</dd><dt>Age rating</dt><dd>4+</dd></dl>
+        <dl class="facts"><dt>Developer</dt><dd>Tigran Barseghyan</dd><dt>Status</dt><dd>Available</dd><dt>Price</dt><dd>Free, in-app purchases</dd><dt>Platforms</dt><dd>iPhone</dd><dt>Category</dt><dd>Utilities</dd><dt>Requires</dt><dd>iOS 18.0 or later</dd><dt>Languages</dt><dd>English</dd><dt>Size</dt><dd>18 MB</dd><dt>Version</dt><dd>1.2, Dec 2, 2026</dd><dt>Released</dt><dd>Oct 14, 2026</dd><dt>Age rating</dt><dd>4+</dd></dl>
       </div>
       <div class="panel">
         <h2>Pricing</h2>
-        <p class="price-line">Free for one place. Pro is annual (7 days free) or a one-time lifetime purchase.</p>
+        <p class="price-line">Free for one place. Pro is annual (7 days free) or a one-time Lifetime purchase.</p>
       </div>
       <div class="panel">
         <h2>Help</h2>
@@ -312,7 +342,7 @@
     <div class="grid">
 <a class="card" href="/apps/deed-to-map/" style="--glow:#4f9ad0">
   <div class="card-top"><img src="/assets/icons/deed-to-map.png" width="64" height="64" alt="Deed to Map app icon" loading="lazy"><div><h4>Deed to Map</h4><div class="chips"><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Read the metes and bounds on a US deed and see the parcel on a satellite map.</p>
+  <p>Find your property lines by address, or photograph your deed and see the boundary it describes.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
 <a class="card" href="/apps/map-area-calculator/" style="--glow:#7fcf95">
@@ -320,14 +350,14 @@
   <p>Measure area, perimeter and distance by placing points on a map.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
-<a class="card" href="/apps/land-terrain/" style="--glow:#6fb85c">
-  <div class="card-top"><img src="/assets/icons/land-terrain.png" width="64" height="64" alt="Land Terrain: Topo &amp; Drainage app icon" loading="lazy"><div><h4>Land Terrain: Topo &amp; Drainage</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
-  <p>Drainage, ponds, slopes and driveway grades for US land, from free USGS lidar.</p>
+<a class="card" href="/apps/land-terrain/" style="--glow:#2e8fa6">
+  <div class="card-top"><img src="/assets/icons/land-terrain.png" width="64" height="64" alt="Land Terrain app icon" loading="lazy"><div><h4>Land Terrain</h4><div class="chips"><span class="chip soon">Coming soon</span><span class="chip">iPhone &amp; iPad</span></div></div></div>
+  <p>See where the water runs on your land, size a pond and check a driveway&#x27;s grade, from free USGS lidar.</p>
   <span class="more">Learn more <span aria-hidden="true">›</span></span>
 </a>
     </div>
   </section>
-  <p class="page-meta">App Store details as of Dec 2, 2026. Page updated Dec 14, 2026.</p>
+  <p class="page-meta">App Store details as of Dec 2, 2026. Page updated Dec 29, 2026.</p>
 </div>
 </main>
 <script>
