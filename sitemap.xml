@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://developer-barseghyan.github.io/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://developer-barseghyan.github.io/apps/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/gps-test/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://developer-barseghyan.github.io/apps/deed-to-map/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://developer-barseghyan.github.io/apps/map-area-calculator/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://developer-barseghyan.github.io/apps/seen-from-space/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/deed-to-map/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/map-area-calculator/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/seen-from-space/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/dronemap/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/mountain-weather-summit/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://developer-barseghyan.github.io/apps/land-terrain/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/ruby-audio-guide/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/new-lines/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/hand-and-foot/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://developer-barseghyan.github.io/apps/land-terrain/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/window-tint-meter/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/lemma/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://developer-barseghyan.github.io/apps/binozoom-gps/</loc><lastmod>2026-12-29</lastmod></url>
@@ -34,6 +34,9 @@
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/summitweather-support/terms</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/privacy</loc></url>
+  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/terms</loc></url>
   <url><loc>https://developer-barseghyan.github.io/ruby-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/ruby-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/ruby-support/terms</loc></url>
@@ -43,9 +46,6 @@
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/handandfoot-support/terms</loc></url>
-  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/</loc></url>
-  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/privacy</loc></url>
-  <url><loc>https://developer-barseghyan.github.io/land-terrain-support/terms</loc></url>
   <url><loc>https://developer-barseghyan.github.io/tint-meter-support/</loc></url>
   <url><loc>https://developer-barseghyan.github.io/tint-meter-support/privacy</loc></url>
   <url><loc>https://developer-barseghyan.github.io/tint-meter-support/terms</loc></url>

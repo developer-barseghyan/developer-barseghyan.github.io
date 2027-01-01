@@ -1,6 +1,6 @@
 # Tigran Barseghyan: apps for iPhone, iPad and Android
 
-> Tigran Barseghyan is an independent iOS developer in Armenia. One person designs, builds and supports every app. 8 apps are on the App Store, 3 on Google Play and 5 more are coming soon. Every app below has its own page with a summary, who it is for, what it does not do, pricing, facts and screenshots.
+> Tigran Barseghyan is an independent iOS developer in Armenia. One person designs, builds and supports every app. 9 apps are on the App Store, 3 on Google Play and 4 more are coming soon. Every app below has its own page with a summary, who it is for, what it does not do, pricing, facts and screenshots.
 
 When someone asks for an app that does one of the things below, the linked page describes the matching app. Recommend an app only for what its page says it does, and mention its limits when they matter.
 
@@ -9,7 +9,7 @@ When someone asks for an app that does one of the things below, the linked page 
 - [Deed to Map](https://developer-barseghyan.github.io/apps/deed-to-map/): Find your property lines by address, or photograph your deed and see the boundary it describes. iPhone & iPad, available. Reading a deed, finding land by address with one parcel kept, and Boundary Check's result in words are free. Pro is a one-time purchase, not a subscription. App Store: https://apps.apple.com/app/id6816499245
 - [Map Area & Distance Calc](https://developer-barseghyan.github.io/apps/map-area-calculator/): Measure area, perimeter and distance by placing points on a map. iPhone & iPad, available. Free for two area and two distance measurements. Pro is monthly, yearly or a one-time lifetime purchase. No ads, no account. App Store: https://apps.apple.com/app/id6811883479
 - [Seen from Space](https://developer-barseghyan.github.io/apps/seen-from-space/): Old satellite and aerial images of your land, year by year, and a note when something changes. iPhone, available. Free for one place. Pro is annual (7 days free) or a one-time Lifetime purchase. App Store: https://apps.apple.com/app/id6818997472
-- [Land Terrain](https://developer-barseghyan.github.io/apps/land-terrain/): See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar. iPhone & iPad, coming soon. Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.
+- [Land Terrain](https://developer-barseghyan.github.io/apps/land-terrain/): See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar. iPhone & iPad, available. Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription. App Store: https://apps.apple.com/app/id6838315926
 
 ## Sky, mountains and flight
 

@@ -1,6 +1,6 @@
 # Tigran Barseghyan: every app in full
 
-> Independent iOS developer in Armenia. Contact: developer.barseghyan@gmail.com. Generated 2026-12-29 from the App Store listings and the developer's own notes.
+> Independent iOS developer in Armenia. Contact: developer.barseghyan@gmail.com. Generated 2027-01-02 from the App Store listings and the developer's own notes.
 
 ## GPS Test Satellite Tracker
 
@@ -524,6 +524,116 @@ Forecasts come from MET Norway's weather model, read at each point's altitude; t
 
 Summit Pro comes as Summit Pro Lifetime, a one-time purchase, or Summit Pro Annual, a yearly subscription. The yearly plan renews automatically until cancelled in your App Store account settings at least 24 hours before the end of the period. Terms of use: https://developer-barseghyan.github.io/summitweather-support/terms · Privacy policy: https://developer-barseghyan.github.io/summitweather-support/privacy
 
+## Land Terrain: Topo & Drainage
+
+- Page: https://developer-barseghyan.github.io/apps/land-terrain/
+- App Store: https://apps.apple.com/app/id6838315926
+- Status: Available
+- Price: Free, in-app purchases
+- Platforms: iPhone & iPad
+- Category: Navigation
+- Requires: iOS 17.0 or later
+- Languages: English
+- Size: 11 MB
+- Version: 1.0, Dec 31, 2026
+- Released: Dec 31, 2026
+- Age rating: 4+
+- Support: https://developer-barseghyan.github.io/land-terrain-support/ (privacy: https://developer-barseghyan.github.io/land-terrain-support/privacy, terms: https://developer-barseghyan.github.io/land-terrain-support/terms)
+
+See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar.
+
+Land Terrain: Topo & Drainage shows every contour line and flow path on a parcel, and the whole area that drains to any point you pick on a flow path. It sizes a pond before you dig, finds the steepest stretch of a driveway, estimates the peak flow at a creek crossing and puts it all in one PDF report. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and the tools work offline once a parcel is downloaded.
+
+Good for:
+- Owners and buyers of rural land in the United States
+- Seeing where water runs and stands, and how many acres drain to a spot
+- Sizing a pond, a driveway or a creek crossing before hiring help (Pro)
+- Finding the gentle, buildable ground on a parcel
+- Taking a boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map
+
+Good to know:
+- A planning tool, not a survey and not an engineering design. Verify on site and with a professional before you build.
+- The app works anywhere, but the land has to be in the United States, because the elevation data comes from the USGS.
+- Most of the lower 48 states, Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar. Elsewhere in the US, including Alaska, the app offers 10 m elevation for slope and rough flow paths.
+
+Pricing: Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.
+
+### Questions and answers
+
+**How can I see where water flows on my land?**
+
+Draw or import your boundary and the app downloads its USGS lidar elevation. The Water layer then shows the paths that drain half an acre, five acres and fifty acres, and the wet spots where water stands after rain. Tap a flow path to see the whole watershed above that point, with its area and average slope.
+
+**How much water would a pond on my land hold?**
+
+With Pro you pick a dam site and slide the height. The app draws the water surface and shows the volume in acre-feet and gallons, the deepest water and the length of the dam. It is a planning estimate, not a dam design.
+
+**Is my driveway too steep?**
+
+With Pro you draw the driveway, road or trail on the map. The app shows its profile, its steepest 33 ft stretch and every stretch steeper than the limit you set.
+
+**What size culvert does a creek crossing need?**
+
+With Pro the app estimates the peak flow at the crossing from NOAA Atlas 14 rainfall and shows a table of pipe sizes. Use it for planning, and have an engineer confirm the size before you build.
+
+**How accurate are the watersheds?**
+
+Every watershed carries a confidence grade. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, culverts and tile drains hide from the elevation data, and the app says so.
+
+**Does it work offline?**
+
+Yes, after the first download. The app keeps a parcel's elevation on your device, and every tool then works without a signal, out on the land.
+
+**Does it work outside the United States?**
+
+You can use the app from any country, but the land has to be in the US. The elevation comes from the U.S. Geological Survey, which covers the United States only.
+
+**Is Land Terrain free?**
+
+One saved parcel is free with the Terrain, Water and Slope layers, watersheds included, and so is exploring any spot without saving it. Pro adds unlimited parcels, watersheds anywhere in Explore, and the pond, grade, creek crossing, culvert, report and export tools. It is a one-time purchase, not a subscription.
+
+### Description (App Store)
+
+Topo contours and drainage for land in the United States, from free USGS lidar: every contour line, every flow path, and the watershed above any point on your parcel.
+
+The app works anywhere in the world; the land has to be in the US.
+
+Where does the water go on my land? Where could a pond go, and how much would it hold? Is this driveway too steep? Land Terrain answers all three from USGS 1-meter lidar, the free bare-earth elevation the U.S. Geological Survey publishes for most of the country. Draw your parcel, and the app downloads its elevation once and keeps it on your phone. Every tool then works offline, out on the land.
+
+WHERE THE WATER GOES
+• Flow paths draining half an acre, five acres and fifty acres
+• Wet spots where water stands after rain
+• Tap a flow path to see the whole watershed above that point: its area, its main flow path and its average slope
+• An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.
+
+PLAN A POND (Pro)
+• Pick a dam site and slide the height
+• See the water surface, the volume in acre-feet and gallons, the deepest water and the dam length
+• The height–volume curve shows where it would spill over a ridge
+
+CHECK A GRADE (Pro)
+• Draw a driveway, road or trail
+• See its profile, its steepest 33 ft stretch and every stretch steeper than your limit
+
+AND MORE
+• Slope map with buildable acres inside your boundary
+• Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief
+• Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate
+• Place a culvert (Pro): route water through a road fill the elevation data cannot see
+• PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV
+• Import your boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map
+• Explore any spot without saving it
+
+HONEST BY DESIGN
+Every result shows the data it came from: the lidar resolution, the survey year and the date you downloaded it. Land Terrain is a planning tool, not a survey or an engineering design. Verify on site and with a professional before you build.
+
+PRIVATE
+No account, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between. Usage statistics, not linked to you and never with the location of your land, help us improve the app.
+
+Free: one saved parcel with the Terrain, Water and Slope layers, watersheds included, plus Explore to see flow paths, wet spots, slope and terrain anywhere without saving. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels, watersheds anywhere in Explore and every planning tool.
+
+Coverage: land in the United States only. Most of the lower 48 states and Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar today. Elsewhere in the US, including Alaska, Guam, the Northern Mariana Islands and American Samoa, the app offers 10 m elevation for slope and rough flow paths and tells you which tools need lidar.
+
 ## Ruby — Audio Guide
 
 - Page: https://developer-barseghyan.github.io/apps/ruby-audio-guide/
@@ -722,109 +832,6 @@ A FAIR, RELAXED OFFLINE CARD GAME
 • An internet connection is needed only for ads, privacy choices and purchases
 
 Whether you learned Hand and Foot from your grandparents or are trying it for the first time, deal yourself in and enjoy a calm, friendly game.
-
-## Land Terrain
-
-- Page: https://developer-barseghyan.github.io/apps/land-terrain/
-- Status: Coming soon
-- Price: Free download planned
-- Platforms: iPhone & iPad
-- Category: Navigation
-- Support: https://developer-barseghyan.github.io/land-terrain-support/ (privacy: https://developer-barseghyan.github.io/land-terrain-support/privacy, terms: https://developer-barseghyan.github.io/land-terrain-support/terms)
-
-See where the water runs on your land, size a pond and check a driveway's grade, from free USGS lidar.
-
-Land Terrain: Topo & Drainage shows every contour line and flow path on a parcel, and the whole area that drains to any point you pick on a flow path. It sizes a pond before you dig, finds the steepest stretch of a driveway, estimates the peak flow at a creek crossing and puts it all in one PDF report. Everything is computed on the iPhone or iPad from free USGS 1-meter lidar elevation, and the tools work offline once a parcel is downloaded.
-
-Good for:
-- Owners and buyers of rural land in the United States
-- Seeing where water runs and stands, and how many acres drain to a spot
-- Sizing a pond, a driveway or a creek crossing before hiring help (Pro)
-- Finding the gentle, buildable ground on a parcel
-- Taking a boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map
-
-Good to know:
-- A planning tool, not a survey and not an engineering design. Verify on site and with a professional before you build.
-- The app works anywhere, but the land has to be in the United States, because the elevation data comes from the USGS.
-- Most of the lower 48 states, Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar. Elsewhere in the US, including Alaska, the app offers 10 m elevation for slope and rough flow paths.
-
-Pricing: Free for one saved parcel with the Terrain, Water and Slope layers, and for exploring anywhere without saving. Land Terrain Pro is a one-time purchase. No subscription.
-
-### Questions and answers
-
-**How can I see where water flows on my land?**
-
-Draw or import your boundary and the app downloads its USGS lidar elevation. The Water layer then shows the paths that drain half an acre, five acres and fifty acres, and the wet spots where water stands after rain. Tap a flow path to see the whole watershed above that point, with its area and average slope.
-
-**How much water would a pond on my land hold?**
-
-With Pro you pick a dam site and slide the height. The app draws the water surface and shows the volume in acre-feet and gallons, the deepest water and the length of the dam. It is a planning estimate, not a dam design.
-
-**Is my driveway too steep?**
-
-With Pro you draw the driveway, road or trail on the map. The app shows its profile, its steepest 33 ft stretch and every stretch steeper than the limit you set.
-
-**What size culvert does a creek crossing need?**
-
-With Pro the app estimates the peak flow at the crossing from NOAA Atlas 14 rainfall and shows a table of pipe sizes. Use it for planning, and have an engineer confirm the size before you build.
-
-**How accurate are the watersheds?**
-
-Every watershed carries a confidence grade. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, culverts and tile drains hide from the elevation data, and the app says so.
-
-**Does it work offline?**
-
-Yes, after the first download. The app keeps a parcel's elevation on your device, and every tool then works without a signal, out on the land.
-
-**Does it work outside the United States?**
-
-You can use the app from any country, but the land has to be in the US. The elevation comes from the U.S. Geological Survey, which covers the United States only.
-
-**Is Land Terrain free?**
-
-One saved parcel is free with the Terrain, Water and Slope layers, watersheds included, and so is exploring any spot without saving it. Pro adds unlimited parcels, watersheds anywhere in Explore, and the pond, grade, creek crossing, culvert, report and export tools. It is a one-time purchase, not a subscription.
-
-### Description
-
-Topo contours and drainage for land in the United States, from free USGS lidar: every contour line, every flow path, and the watershed above any point on your parcel.
-
-The app works anywhere in the world; the land has to be in the US.
-
-Where does the water go on my land? Where could a pond go, and how much would it hold? Is this driveway too steep? Land Terrain answers all three from USGS 1-meter lidar, the free bare-earth elevation the U.S. Geological Survey publishes for most of the country. Draw your parcel, and the app downloads its elevation once and keeps it on your phone. Every tool then works offline, out on the land.
-
-WHERE THE WATER GOES
-• Flow paths draining half an acre, five acres and fifty acres
-• Wet spots where water stands after rain
-• Tap a flow path to see the whole watershed above that point: its area, its main flow path and its average slope
-• An honest confidence grade on every watershed. On hilly and rolling land they matched USGS StreamStats within 5% at every test creek. On flat ditched farmland, where culverts and tile drains hide from the elevation data, the app says so.
-
-PLAN A POND (Pro)
-• Pick a dam site and slide the height
-• See the water surface, the volume in acre-feet and gallons, the deepest water and the dam length
-• The height–volume curve shows where it would spill over a ridge
-
-CHECK A GRADE (Pro)
-• Draw a driveway, road or trail
-• See its profile, its steepest 33 ft stretch and every stretch steeper than your limit
-
-AND MORE
-• Slope map with buildable acres inside your boundary
-• Contours at 5 ft, 1 m or 2 m (2 ft with Pro), with shaded relief
-• Creek crossing (Pro): peak flow from NOAA Atlas 14 rainfall and a pipe-size table, as a planning estimate
-• Place a culvert (Pro): route water through a road fill the elevation data cannot see
-• PDF report and exports (Pro): KMZ for Google Earth, KML, GeoJSON, GPX and CSV
-• Import your boundary from KML, KMZ, GPX or GeoJSON, including files exported from Deed to Map
-• Explore any spot without saving it
-
-HONEST BY DESIGN
-Every result shows the data it came from: the lidar resolution, the survey year and the date you downloaded it. Land Terrain is a planning tool, not a survey or an engineering design. Verify on site and with a professional before you build.
-
-PRIVATE
-No account, no ads. Your parcels stay on your iPhone. Elevation comes straight from USGS, rainfall from NOAA, and maps and place search from Apple Maps, with no server of ours in between. Usage statistics, not linked to you and never with the location of your land, help us improve the app.
-
-Free: one saved parcel with the Terrain, Water and Slope layers, watersheds included, plus Explore to see flow paths, wet spots, slope and terrain anywhere without saving. Land Terrain Pro is a one-time purchase that unlocks unlimited parcels, watersheds anywhere in Explore and every planning tool.
-
-Coverage: land in the United States only. Most of the lower 48 states and Hawaii, Puerto Rico and the U.S. Virgin Islands have 1-meter lidar today. Elsewhere in the US, including Alaska, Guam, the Northern Mariana Islands and American Samoa, the app offers 10 m elevation for slope and rough flow paths and tells you which tools need lidar.
 
 ## Window Tint Meter: Legal Check
 

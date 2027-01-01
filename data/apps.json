@@ -403,7 +403,8 @@
       "slug": "land-terrain",
       "name": "Land Terrain",
       "family": "land",
-      "status": "soon",
+      "status": "live",
+      "appStoreId": "6838315926",
       "category": "Navigation",
       "platforms": [
         "iPhone",
